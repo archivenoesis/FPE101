@@ -40,6 +40,144 @@ export interface ConversationalLookupOutcome {
 
 export const FPE_FAQS: FaqEntry[] = [
   // =========================================================================
+  // MODULE 1: UNDERSTANDING PEACE CONCEPTS
+  // =========================================================================
+  {
+    id: 'faq-m1-peace-education',
+    moduleId: 1,
+    lessonId: 'm1-l1',
+    question: 'What is Peace Education ("the soul of education"), its 10 branches, and why does Miriam College call it necessary?',
+    keywords: ['peace education', 'soul of education', 'mukhopadhyay', 'reardon', 'freire', 'ten branches', 'practical alternative', 'ethical imperative'],
+    answer:
+      'Born after WWI and WWII (UNESCO 1946, Montessori, 1989 UN CRC), peace education—called **"the soul of education"** by Marmar Mukhopadhyay (2005)—builds defenses of peace in human minds via Reardon’s **planetary consciousness** and Freire’s **conscientisation**.\n- **10 Branches:** Disarmament (IANSA/PhilANSA), Human Rights, Global, Conflict Resolution, Multicultural, International Understanding, Interfaith (1893 Chicago / post-9/11), Development, Gender-Fair, and Environmental Education.\n- **Significance (Miriam College):** Both a **Practical Alternative** and an **Ethical Imperative**.',
+    examTip: 'Reardon = planetary consciousness; Freire = conscientisation; Miriam College = Practical Alternative + Ethical Imperative.',
+  },
+  {
+    id: 'faq-m1-negative-positive-peace',
+    moduleId: 1,
+    lessonId: 'm1-l2',
+    question: 'What is the difference between Negative Peace and Positive Peace (Galtung, Grotius, and textbook p. 48)?',
+    keywords: ['negative peace', 'positive peace', 'hugo grotius', 'pax', 'structural violence', 'socio cultural violence', 'ecological violence'],
+    answer:
+      '- **Negative Peace:** Historically tied to Latin *pax* and **Hugo Grotius (1625)**, it is the absence of organized war or **Direct Violence**—which can still coexist with injustice.\n- **Positive Peace:** Formalized by **Johan Galtung** and **Castro & Galace (2010)**, it requires cooperation, equality, and actively removing **Structural Violence**, **Socio-Cultural Violence**, and **Ecological Violence** (textbook chart, p. 48).',
+    examTip: 'On textbook p. 48, Direct Violence sits under Negative Peace, while Structural, Socio-Cultural, and Ecological Violence sit under Positive Peace.',
+  },
+  {
+    id: 'faq-m1-components-kapwa',
+    moduleId: 1,
+    lessonId: 'm1-l3',
+    question: 'What are the 4 Components of Peace, Filipino kapwa, and the concentric Levels of Peace (p. 51)?',
+    keywords: ['components of peace', 'harmony with god', 'harmony with self', 'kapwa', 'harmony with nature', 'levels of peace'],
+    answer:
+      'Peace spans **4 Components**: **Harmony with God**, **Harmony with the Self** (Personal Peace: self-respect, love, hope), **Harmony with Others** (anchored in Filipino **kapwa**—"there is no Other"), and **Harmony with Nature** (sustainable simple living).\n- **Concentric Circles (p. 51):** Personal Peace → Interpersonal + Intergroup/Social Peace → Global Peace → Peace between Humans & the Earth and Beyond.',
+    examTip: 'Remember that BOTH Interpersonal and Intergroup/Social Peace sit inside Harmony with Others (kapwa).',
+  },
+  {
+    id: 'faq-m1-culture-of-peace',
+    moduleId: 1,
+    lessonId: 'm1-l4',
+    question: 'Where did Culture of Peace originate (1989) and how do UNESCO, Flower-Petal, and Integral models compare?',
+    keywords: ['culture of peace', 'yamoussoukro', 'flower petal', 'cawagas toh', 'unesco 1999', 'integral model', 'upeace'],
+    answer:
+      'Coined at the **1989 Yamoussoukro Congress** (Côte d’Ivoire), Culture of Peace has three major frameworks:\n- **1. UNESCO (UNGA 1999):** 8 Action Areas—critiqued for lacking personal/inner peace.\n- **2. Flower-Petal Model (Cawagas & Toh, 2002 — Fig. 2, p. 55):** Centers *Educating for a culture of peace* surrounded by 6 petals: Dismantling war culture, Human rights & responsibilities, Justice & compassion, Cultural respect/solidarity, Earth harmony, and **Cultivating inner peace**.\n- **3. Integral Model (UPEACE):** Mandala centered on the human person.',
+    examTip: 'Know the gap in UNESCO (1999): it omitted inner peace, which Cawagas & Toh restored as one of the 6 petals.',
+  },
+
+  // =========================================================================
+  // MODULE 2: PEACE CONCEPTS IN ISLAM & OTHER FAITHS
+  // =========================================================================
+  {
+    id: 'faq-m2-islam-basics',
+    moduleId: 2,
+    lessonId: 'm2-l1',
+    question: 'What do Deen, Salam, Silm, the 6 Articles of Iman, and the 5 Pillars mean in Islam?',
+    keywords: ['deen', 'salam', 'silm', 'six articles of iman', 'five pillars', 'zakah', 'nisaab', 'khatam', 'al qadar'],
+    answer:
+      'Rooted in **Salam** (peace) and **Silm** (submission), Islam is a complete **Deen** (way of life, Qur’an 3:19). **Iman** (the seed) has **6 Articles**: (1) Allah/Tawhid, (2) 10 named Angels of light, (3) 4 Kutub (Tawrah, Zabur, Injil, Qur’an revealed over 23 yrs), (4) 124,000 prophets / 25 named ending with **Khatam-an-Nabiyyin** Muhammad (33:40), (5) Day of Judgment (Qiyamah), and (6) non-fatalistic **Al-Qadar**.\n- **5 Pillars (tree):** Shahadatayn, Salah (5× daily), **Zakah** (purification above Nisaab curing plutolatry), Sawm (Ramadhan), and Hajj.',
+    examTip: 'Al-Qadar does NOT teach fatalism—humans retain free choice and moral responsibility.',
+  },
+  {
+    id: 'faq-m2-islam-peace-sources',
+    moduleId: 2,
+    lessonId: 'm2-l2',
+    question: 'What are Islam’s 4 sources of peace (As-Salam, Qur’an, Prophet, Muslim) and the 7 Prophetic duties?',
+    keywords: ['as-salam', 'dar as-salam', 'alamin', 'seven commands', 'concept of peace in islam', 'assalamu alaykum'],
+    answer:
+      '1. **Allah:** Named **As-Salam** (Qur’an 59:23), source and return of peace.\n2. **Qur’an:** Revealed via Jibreel guiding to **Dar as-Salam** (Paradise, 6:127; 97:1-5).\n3. **Prophet Muhammad:** Universal mercy to **‘Alamin** (all worlds/creation, 21:107).\n4. **Muslims:** Greet with *Assalamu alaykum* (24:27; 4:86), answer ignorance with "Peace!" (25:63), and obey **7 Duties (Bukhari/Muslim):** visit sick, attend funerals, bless sneezer, aid weak, support oppressed, spread salam, fulfill oaths.',
+    examTip: 'As-Salam = Allah’s Name (59:23); Dar as-Salam = Paradise (6:127).',
+  },
+  {
+    id: 'faq-m2-khalifa-ecology',
+    moduleId: 2,
+    lessonId: 'm2-l3',
+    question: 'What do Khalifa (steward), individual accountability, and Abi Sa’eed’s 3-step Hadith teach about ecology?',
+    keywords: ['khalifa', 'vicegerent', 'stewardship', 'accountability', 'fasad', 'abi saeed', 'tawhid', 'shirk', 'al musrifun'],
+    answer:
+      'Qur’an 2:30 names humanity **Khalifa** (responsible trustee on Earth), pairing **Tawhid** with strict individual accountability ("no soul bears another’s burden," 53:38-41). Scripture forbids ecological mischief (**fasad**, 7:56; 30:41)—like dynamite fishing, catching fingerlings, cutting 50-year trees, and waste (**Al-Musrifun**, 6:141).\n- **Abi Sa’eed Hadith:** When seeing harm, act first by **Hand**, else speak by **Tongue**, else hate it in **Heart** (weakest Iman).',
+    examTip: 'In Abi Sa’eed’s Hadith, silent disapproval in the heart is explicitly the WEAKEST degree of Iman.',
+  },
+  {
+    id: 'faq-m2-haq-women-children',
+    moduleId: 2,
+    lessonId: 'm2-l4',
+    question: 'What is Haq, and what rights do self, family, non-Muslims, women, and children hold in Islam?',
+    keywords: ['haq', 'badawi', 'women rights', 'children rights', 'azan', 'iqamah', 'aqiqa', 'salman abu darda'],
+    answer:
+      '**Haq** means both right and responsibility (linked to *Al Haq*, The Truth; Salman & Abu Darda’ Hadith). It covers self (reason, **Needs vs. Wants**), family (spouses as protective "garment"), and equal social justice toward Muslims and non-Muslims.\n- **Women (Badawi, 1995):** Equal soul (4:1), no sole Eve blame (2:36-37), full independent property rights, contextual inheritance (4:11), ban on female infanticide (81:8-9).\n- **Children:** **Azan** in right ear, **Iqamah** in left ear, Day 7 **Aqiqa** & head shaving, ban on abortion (17:31), right to education.',
+    examTip: 'Azan = RIGHT ear; Iqamah = LEFT ear; Eve is NOT solely blamed in Qur’an 2:36-37.',
+  },
+  {
+    id: 'faq-m2-jihad-shalom',
+    moduleId: 2,
+    lessonId: 'm2-l5',
+    question: 'What is Greater vs. Lesser Jihad (Diampuan) and Ibn Qayyim’s four instruments?',
+    keywords: ['jihad', 'jihad an nafs', 'qital', 'ibn qayyim', 'diampuan', 'five forms of jihad'],
+    answer:
+      '**Jihad** means moral striving (29:6)—never "holy war," and Qur’an 2:256 forbids religious compulsion. **Greater Jihad (Jihad An-Nafs)** is continuous inner struggle against ego using Ibn Qayyim’s 4 tools (heart, tongue, money, hand), whereas **Lesser Struggle (Qital)** is strictly defensive (22:39-41) and forbids harming civilians, monks, women, children, or crops.\n- **5 Classical Forms:** Against self (Nafs), devil, by tongue, against aggression, and against hypocrisy/mischief.',
+    examTip: 'Remember Ibn Qayyim’s 4 tools (Heart, Tongue, Money, Hand) and civilian/crop protections in Qital.',
+  },
+  {
+    id: 'faq-m2-christ-peace',
+    moduleId: 2,
+    lessonId: 'm2-l6',
+    question: 'What is Shalom, Jesus’ 3 Peace Approaches, and the 9 Traits of Peacemakers?',
+    keywords: ['shalom', 'jesus three approaches', 'castro galace', 'peacemaker traits', 'beatitudes', 'matthew 5 9', 'colossians 3', 'isaiah 2 4'],
+    answer:
+      'Hebrew **Shalom** means wholeness, completeness, health, and healing (Isaiah 2:4; Hosea 2:18; Luke 2:14; KJV mentions "peace" 429 times).\n- **Jesus’ 3 Approaches (Castro & Galace, 2008):** (1) Rejection of violence (Matt 26:51-52), (2) Love & reconciliation over retaliation (Matt 5:43-44; Rom 12:17-21), and (3) Transforming initiatives (Matt 5:39-41).\n- **Foundations & 9 Traits (pp. 91–92):** Anchored in **Justice** (Ps 85:10; Isa 32:17), **Love** (1 Cor 13:4-5; Warren), and **Human Worth** (Gen 1:27-28); Beatitude peacemakers (Matt 5:9) cultivate Moral Purity, Gentleness, Impartiality/Sincerity, Peaceableness, Humility, Extra Mile, Gospel Growth, Selflessness, and Wise Speech (Col 3:8, 15).',
+    examTip: 'Shalom = positive wholeness/healing, enacted via Jesus’ 3 non-retaliatory transforming initiatives.',
+  },
+  {
+    id: 'faq-m2-world-religions',
+    moduleId: 2,
+    lessonId: 'm2-l7',
+    question: 'How do Confucianism, Taoism, Buddhism, Hinduism, and Jainism teach peace?',
+    keywords: ['confucianism', 'jen', 'chung yung', 'taoism', 'wu wei', 'yin yang', 'buddhism', 'trilaksana', 'eightfold path', 'hinduism', 'dharma', 'karma', 'jainism', 'ahimsa', 'mahavira'],
+    answer:
+      'All five share two ethical **Universals**: the **Golden Rule** and **Non-Maleficence ("Do no harm")**:\n- **Confucianism:** Confucius’ **jen** (humaneness), **Chun-tzu** & **li** (moral suasion), and Tzu-hsu’s **chung-yung** (Doctrine of the Mean) vs. Mo Tzu’s universal *agape*.\n- **Taoism (Lao Tzu):** **Tao** & **Te** (water/softness), **Yin–Yang** balance, and **wu-wei** (spontaneous non-forcing leadership).\n- **Buddhism (Buddha):** **Trilaksana** (*anitya, dukha, anatman*), Four Noble Truths (ending *trishna* craving), and the **Eightfold Path** toward **Nirvana**.\n- **Hinduism:** Four **shruti** Vedas & Upanishads, **dharma** (Gandhi’s *Rama-rajya*), and **karma** ("love begets love").\n- **Jainism (Mahavira):** *Nastika* school honoring **jiva** via Three Jewels and Five Vows led by radical **ahimsa** (nonharming), vegetarianism, and *sallekhana*.',
+    examTip: 'Wu-wei is harmonious non-forcing (not laziness); Jain ahimsa prohibits harm in both deed and intent.',
+  },
+  {
+    id: 'faq-m2-interfaith-similarities',
+    moduleId: 2,
+    lessonId: 'm2-l8',
+    question: 'What similarities connect Islam, Christianity, and Indigenous Peoples (Appleby & Gellner)?',
+    keywords: ['appleby', 'substantive', 'functional', 'ernest gellner', 'indigenous peoples', 'lumad', 'restorative', 'interfaith'],
+    answer:
+      '**Appleby (2000)** complements a *substantive* (doctrine) view with a *functional* focus on ethical peacemaking, while **Ernest Gellner** highlights shared ritual and community loyalty.\n- **Islam:** Peace = justice/security for all across nested spheres (Conscience → Home → Community → Government → World peace).\n- **Christianity:** Luke 2:14, Matt 5:9 (Kingdom Constitution), John 14:27 & 20:21, and Rom 14:17 (righteousness, peace, joy).\n- **IPs / Lumads:** Reverence for ancestral land shared with spirits, collective restorative justice, and forgiveness requiring repair (*"If you break something, you repair it... Merely asking forgiveness is not enough"*).',
+    examTip: 'Remember Appleby’s Functional Ethics + Lumads investigating cause carefully and requiring tangible repair.',
+  },
+  {
+    id: 'faq-m2-universal-values',
+    moduleId: 2,
+    lessonId: 'm2-l9',
+    question: 'What are the 9 Common Universal Values and the 5 Greek forms of Love?',
+    keywords: ['nine universal values', 'storge', 'philia', 'eros', 'xenia', 'agape', 'five greek loves', 'gratitude', 'empathy'],
+    answer:
+      'Castro & Galace (2010) list **9 Common Universal Values**: **(1) Love**, **(2) Compassion**, **(3) Openness/Tolerance**, **(4) Harmony**, **(5) Gratitude** (including readiness to return kindness), **(6) Interdependence**, **(7) Empathy**, **(8) Caring and Sharing**, and **(9) Spirituality**.\n- **Five Greek Loves (Oxford English Dictionary, p. 107):** **Storge** (familial), **Philia** (friendly), **Eros** (romantic), **Xenia** (guest/hospitality), and **Agape** (Divine unconditional love).',
+    examTip: 'Keep the 5 Greek loves exact: Storge (family), Philia (friends), Eros (romance), Xenia (hospitality), Agape (Divine).',
+  },
+
+  // =========================================================================
   // MODULE 3: UNDERSTANDING CONFLICT AND VIOLENCE
   // =========================================================================
   {
@@ -697,13 +835,13 @@ function handleSummaryIntent(
   const wantsSummary =
     /\b(summarize|summary|overview|recap|outline|highlights|brief)\b/.test(normQuery);
 
-  const modMatch = normQuery.match(/\bmodule\s*([345])\b/);
+  const modMatch = normQuery.match(/\bmodule\s*([12345])\b/);
   if (modMatch && (wantsSummary || normQuery.split(' ').length <= 4)) {
     const modId = Number(modMatch[1]) as ModuleId;
     return summarizeModule(modId);
   }
 
-  const modLessonMatch = normQuery.match(/\bmodule\s*([345])\s*lesson\s*(\d+)\b/);
+  const modLessonMatch = normQuery.match(/\bmodule\s*([12345])\s*lesson\s*(\d+)\b/);
   if (modLessonMatch) {
     const modId = Number(modLessonMatch[1]) as ModuleId;
     const lessonNum = Number(modLessonMatch[2]);

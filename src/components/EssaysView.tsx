@@ -105,7 +105,7 @@ export const EssaysView: React.FC<EssaysViewProps> = ({
             Essay Practice Prompts
           </h2>
           <p className="text-xs text-slate-500 dark:text-slate-400 mt-0.5">
-            2 exam-style essays per module (Modules 3–5)
+            Exam-style essay prompts across Modules 1–5
           </p>
         </div>
 

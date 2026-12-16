@@ -33,7 +33,7 @@ export const GlossaryView: React.FC<GlossaryViewProps> = ({ onJumpToLesson }) =>
               Searchable Key Terms Glossary
             </h1>
             <p className="text-sm text-slate-600 dark:text-slate-400 mt-1">
-              {GLOSSARY_TERMS.length} essential FPE 101 concepts across Modules 3–5, each linked directly back to its source lesson.
+              {GLOSSARY_TERMS.length} essential FPE 101 concepts across Modules 1–5, each linked directly back to its source lesson.
             </p>
           </div>
           <div className="text-xs font-mono-tabular text-slate-500 dark:text-slate-400">
@@ -53,8 +53,8 @@ export const GlossaryView: React.FC<GlossaryViewProps> = ({ onJumpToLesson }) =>
             />
           </div>
 
-          <div className="grid grid-cols-4 sm:flex items-center gap-1 p-1 rounded-lg bg-slate-100 dark:bg-slate-800 w-full sm:w-fit shrink-0">
-            {(['all', 3, 4, 5] as const).map((m) => (
+          <div className="grid grid-cols-3 sm:flex items-center gap-1 p-1 rounded-lg bg-slate-100 dark:bg-slate-800 w-full sm:w-fit shrink-0">
+            {(['all', 1, 2, 3, 4, 5] as const).map((m) => (
               <button
                 key={String(m)}
                 type="button"

@@ -731,5 +731,601 @@ export const LessonDiagram: React.FC<LessonDiagramProps> = ({ diagramId }) => {
           </text>
         </svg>
       );
+
+    case 'peace-education-tree':
+      return (
+        <svg viewBox="0 0 760 320" className="w-full h-auto" role="img" aria-label="Peace Education as a Tree with Ten Branches and Historical Roots">
+          <text x="380" y="22" textAnchor="middle" className="fill-slate-900 dark:fill-slate-100 text-[13.5px] font-semibold">
+            PEACE EDUCATION: ROOTS, TRUNK &amp; TEN ROBUST BRANCHES (p. 39–44)
+          </text>
+
+          {/* 10 Branches (2 rows of 5 cards) */}
+          {[
+            { x: 18, y: 40, t: '1. Disarmament', s: 'IANSA · PhilANSA' },
+            { x: 165, y: 40, t: '2. Human Rights', s: 'UDHR · CEDAW · CRC' },
+            { x: 312, y: 40, t: '3. Global Ed.', s: 'Fersh (1990)' },
+            { x: 459, y: 40, t: '4. Conflict Res.', s: 'Peer Mediation' },
+            { x: 606, y: 40, t: '5. Multicultural', s: 'Cultural Equity' },
+            { x: 18, y: 102, t: '6. Intl. Underst.', s: 'UNESCO 1974/95' },
+            { x: 165, y: 102, t: '7. Interfaith Ed.', s: '1893 · Post-9/11' },
+            { x: 312, y: 102, t: '8. Development', s: 'Harris (2003)' },
+            { x: 459, y: 102, t: '9. Gender-Fair', s: 'Moffat (2000)' },
+            { x: 606, y: 102, t: '10. Environment', s: 'Our Common Future' },
+          ].map((b, i) => (
+            <g key={i}>
+              <rect x={b.x} y={b.y} width="136" height="50" rx="8" className="fill-teal-50 dark:fill-teal-950/60 stroke-teal-500" strokeWidth="1.25" />
+              <text x={b.x + 68} y={b.y + 22} textAnchor="middle" className="fill-teal-900 dark:fill-teal-200 text-[11px] font-semibold">{b.t}</text>
+              <text x={b.x + 68} y={b.y + 38} textAnchor="middle" className="fill-slate-600 dark:fill-slate-400 text-[9.5px]">{b.s}</text>
+            </g>
+          ))}
+
+          {/* Trunk / Core */}
+          <line x1="380" y1="152" x2="380" y2="174" className="stroke-teal-600 dark:stroke-teal-400" strokeWidth="3" />
+          <rect x="130" y="174" width="500" height="52" rx="10" className="fill-slate-900 dark:fill-slate-800 stroke-teal-500" strokeWidth="1.5" />
+          <text x="380" y="196" textAnchor="middle" className="fill-white text-[12px] font-semibold">
+            Soul of Education · Planetary Consciousness (Reardon) · Conscientisation (Freire)
+          </text>
+          <text x="380" y="214" textAnchor="middle" className="fill-teal-300 text-[10.5px]">
+            Significance (Miriam College): Both a Practical Alternative &amp; an Ethical Imperative
+          </text>
+
+          {/* Historical Roots */}
+          <line x1="380" y1="226" x2="380" y2="246" className="stroke-amber-600 dark:stroke-amber-400" strokeWidth="2.5" />
+          {[
+            { x: 20, t: 'WWI (1914–1918)', s: 'NGOs & Intel. Coop.' },
+            { x: 205, t: 'WWII (1939–1945)', s: 'UN & UNESCO (1946)' },
+            { x: 390, t: 'Maria Montessori', s: 'Peace via Education' },
+            { x: 575, t: 'UN CRC (1989)', s: 'Child Rights & Peace' },
+          ].map((r, i) => (
+            <g key={i}>
+              <rect x={r.x} y="248" width="165" height="52" rx="8" className="fill-amber-50 dark:fill-amber-950/40 stroke-amber-500" strokeWidth="1.25" />
+              <text x={r.x + 82} y="270" textAnchor="middle" className="fill-amber-900 dark:fill-amber-200 text-[11px] font-semibold">{r.t}</text>
+              <text x={r.x + 82} y="287" textAnchor="middle" className="fill-slate-600 dark:fill-slate-400 text-[10px]">{r.s}</text>
+            </g>
+          ))}
+        </svg>
+      );
+
+    case 'defining-peace-chart':
+      return (
+        <svg viewBox="0 0 760 325" className="w-full h-auto" role="img" aria-label="Defining Peace Diagram: Negative Peace vs Positive Peace">
+          <text x="380" y="20" textAnchor="middle" className="fill-slate-900 dark:fill-slate-100 text-[13.5px] font-semibold">
+            DEFINING PEACE: NEGATIVE VS. POSITIVE PEACE (Textbook p. 48)
+          </text>
+
+          {/* Top PEACE badge */}
+          <rect x="305" y="34" width="150" height="36" rx="8" className="fill-teal-600 dark:fill-teal-500" />
+          <text x="380" y="57" textAnchor="middle" className="fill-white text-[14px] font-bold">PEACE</text>
+
+          {/* Diagonal top lines */}
+          <line x1="330" y1="70" x2="180" y2="104" className="stroke-slate-500 dark:stroke-slate-400" strokeWidth="2" />
+          <line x1="430" y1="70" x2="565" y2="104" className="stroke-teal-600 dark:stroke-teal-400" strokeWidth="2" />
+
+          {/* Left Branch: Negative Peace */}
+          <rect x="65" y="104" width="230" height="44" rx="8" className="fill-slate-100 dark:fill-slate-800 stroke-slate-400 dark:stroke-slate-600" strokeWidth="1.5" />
+          <text x="180" y="123" textAnchor="middle" className="fill-slate-900 dark:fill-slate-100 text-[12px] font-bold">NEGATIVE PEACE</text>
+          <text x="180" y="139" textAnchor="middle" className="fill-slate-600 dark:fill-slate-400 text-[10px]">Absence of organized collective violence</text>
+
+          <line x1="180" y1="148" x2="180" y2="178" className="stroke-rose-500" strokeWidth="2" />
+          <rect x="75" y="178" width="210" height="58" rx="8" className="fill-rose-50 dark:fill-rose-950/40 stroke-rose-400" strokeWidth="1.5" />
+          <text x="180" y="200" textAnchor="middle" className="fill-rose-800 dark:fill-rose-300 text-[12px] font-bold">DIRECT VIOLENCE</text>
+          <text x="180" y="216" textAnchor="middle" className="fill-slate-700 dark:fill-slate-300 text-[10px]">War · Torture · Physical Harm</text>
+          <text x="180" y="229" textAnchor="middle" className="fill-slate-500 dark:fill-slate-400 text-[9.5px]">(Can coexist with structural injustice)</text>
+
+          {/* Right Branch: Positive Peace */}
+          <rect x="435" y="104" width="260" height="44" rx="8" className="fill-teal-50 dark:fill-teal-950/60 stroke-teal-500" strokeWidth="1.5" />
+          <text x="565" y="123" textAnchor="middle" className="fill-teal-900 dark:fill-teal-200 text-[12px] font-bold">POSITIVE PEACE</text>
+          <text x="565" y="139" textAnchor="middle" className="fill-teal-700 dark:fill-teal-300 text-[10px]">Just relationships · Equality · Cooperation</text>
+
+          <line x1="565" y1="148" x2="435" y2="178" className="stroke-amber-500" strokeWidth="1.5" />
+          <line x1="565" y1="148" x2="565" y2="178" className="stroke-amber-500" strokeWidth="1.5" />
+          <line x1="565" y1="148" x2="680" y2="178" className="stroke-amber-500" strokeWidth="1.5" />
+
+          {[
+            { x: 345, w: 120, t: 'STRUCTURAL', b: 'VIOLENCE', s: 'Poverty · Inequality' },
+            { x: 475, w: 130, t: 'SOCIO-CULTURAL', b: 'VIOLENCE', s: 'Bias · Prejudice' },
+            { x: 615, w: 125, t: 'ECOLOGICAL', b: 'VIOLENCE', s: 'Ecocide · Pollution' },
+          ].map((v, i) => (
+            <g key={i}>
+              <rect x={v.x} y="178" width={v.w} height="58" rx="8" className="fill-amber-50 dark:fill-amber-950/40 stroke-amber-500" strokeWidth="1.25" />
+              <text x={v.x + v.w / 2} y="197" textAnchor="middle" className="fill-amber-900 dark:fill-amber-200 text-[10.5px] font-bold">{v.t}</text>
+              <text x={v.x + v.w / 2} y="211" textAnchor="middle" className="fill-amber-900 dark:fill-amber-200 text-[10.5px] font-bold">{v.b}</text>
+              <text x={v.x + v.w / 2} y="227" textAnchor="middle" className="fill-slate-600 dark:fill-slate-400 text-[9.5px]">{v.s}</text>
+            </g>
+          ))}
+
+          {/* Converging bottom lines to VIOLENCE */}
+          <line x1="180" y1="236" x2="320" y2="270" className="stroke-rose-500" strokeWidth="1.8" />
+          <line x1="405" y1="236" x2="370" y2="270" className="stroke-amber-500" strokeWidth="1.5" />
+          <line x1="540" y1="236" x2="405" y2="270" className="stroke-amber-500" strokeWidth="1.5" />
+          <line x1="677" y1="236" x2="435" y2="270" className="stroke-amber-500" strokeWidth="1.5" />
+
+          <rect x="275" y="270" width="210" height="40" rx="8" className="fill-slate-900 dark:fill-slate-800 stroke-rose-500" strokeWidth="1.5" />
+          <text x="380" y="295" textAnchor="middle" className="fill-white text-[13px] font-bold">VIOLENCE (Human &amp; Ecological Harm)</text>
+        </svg>
+      );
+
+    case 'components-peace-concentric':
+      return (
+        <svg viewBox="0 0 760 330" className="w-full h-auto" role="img" aria-label="Levels and Four Components of Peace Concentric Model">
+          <text x="380" y="20" textAnchor="middle" className="fill-slate-900 dark:fill-slate-100 text-[13px] font-semibold">
+            LEVELS OF PEACE &amp; FOUR HARMONIOUS COMPONENTS (Textbook p. 51)
+          </text>
+
+          {/* Left Concentric Circles */}
+          <circle cx="220" cy="182" r="136" className="fill-teal-50/50 dark:fill-teal-950/30 stroke-teal-500" strokeWidth="1.5" />
+          <circle cx="220" cy="196" r="110" className="fill-white dark:fill-slate-900 stroke-slate-400 dark:stroke-slate-600" strokeWidth="1.5" />
+          <circle cx="220" cy="212" r="84" className="fill-slate-100 dark:fill-slate-800 stroke-slate-400 dark:stroke-slate-600" strokeWidth="1.5" />
+          <circle cx="220" cy="228" r="58" className="fill-amber-50 dark:fill-amber-950/50 stroke-amber-500" strokeWidth="1.5" />
+          <circle cx="220" cy="246" r="34" className="fill-teal-600 dark:fill-teal-500" />
+
+          <text x="220" y="64" textAnchor="middle" className="fill-teal-800 dark:fill-teal-300 text-[9.5px] font-bold">Humans, Earth &amp; Beyond</text>
+          <text x="220" y="101" textAnchor="middle" className="fill-slate-800 dark:fill-slate-200 text-[10px] font-semibold">Global Peace</text>
+          <text x="220" y="142" textAnchor="middle" className="fill-slate-800 dark:fill-slate-200 text-[10px] font-semibold">Intergroup / Social</text>
+          <text x="220" y="185" textAnchor="middle" className="fill-amber-900 dark:fill-amber-200 text-[10px] font-semibold">Interpersonal</text>
+          <text x="220" y="244" textAnchor="middle" className="fill-white text-[10px] font-bold">Personal</text>
+          <text x="220" y="256" textAnchor="middle" className="fill-teal-100 text-[9px]">Peace</text>
+
+          {/* Right Side: Mapped Components (4 Harmonies) */}
+          {[
+            { y: 42, border: 'stroke-teal-500', bg: 'fill-teal-50/70 dark:fill-teal-950/40', title: '1. Harmony with God / Sacred Source', sub: 'Prayer, spiritual grounding & Peace with Beyond' },
+            { y: 110, border: 'stroke-amber-500', bg: 'fill-amber-50/70 dark:fill-amber-950/40', title: '2. Harmony with the Self (Personal)', sub: 'Self-respect, love, hope, health & clear conscience' },
+            { y: 178, border: 'stroke-sky-500', bg: 'fill-sky-50/70 dark:fill-sky-950/40', title: '3. Harmony with Others (Kapwa · Social)', sub: 'Interpersonal, intergroup justice, tolerance & cooperation' },
+            { y: 246, border: 'stroke-emerald-500', bg: 'fill-emerald-50/70 dark:fill-emerald-950/40', title: '4. Harmony with Nature (Earth)', sub: 'Sustainable living, simple lifestyle & rejecting pollution' },
+          ].map((c, idx) => (
+            <g key={idx}>
+              <rect x="392" y={c.y} width="348" height="54" rx="10" className={`${c.bg} ${c.border}`} strokeWidth="1.5" />
+              <text x="410" y={c.y + 23} className="fill-slate-900 dark:fill-slate-100 text-[12px] font-bold">{c.title}</text>
+              <text x="410" y={c.y + 41} className="fill-slate-600 dark:fill-slate-400 text-[10.5px]">{c.sub}</text>
+            </g>
+          ))}
+        </svg>
+      );
+
+    case 'culture-of-peace-flower':
+      return (
+        <svg viewBox="0 0 760 320" className="w-full h-auto" role="img" aria-label="Cawagas and Toh Flower-Petal Model of a Culture of Peace">
+          <text x="380" y="20" textAnchor="middle" className="fill-slate-900 dark:fill-slate-100 text-[13px] font-semibold">
+            CULTURE OF PEACE: FLOWER-PETAL MODEL (Cawagas &amp; Toh, 2002 — Figure 2, p. 55)
+          </text>
+
+          {/* Left: Flower Petal Diagram */}
+          {/* Lines from center (235, 172) to 6 petals */}
+          {[
+            { cx: 235, cy: 76, t1: 'Dismantling the', t2: 'Culture of War' },
+            { cx: 348, cy: 124, t1: 'Human Rights &', t2: 'Responsibilities' },
+            { cx: 348, cy: 222, t1: 'Living with Justice', t2: '& Compassion' },
+            { cx: 235, cy: 268, t1: 'Cultural Respect,', t2: 'Reconciliation & Solidarity' },
+            { cx: 122, cy: 222, t1: 'Living in Harmony', t2: 'with the Earth' },
+            { cx: 122, cy: 124, t1: 'Cultivating', t2: 'Inner Peace' },
+          ].map((p, i) => (
+            <g key={i}>
+              <line x1="235" y1="172" x2={p.cx} y2={p.cy} className="stroke-teal-500/60" strokeWidth="2.5" />
+              <rect x={p.cx - 64} y={p.cy - 24} width="128" height="48" rx="22" className="fill-teal-50 dark:fill-teal-950/60 stroke-teal-500" strokeWidth="1.5" />
+              <text x={p.cx} y={p.cy - 3} textAnchor="middle" className="fill-slate-900 dark:fill-slate-100 text-[10px] font-semibold">{p.t1}</text>
+              <text x={p.cx} y={p.cy + 12} textAnchor="middle" className="fill-slate-700 dark:fill-slate-300 text-[10px]">{p.t2}</text>
+            </g>
+          ))}
+
+          {/* Center Core */}
+          <circle cx="235" cy="172" r="46" className="fill-teal-600 dark:fill-teal-500 stroke-white dark:stroke-slate-900" strokeWidth="3" />
+          <text x="235" y="162" textAnchor="middle" className="fill-white text-[10.5px] font-bold">Educating for</text>
+          <text x="235" y="176" textAnchor="middle" className="fill-white text-[10.5px] font-bold">a Culture</text>
+          <text x="235" y="190" textAnchor="middle" className="fill-white text-[10.5px] font-bold">of Peace</text>
+
+          {/* Right Comparison Panel */}
+          <rect x="440" y="42" width="300" height="256" rx="12" className="fill-slate-100 dark:fill-slate-800 stroke-slate-300 dark:stroke-slate-700" strokeWidth="1.5" />
+          <text x="590" y="68" textAnchor="middle" className="fill-slate-900 dark:fill-slate-100 text-[12.5px] font-bold">3 Culture of Peace Models</text>
+          <text x="458" y="96" className="fill-teal-700 dark:fill-teal-300 text-[11px] font-bold">Origin (1989):</text>
+          <text x="458" y="113" className="fill-slate-700 dark:fill-slate-300 text-[10.5px]">Yamoussoukro, Côte d’Ivoire Congress</text>
+
+          <text x="458" y="142" className="fill-slate-900 dark:fill-slate-100 text-[11px] font-bold">1. UNESCO Model (UNGA 1999)</text>
+          <text x="458" y="159" className="fill-slate-600 dark:fill-slate-400 text-[10.5px]">8 Action Areas · Lacks explicit inner peace</text>
+
+          <text x="458" y="188" className="fill-teal-700 dark:fill-teal-300 text-[11px] font-bold">2. Flower-Petal Model (2002)</text>
+          <text x="458" y="205" className="fill-slate-600 dark:fill-slate-400 text-[10.5px]">6 holistic petals + inner peace included</text>
+
+          <text x="458" y="234" className="fill-slate-900 dark:fill-slate-100 text-[11px] font-bold">3. Integral Model (UPEACE)</text>
+          <text x="458" y="251" className="fill-slate-600 dark:fill-slate-400 text-[10.5px]">Mandala centered on the human person</text>
+          <text x="458" y="268" className="fill-slate-600 dark:fill-slate-400 text-[10.5px]">(ethical, mental, emotional, action realms)</text>
+        </svg>
+      );
+
+    case 'islam-pillars-iman':
+      return (
+        <svg viewBox="0 0 760 285" className="w-full h-auto" role="img" aria-label="Islam as Deen: Six Articles of Iman and Five Pillars of Islam">
+          <text x="380" y="22" textAnchor="middle" className="fill-slate-900 dark:fill-slate-100 text-[13.5px] font-semibold">
+            ISLAM AS A DEEN: IMAN (THE SEED) &amp; FIVE PILLARS (THE TREE)
+          </text>
+
+          {/* Top Bar */}
+          <rect x="20" y="36" width="720" height="36" rx="8" className="fill-teal-50 dark:fill-teal-950/50 stroke-teal-500" />
+          <text x="380" y="59" textAnchor="middle" className="fill-teal-900 dark:fill-teal-200 text-[11.5px] font-semibold">
+            Root Words: Salam (Peace) &amp; Silm (Surrender) · Deen = Complete Way of Life (Qur’an 3:19) · ‘Ibadah = Total Devotion
+          </text>
+
+          {/* Left Box: 6 Articles of Iman */}
+          <rect x="20" y="86" width="350" height="184" rx="10" className="fill-amber-50/70 dark:fill-amber-950/35 stroke-amber-500" strokeWidth="1.5" />
+          <text x="195" y="110" textAnchor="middle" className="fill-amber-900 dark:fill-amber-200 text-[12.5px] font-bold">Six Articles of Iman (Faith / Seed)</text>
+          <text x="38" y="135" className="fill-slate-800 dark:fill-slate-200 text-[11px]">1. Allah (Al Imanu Billah — Tawhid, As-Salam)</text>
+          <text x="38" y="157" className="fill-slate-800 dark:fill-slate-200 text-[11px]">2. Angels (Created of light · 10 named angels)</text>
+          <text x="38" y="179" className="fill-slate-800 dark:fill-slate-200 text-[11px]">3. Revealed Books (Tawrah, Zabur, Injil, Qur’an)</text>
+          <text x="38" y="201" className="fill-slate-800 dark:fill-slate-200 text-[11px]">4. Messengers (124,000 · 25 named · Seal: Muhammad)</text>
+          <text x="38" y="223" className="fill-slate-800 dark:fill-slate-200 text-[11px]">5. Day of Judgment (Qiyamah · Jannah &amp; Nar)</text>
+          <text x="38" y="245" className="fill-slate-800 dark:fill-slate-200 text-[11px]">6. Divine Decree (Al-Qadar — Non-fatalistic freedom)</text>
+
+          {/* Right Box: 5 Pillars of Islam */}
+          <rect x="390" y="86" width="350" height="184" rx="10" className="fill-slate-100 dark:fill-slate-800 stroke-slate-300 dark:stroke-slate-700" strokeWidth="1.5" />
+          <text x="565" y="110" textAnchor="middle" className="fill-slate-900 dark:fill-slate-100 text-[12.5px] font-bold">Five Pillars of Islam (Arkaanul Islam / Tree)</text>
+          <text x="408" y="138" className="fill-slate-800 dark:fill-slate-200 text-[11px]">1. Shahadatayn — Testimony of Oneness &amp; Prophethood</text>
+          <text x="408" y="164" className="fill-slate-800 dark:fill-slate-200 text-[11px]">2. Salah (5× Daily) — Erases class &amp; race barriers</text>
+          <text x="408" y="190" className="fill-slate-800 dark:fill-slate-200 text-[11px]">3. Zakah (Nisaab) — Purifies wealth &amp; cures plutolatry</text>
+          <text x="408" y="216" className="fill-slate-800 dark:fill-slate-200 text-[11px]">4. Sawm (Ramadhan) — Self-discipline &amp; empathy</text>
+          <text x="408" y="242" className="fill-slate-800 dark:fill-slate-200 text-[11px]">5. Hajj (Mecca) — Global fraternity &amp; non-bloodshed</text>
+        </svg>
+      );
+
+    case 'islam-peace-sources':
+      return (
+        <svg viewBox="0 0 760 255" className="w-full h-auto" role="img" aria-label="Four Pillars of Peace in Islam">
+          <text x="380" y="22" textAnchor="middle" className="fill-slate-900 dark:fill-slate-100 text-[13.5px] font-semibold">
+            THE CONCEPT OF PEACE IN ISLAM: FOUR FOUNDATIONAL SOURCES
+          </text>
+
+          {[
+            { x: 18, num: '1', title: 'Allah: As-Salam', q: 'Qur’an 59:23', d1: 'Peace is a Divine Name;', d2: 'source & return of peace' },
+            { x: 202, num: '2', title: 'The Qur’an', q: 'Qur’an 5:16 · 97:1-5', d1: 'Via Angel Jibreel; guides', d2: 'to Dar as-Salam (6:127)' },
+            { x: 386, num: '3', title: 'Prophet Muhammad', q: 'Qur’an 21:107 · 33:21', d1: 'Universal mercy to all', d2: 'creation (‘Alamin)' },
+            { x: 570, num: '4', title: 'Every Muslim', q: 'Qur’an 24:27 · 25:63', d1: 'Greets with Assalamu', d2: 'alaykum & lives humbly' },
+          ].map((c, idx) => (
+            <g key={idx}>
+              <rect x={c.x} y="42" width="172" height="136" rx="10" className={idx === 0 ? 'fill-teal-50 dark:fill-teal-950/60 stroke-teal-500' : 'fill-slate-100 dark:fill-slate-800 stroke-slate-300 dark:stroke-slate-700'} strokeWidth="1.5" />
+              <text x={c.x + 86} y="66" textAnchor="middle" className="fill-teal-700 dark:fill-teal-400 text-[11px] font-bold">Source {c.num}</text>
+              <text x={c.x + 86} y="90" textAnchor="middle" className="fill-slate-900 dark:fill-slate-100 text-[13px] font-bold">{c.title}</text>
+              <text x={c.x + 86} y="112" textAnchor="middle" className="fill-amber-700 dark:fill-amber-300 text-[10.5px] font-medium">{c.q}</text>
+              <text x={c.x + 86} y="136" textAnchor="middle" className="fill-slate-600 dark:fill-slate-400 text-[10.5px]">{c.d1}</text>
+              <text x={c.x + 86} y="152" textAnchor="middle" className="fill-slate-600 dark:fill-slate-400 text-[10.5px]">{c.d2}</text>
+            </g>
+          ))}
+
+          <rect x="18" y="194" width="724" height="44" rx="9" className="fill-slate-900 dark:fill-slate-800" />
+          <text x="380" y="220" textAnchor="middle" className="fill-white text-[11px] font-medium">
+            7 Prophetic Duties (Bukhari &amp; Muslim): Visit sick · Attend funerals · Bless sneezer · Aid weak · Help oppressed · Spread Salam · Fulfill oaths
+          </text>
+        </svg>
+      );
+
+    case 'stewardship-khalifa':
+      return (
+        <svg viewBox="0 0 760 265" className="w-full h-auto" role="img" aria-label="Islamic Stewardship Khalifa and Ecological Accountability">
+          <text x="380" y="22" textAnchor="middle" className="fill-slate-900 dark:fill-slate-100 text-[13.5px] font-semibold">
+            MAN AS VICEGERENT (KHALIFA): STEWARDSHIP &amp; ACCOUNTABILITY
+          </text>
+
+          <rect x="20" y="40" width="228" height="142" rx="10" className="fill-teal-50 dark:fill-teal-950/50 stroke-teal-500" strokeWidth="1.5" />
+          <text x="134" y="66" textAnchor="middle" className="fill-teal-900 dark:fill-teal-200 text-[12.5px] font-bold">1. Vicegerent (Khalifa)</text>
+          <text x="134" y="88" textAnchor="middle" className="fill-slate-700 dark:fill-slate-300 text-[10.5px]">Qur’an 2:30 · Trust on Earth</text>
+          <text x="134" y="112" textAnchor="middle" className="fill-slate-700 dark:fill-slate-300 text-[10.5px]">• Tawhid (Oneness) vs. Shirk</text>
+          <text x="134" y="132" textAnchor="middle" className="fill-slate-700 dark:fill-slate-300 text-[10.5px]">• World is “green &amp; pleasant”</text>
+          <text x="134" y="152" textAnchor="middle" className="fill-slate-700 dark:fill-slate-300 text-[10.5px]">• All creatures = God’s dependents</text>
+
+          <rect x="266" y="40" width="228" height="142" rx="10" className="fill-amber-50/70 dark:fill-amber-950/35 stroke-amber-500" strokeWidth="1.5" />
+          <text x="380" y="66" textAnchor="middle" className="fill-amber-900 dark:fill-amber-200 text-[12.5px] font-bold">2. Individual Accountability</text>
+          <text x="380" y="88" textAnchor="middle" className="fill-slate-700 dark:fill-slate-300 text-[10.5px]">Qur’an 53:38-41 · 17:15 · 54:53</text>
+          <text x="380" y="112" textAnchor="middle" className="fill-slate-700 dark:fill-slate-300 text-[10.5px]">• No soul bears another’s burden</text>
+          <text x="380" y="132" textAnchor="middle" className="fill-slate-700 dark:fill-slate-300 text-[10.5px]">• Every small &amp; great deed recorded</text>
+          <text x="380" y="152" textAnchor="middle" className="fill-slate-700 dark:fill-slate-300 text-[10.5px]">• Avoid extravagance (Al-Musrifun)</text>
+
+          <rect x="512" y="40" width="228" height="142" rx="10" className="fill-rose-50/70 dark:fill-rose-950/35 stroke-rose-400" strokeWidth="1.5" />
+          <text x="626" y="66" textAnchor="middle" className="fill-rose-800 dark:fill-rose-300 text-[12.5px] font-bold">3. Ban Ecological Mischief</text>
+          <text x="626" y="88" textAnchor="middle" className="fill-slate-700 dark:fill-slate-300 text-[10.5px]">Qur’an 7:56 · 30:41 · 2:11-12</text>
+          <text x="626" y="112" textAnchor="middle" className="fill-slate-700 dark:fill-slate-300 text-[10.5px]">• Protect 50-yr trees &amp; aquifers</text>
+          <text x="626" y="132" textAnchor="middle" className="fill-slate-700 dark:fill-slate-300 text-[10.5px]">• End dynamite/fingerling fishing</text>
+          <text x="626" y="152" textAnchor="middle" className="fill-slate-700 dark:fill-slate-300 text-[10.5px]">• Segregate &amp; compost daily waste</text>
+
+          <rect x="20" y="198" width="720" height="48" rx="9" className="fill-slate-100 dark:fill-slate-800 stroke-slate-300 dark:stroke-slate-700" />
+          <text x="380" y="218" textAnchor="middle" className="fill-slate-900 dark:fill-slate-100 text-[11.5px] font-semibold">
+            Hadith of Abi Sa’eed Al-Khudree — 3-Step Civic Duty When Seeing Harm:
+          </text>
+          <text x="380" y="236" textAnchor="middle" className="fill-teal-700 dark:fill-teal-300 text-[11px]">
+            1. Change it with your Hand (Action) → 2. With your Tongue (Speak Out) → 3. With your Heart (Weakest Iman)
+          </text>
+        </svg>
+      );
+
+    case 'islam-rights-haq':
+      return (
+        <svg viewBox="0 0 760 275" className="w-full h-auto" role="img" aria-label="Haq Concept: Rights and Responsibilities Across Five Spheres">
+          <text x="380" y="22" textAnchor="middle" className="fill-slate-900 dark:fill-slate-100 text-[13.5px] font-semibold">
+            HAQ (الحق): RECIPROCAL RIGHTS &amp; RESPONSIBILITIES IN ISLAM
+          </text>
+
+          <rect x="20" y="36" width="720" height="40" rx="8" className="fill-teal-600 dark:fill-teal-500" />
+          <text x="380" y="54" textAnchor="middle" className="fill-white text-[12px] font-bold">
+            Haq = Both Right &amp; Duty (Linked to Al Haq, “The Truth”) · Hadith of Salman &amp; Abu Darda’ (Bukhari)
+          </text>
+          <text x="380" y="69" textAnchor="middle" className="fill-teal-50 text-[10.5px]">
+            “Your Lord has a right on you, your soul &amp; body have a right on you, and your family has a right on you.”
+          </text>
+
+          {[
+            { x: 18, t: '1. Self', s1: 'Reason & spirituality', s2: 'Needs vs. Wants' },
+            { x: 165, t: '2. Family', s1: 'Spouses as “garment”', s2: 'Care & moral study' },
+            { x: 312, t: '3. Fellow Humans', s1: 'Equal Haq incl.', s2: 'non-Muslims & kin' },
+            { x: 459, t: '4. Women', s1: 'Equal soul & wealth;', s2: 'daughter/wife/mother' },
+            { x: 606, t: '5. Children', s1: 'Azan, Iqamah & Aqiqa;', s2: 'education & life' },
+          ].map((b, i) => (
+            <g key={i}>
+              <rect x={b.x} y="92" width="136" height="114" rx="10" className="fill-slate-100 dark:fill-slate-800 stroke-slate-300 dark:stroke-slate-700" strokeWidth="1.5" />
+              <text x={b.x + 68} y="122" textAnchor="middle" className="fill-teal-700 dark:fill-teal-300 text-[12px] font-bold">{b.t}</text>
+              <text x={b.x + 68} y="150" textAnchor="middle" className="fill-slate-700 dark:fill-slate-300 text-[10.5px]">{b.s1}</text>
+              <text x={b.x + 68} y="170" textAnchor="middle" className="fill-slate-600 dark:fill-slate-400 text-[10.5px]">{b.s2}</text>
+            </g>
+          ))}
+
+          <rect x="18" y="220" width="724" height="40" rx="8" className="fill-amber-50 dark:fill-amber-950/40 stroke-amber-500" />
+          <text x="380" y="244" textAnchor="middle" className="fill-amber-900 dark:fill-amber-200 text-[11px] font-medium">
+            Qur’an 4:36 &amp; 17:23-24: Worship God alone and uphold justice toward parents, kin, poor (Al-Masakin), neighbors, and wayfarers
+          </text>
+        </svg>
+      );
+
+    case 'jihad-levels':
+      return (
+        <svg viewBox="0 0 760 280" className="w-full h-auto" role="img" aria-label="Greater Inner Jihad vs Lesser Defensive Jihad and 5 Ulama Forms">
+          <text x="380" y="22" textAnchor="middle" className="fill-slate-900 dark:fill-slate-100 text-[13.5px] font-semibold">
+            JIHAD AS STRIVING FOR GOODNESS: GREATER VS. LESSER JIHAD
+          </text>
+
+          {/* Left: Greater Jihad */}
+          <rect x="20" y="40" width="348" height="156" rx="10" className="fill-teal-50 dark:fill-teal-950/50 stroke-teal-500" strokeWidth="1.5" />
+          <text x="194" y="64" textAnchor="middle" className="fill-teal-900 dark:fill-teal-200 text-[12.5px] font-bold">Greater / Inner Jihad (Jihad An-Nafs)</text>
+          <text x="40" y="90" className="fill-slate-700 dark:fill-slate-300 text-[11px]">• True meaning: Striving &amp; exerting effort in God’s way</text>
+          <text x="40" y="112" className="fill-slate-700 dark:fill-slate-300 text-[11px]">• Personal lifelong moral battle against ego, lust &amp; sin</text>
+          <text x="40" y="134" className="fill-slate-700 dark:fill-slate-300 text-[11px]">• Ibn Qayyim’s 4 Instruments: Heart, Tongue, Money, Hand</text>
+          <text x="40" y="156" className="fill-slate-700 dark:fill-slate-300 text-[11px]">• No compulsion in religion (Qur’an 2:256)</text>
+          <text x="40" y="178" className="fill-teal-700 dark:fill-teal-300 text-[10.5px] font-semibold">Hadrat Ali: Conquering inner desire = highest rank of faith</text>
+
+          {/* Right: Lesser Jihad */}
+          <rect x="392" y="40" width="348" height="156" rx="10" className="fill-slate-100 dark:fill-slate-800 stroke-slate-300 dark:stroke-slate-700" strokeWidth="1.5" />
+          <text x="566" y="64" textAnchor="middle" className="fill-slate-900 dark:fill-slate-100 text-[12.5px] font-bold">Lesser / Defensive Struggle (Jihad al-Qital)</text>
+          <text x="412" y="90" className="fill-slate-700 dark:fill-slate-300 text-[11px]">• NOT “Holy War” — strictly defensive last resort</text>
+          <text x="412" y="112" className="fill-slate-700 dark:fill-slate-300 text-[11px]">• Triggered only against aggression/eviction (Qur’an 22:39-41)</text>
+          <text x="412" y="134" className="fill-slate-700 dark:fill-slate-300 text-[11px]">• Requires legitimate authority &amp; ethical rules:</text>
+          <text x="412" y="156" className="fill-rose-700 dark:fill-rose-300 text-[11px]">• Bans harming civilians, women, children, monks &amp; crops</text>
+          <text x="412" y="178" className="fill-slate-600 dark:fill-slate-400 text-[10.5px] font-medium">Prisoners of war must be treated humanely</text>
+
+          {/* Bottom: 5 Forms */}
+          <rect x="20" y="210" width="720" height="52" rx="9" className="fill-amber-50 dark:fill-amber-950/40 stroke-amber-500" />
+          <text x="380" y="232" textAnchor="middle" className="fill-amber-900 dark:fill-amber-200 text-[11.5px] font-bold">
+            Five Forms Recognized by Classical Ulama (Diampuan):
+          </text>
+          <text x="380" y="250" textAnchor="middle" className="fill-slate-700 dark:fill-slate-300 text-[10.5px]">
+            1. Against Self (Nafs) · 2. Against Devil · 3. By the Tongue (Education) · 4. Against Aggression · 5. Against Hypocrisy &amp; Mischief
+          </text>
+        </svg>
+      );
+
+    case 'christian-shalom-intro':
+      return (
+        <svg viewBox="0 0 760 285" className="w-full h-auto" role="img" aria-label="Christ’s Concept of Peace: Three Approaches, Justice/Love/Worth, and 9 Peacemaker Traits">
+          <text x="380" y="22" textAnchor="middle" className="fill-slate-900 dark:fill-slate-100 text-[13.5px] font-semibold">
+            CHRIST’S CONCEPT OF PEACE, THREE APPROACHES &amp; PEACEMAKER TRAITS (pp. 89–92)
+          </text>
+
+          {/* Top Bar */}
+          <rect x="20" y="34" width="720" height="34" rx="8" className="fill-teal-600 dark:fill-teal-500" />
+          <text x="380" y="55" textAnchor="middle" className="fill-white text-[11px] font-semibold">
+            Hebrew Shalom = Wholeness, Health &amp; Healing · Luke 2:14 · Isaiah 2:4 (Plowshares) · Hosea 2:18 · KJV: 429 “peace” mentions
+          </text>
+
+          {/* Card 1: Jesus' 3 Approaches */}
+          <rect x="20" y="80" width="230" height="128" rx="10" className="fill-teal-50 dark:fill-teal-950/50 stroke-teal-500" strokeWidth="1.5" />
+          <text x="135" y="102" textAnchor="middle" className="fill-teal-900 dark:fill-teal-200 text-[12px] font-bold">Jesus’ 3 Peace Approaches</text>
+          <text x="135" y="117" textAnchor="middle" className="fill-teal-700 dark:fill-teal-300 text-[9.5px]">(Castro &amp; Galace, 2008)</text>
+          <text x="32" y="138" className="fill-slate-800 dark:fill-slate-200 text-[10.5px] font-medium">1. Rejects Violence (Matt 26:51-52)</text>
+          <text x="32" y="160" className="fill-slate-800 dark:fill-slate-200 text-[10.5px] font-medium">2. Love &amp; Reconciliation (Matt 5:43-44;</text>
+          <text x="44" y="173" className="fill-slate-600 dark:fill-slate-400 text-[9.5px]">John 13:34; Romans 12:17-21)</text>
+          <text x="32" y="193" className="fill-slate-800 dark:fill-slate-200 text-[10.5px] font-medium">3. Transforming Initiatives (Matt 5:39-41)</text>
+
+          {/* Card 2: Related Peace Concepts */}
+          <rect x="265" y="80" width="230" height="128" rx="10" className="fill-amber-50/75 dark:fill-amber-950/35 stroke-amber-500" strokeWidth="1.5" />
+          <text x="380" y="102" textAnchor="middle" className="fill-amber-900 dark:fill-amber-200 text-[12px] font-bold">Core Peace Pillars (p. 91)</text>
+          <text x="277" y="126" className="fill-slate-800 dark:fill-slate-200 text-[10.5px] font-semibold">• Justice &amp; Righteousness</text>
+          <text x="287" y="140" className="fill-slate-600 dark:fill-slate-400 text-[9.5px]">Psalms 85:10 · Isaiah 32:17 (prelude)</text>
+          <text x="277" y="160" className="fill-slate-800 dark:fill-slate-200 text-[10.5px] font-semibold">• Love as Relationship Essence</text>
+          <text x="287" y="174" className="fill-slate-600 dark:fill-slate-400 text-[9.5px]">1 Cor 13:4-5 · Warren (2002)</text>
+          <text x="277" y="194" className="fill-slate-800 dark:fill-slate-200 text-[10.5px] font-semibold">• Human Worth (Gen 1:27-28)</text>
+
+          {/* Card 3: Beatitude & Colossians 3 */}
+          <rect x="510" y="80" width="230" height="128" rx="10" className="fill-slate-100 dark:fill-slate-800 stroke-slate-300 dark:stroke-slate-700" strokeWidth="1.5" />
+          <text x="625" y="102" textAnchor="middle" className="fill-slate-900 dark:fill-slate-100 text-[12px] font-bold">Peaceful Living (p. 92)</text>
+          <text x="522" y="126" className="fill-teal-700 dark:fill-teal-300 text-[10.5px] font-semibold">Matthew 5:9 Beatitude:</text>
+          <text x="522" y="141" className="fill-slate-700 dark:fill-slate-300 text-[10px]">“Blessed are the peacemakers…”</text>
+          <text x="522" y="163" className="fill-slate-800 dark:fill-slate-200 text-[10.5px] font-semibold">Colossians 3:8 &amp; 3:15:</text>
+          <text x="522" y="177" className="fill-slate-600 dark:fill-slate-400 text-[9.5px]">Put off anger, wrath, malice &amp; slander;</text>
+          <text x="522" y="191" className="fill-slate-600 dark:fill-slate-400 text-[9.5px]">let the peace of God rule your hearts</text>
+
+          {/* Bottom Bar: 9 Traits */}
+          <rect x="20" y="220" width="720" height="52" rx="9" className="fill-slate-900 dark:fill-slate-800" />
+          <text x="380" y="241" textAnchor="middle" className="fill-teal-300 text-[11px] font-bold">
+            Nine Traits of Peacemakers (p. 92):
+          </text>
+          <text x="380" y="259" textAnchor="middle" className="fill-white text-[10px]">
+            Moral Purity · Gentleness · Impartial &amp; Sincere · Peaceable · Humility · Extra Mile · Gospel Growth · Selfless · Wise Speech
+          </text>
+        </svg>
+      );
+
+    case 'world-religions-peace':
+      return (
+        <svg viewBox="0 0 760 325" className="w-full h-auto" role="img" aria-label="Peace Concepts Across Five Major Religions: Confucianism, Taoism, Buddhism, Hinduism, Jainism">
+          <text x="380" y="22" textAnchor="middle" className="fill-slate-900 dark:fill-slate-100 text-[13.5px] font-semibold">
+            PEACE IN FIVE MAJOR RELIGIONS OF THE WORLD (Module 2 Lesson 7, pp. 93–103)
+          </text>
+
+          {/* Top Bar: Universals */}
+          <rect x="20" y="34" width="720" height="32" rx="8" className="fill-teal-50 dark:fill-teal-950/60 stroke-teal-500" />
+          <text x="380" y="54" textAnchor="middle" className="fill-teal-900 dark:fill-teal-200 text-[11px] font-semibold">
+            Shared “Universals”: Golden Rule (Reciprocity) &amp; Non-Maleficence (“Do No Harm”) · Rights · Justice · Charity
+          </text>
+
+          {/* Top Row: 3 traditions */}
+          <rect x="20" y="78" width="230" height="114" rx="10" className="fill-amber-50/70 dark:fill-amber-950/35 stroke-amber-500" strokeWidth="1.5" />
+          <text x="135" y="100" textAnchor="middle" className="fill-amber-900 dark:fill-amber-200 text-[12px] font-bold">1. Confucianism (551–479 B.C.)</text>
+          <text x="32" y="121" className="fill-slate-800 dark:fill-slate-200 text-[10.5px]">• Jen: benevolence &amp; humaneness</text>
+          <text x="32" y="139" className="fill-slate-800 dark:fill-slate-200 text-[10.5px]">• Chun-tzu &amp; Li: moral suasion</text>
+          <text x="32" y="157" className="fill-slate-800 dark:fill-slate-200 text-[10.5px]">• Chung-yung (Tzu-hsu): Golden Mean</text>
+          <text x="32" y="175" className="fill-slate-600 dark:fill-slate-400 text-[10px]">• Mo Tzu: universal love (agape)</text>
+
+          <rect x="265" y="78" width="230" height="114" rx="10" className="fill-teal-50 dark:fill-teal-950/50 stroke-teal-500" strokeWidth="1.5" />
+          <text x="380" y="100" textAnchor="middle" className="fill-teal-900 dark:fill-teal-200 text-[12px] font-bold">2. Taoism (Lao Tzu · Warring States)</text>
+          <text x="277" y="121" className="fill-slate-800 dark:fill-slate-200 text-[10.5px]">• Tao (Way) &amp; Te (softness / water)</text>
+          <text x="277" y="139" className="fill-slate-800 dark:fill-slate-200 text-[10.5px]">• Yin &amp; Yang: cosmic complementarity</text>
+          <text x="277" y="157" className="fill-slate-800 dark:fill-slate-200 text-[10.5px]">• Wu-wei: spontaneous non-forcing</text>
+          <text x="277" y="175" className="fill-slate-600 dark:fill-slate-400 text-[10px]">• “Governs best who governs least”</text>
+
+          <rect x="510" y="78" width="230" height="114" rx="10" className="fill-sky-50/75 dark:fill-sky-950/35 stroke-sky-500" strokeWidth="1.5" />
+          <text x="625" y="100" textAnchor="middle" className="fill-sky-900 dark:fill-sky-200 text-[12px] font-bold">3. Buddhism (560–480 B.C.)</text>
+          <text x="522" y="121" className="fill-slate-800 dark:fill-slate-200 text-[10.5px]">• Trilaksana: anitya, dukha, anatman</text>
+          <text x="522" y="139" className="fill-slate-800 dark:fill-slate-200 text-[10.5px]">• Four Noble Truths (stop craving)</text>
+          <text x="522" y="157" className="fill-slate-800 dark:fill-slate-200 text-[10.5px]">• Eightfold Path (ashtangika-marga)</text>
+          <text x="522" y="175" className="fill-slate-600 dark:fill-slate-400 text-[10px]">• Nirvana: peace ending samsara</text>
+
+          {/* Bottom Row: 2 wider traditions */}
+          <rect x="20" y="204" width="352" height="108" rx="10" className="fill-slate-100 dark:fill-slate-800 stroke-slate-300 dark:stroke-slate-700" strokeWidth="1.5" />
+          <text x="196" y="226" textAnchor="middle" className="fill-slate-900 dark:fill-slate-100 text-[12px] font-bold">4. Hinduism (Vedas · Upanishads · Gita)</text>
+          <text x="34" y="247" className="fill-slate-800 dark:fill-slate-200 text-[10.5px]">• Shruti (4 Vedas: Rig, Sama, Yajur, Atharva) &amp; Upanishads</text>
+          <text x="34" y="266" className="fill-slate-800 dark:fill-slate-200 text-[10.5px]">• Dharma (duty/justice) · Rama-rajya (Gandhi’s ideal reign)</text>
+          <text x="34" y="285" className="fill-slate-800 dark:fill-slate-200 text-[10.5px]">• Karma: “Violence begets violence; love begets love”</text>
+
+          <rect x="388" y="204" width="352" height="108" rx="10" className="fill-emerald-50/75 dark:fill-emerald-950/35 stroke-emerald-500" strokeWidth="1.5" />
+          <text x="564" y="226" textAnchor="middle" className="fill-emerald-900 dark:fill-emerald-200 text-[12px] font-bold">5. Jainism (Mahavira · Nastika School)</text>
+          <text x="402" y="247" className="fill-slate-800 dark:fill-slate-200 text-[10.5px]">• Jiva (soul), Three Jewels (knowledge, faith, pure conduct)</text>
+          <text x="402" y="266" className="fill-slate-800 dark:fill-slate-200 text-[10.5px]">• Five Vows led by Ahimsa (nonharming in action &amp; intent)</text>
+          <text x="402" y="285" className="fill-slate-800 dark:fill-slate-200 text-[10.5px]">• Satya, Asteya, Brahmacarya, Aparigraha · Inspired Gandhi</text>
+        </svg>
+      );
+
+    case 'interfaith-peace-matrix':
+      return (
+        <svg viewBox="0 0 760 275" className="w-full h-auto" role="img" aria-label="Interfaith Similarities Across Islam, Christianity, and Indigenous Peoples">
+          <text x="380" y="22" textAnchor="middle" className="fill-slate-900 dark:fill-slate-100 text-[13.5px] font-semibold">
+            INTERFAITH PEACE CONVERGENCE: ISLAM, CHRISTIANITY &amp; IPs (pp. 104–106)
+          </text>
+
+          {/* Top Bar: Appleby & Gellner */}
+          <rect x="20" y="34" width="720" height="34" rx="8" className="fill-slate-100 dark:fill-slate-800 stroke-slate-300 dark:stroke-slate-700" />
+          <text x="380" y="55" textAnchor="middle" className="fill-slate-800 dark:fill-slate-200 text-[10.5px] font-semibold">
+            Appleby (2000): Substantive (doctrine) + Functional (ethics) · Ernest Gellner: Shared ritual &amp; community loyalty drive peace
+          </text>
+
+          {/* 3 Columns */}
+          <rect x="20" y="80" width="228" height="134" rx="10" className="fill-teal-50 dark:fill-teal-950/50 stroke-teal-500" strokeWidth="1.5" />
+          <text x="134" y="102" textAnchor="middle" className="fill-teal-900 dark:fill-teal-200 text-[12.5px] font-bold">Islam</text>
+          <text x="32" y="124" className="fill-slate-700 dark:fill-slate-300 text-[10.5px]">• Peace = Justice &amp; security for all</text>
+          <text x="32" y="144" className="fill-slate-700 dark:fill-slate-300 text-[10.5px]">• Nested chain: Conscience →</text>
+          <text x="40" y="158" className="fill-slate-600 dark:fill-slate-400 text-[9.5px]">Home → Community → Gov → World</text>
+          <text x="32" y="179" className="fill-slate-700 dark:fill-slate-300 text-[10.5px]">• Harmony with Creator &amp; soul</text>
+
+          <rect x="266" y="80" width="228" height="134" rx="10" className="fill-sky-50/75 dark:fill-sky-950/35 stroke-sky-500" strokeWidth="1.5" />
+          <text x="380" y="102" textAnchor="middle" className="fill-sky-900 dark:fill-sky-200 text-[12.5px] font-bold">Christianity</text>
+          <text x="278" y="124" className="fill-slate-700 dark:fill-slate-300 text-[10.5px]">• Luke 2:14 · Glory &amp; peace on earth</text>
+          <text x="278" y="144" className="fill-slate-700 dark:fill-slate-300 text-[10.5px]">• Matt 5:9 · Kingdom Constitution</text>
+          <text x="278" y="164" className="fill-slate-700 dark:fill-slate-300 text-[10.5px]">• John 14:27 &amp; 20:21 · Peace gift</text>
+          <text x="278" y="184" className="fill-slate-700 dark:fill-slate-300 text-[10.5px]">• Rom 14:17 · Justice, peace &amp; joy</text>
+
+          <rect x="512" y="80" width="228" height="134" rx="10" className="fill-amber-50/70 dark:fill-amber-950/35 stroke-amber-500" strokeWidth="1.5" />
+          <text x="626" y="102" textAnchor="middle" className="fill-amber-900 dark:fill-amber-200 text-[12.5px] font-bold">Indigenous Peoples (Lumads)</text>
+          <text x="524" y="124" className="fill-slate-700 dark:fill-slate-300 text-[10.5px]">• Reverence for land &amp; creation</text>
+          <text x="524" y="144" className="fill-slate-700 dark:fill-slate-300 text-[10.5px]">• Land shared with spirits &amp; God</text>
+          <text x="524" y="164" className="fill-slate-700 dark:fill-slate-300 text-[10.5px]">• Collective restorative justice</text>
+          <text x="524" y="184" className="fill-slate-700 dark:fill-slate-300 text-[10.5px]">• Repair what you break · Discernment</text>
+
+          {/* Bottom Convergence Bar */}
+          <rect x="20" y="226" width="720" height="36" rx="8" className="fill-teal-600 dark:fill-teal-500" />
+          <text x="380" y="248" textAnchor="middle" className="fill-white text-[11px] font-semibold">
+            Common Bridge: Inner Conscience · Sacred Stewardship of Land · Restorative Reconciliation · Justice Without Discrimination
+          </text>
+        </svg>
+      );
+
+    case 'universal-values-wheel':
+      return (
+        <svg viewBox="0 0 760 285" className="w-full h-auto" role="img" aria-label="Nine Common Universal Values and Five Greek Forms of Love">
+          <text x="380" y="22" textAnchor="middle" className="fill-slate-900 dark:fill-slate-100 text-[13.5px] font-semibold">
+            NINE COMMON UNIVERSAL VALUES &amp; FIVE GREEK FORMS OF LOVE (pp. 107–108)
+          </text>
+
+          {/* Left 3x3 Grid: 9 Universal Values */}
+          {[
+            { c: 0, r: 0, n: '1. Love', d: 'Care, affection & bond' },
+            { c: 1, r: 0, n: '2. Compassion', d: 'Kindness to marginalized' },
+            { c: 2, r: 0, n: '3. Openness', d: 'Respect rich diversity' },
+            { c: 0, r: 1, n: '4. Harmony', d: 'God, self, others, earth' },
+            { c: 1, r: 1, n: '5. Gratitude', d: 'Readiness to return good' },
+            { c: 2, r: 1, n: '6. Interdependence', d: 'Shared common goals' },
+            { c: 0, r: 2, n: '7. Empathy', d: 'In another’s shoes' },
+            { c: 1, r: 2, n: '8. Caring & Sharing', d: 'Give to those in need' },
+            { c: 2, r: 2, n: '9. Spirituality', d: 'Faithfulness & tradition' },
+          ].map((v, idx) => {
+            const x = 20 + v.c * 158;
+            const y = 40 + v.r * 78;
+            return (
+              <g key={idx}>
+                <rect
+                  x={x}
+                  y={y}
+                  width="148"
+                  height="68"
+                  rx="9"
+                  className={idx === 0 ? 'fill-teal-600 dark:fill-teal-500' : 'fill-slate-100 dark:fill-slate-800 stroke-slate-300 dark:stroke-slate-700'}
+                  strokeWidth="1.5"
+                />
+                <text
+                  x={x + 74}
+                  y={y + 28}
+                  textAnchor="middle"
+                  className={idx === 0 ? 'fill-white text-[11.5px] font-bold' : 'fill-teal-800 dark:fill-teal-300 text-[11.5px] font-bold'}
+                >
+                  {v.n}
+                </text>
+                <text
+                  x={x + 74}
+                  y={y + 47}
+                  textAnchor="middle"
+                  className={idx === 0 ? 'fill-teal-50 text-[9.5px]' : 'fill-slate-600 dark:fill-slate-400 text-[9.5px]'}
+                >
+                  {v.d}
+                </text>
+              </g>
+            );
+          })}
+
+          {/* Right Panel: 5 Ancient Greek Forms of Love */}
+          <rect x="502" y="40" width="238" height="224" rx="10" className="fill-amber-50/75 dark:fill-amber-950/35 stroke-amber-500" strokeWidth="1.5" />
+          <text x="621" y="65" textAnchor="middle" className="fill-amber-900 dark:fill-amber-200 text-[12px] font-bold">
+            Five Greek Loves (OED, p. 107)
+          </text>
+          <text x="518" y="94" className="fill-slate-800 dark:fill-slate-200 text-[11px] font-semibold">1. Storge —</text>
+          <text x="588" y="94" className="fill-slate-600 dark:fill-slate-400 text-[10.5px]">Familial / kin affection</text>
+
+          <text x="518" y="124" className="fill-slate-800 dark:fill-slate-200 text-[11px] font-semibold">2. Philia —</text>
+          <text x="582" y="124" className="fill-slate-600 dark:fill-slate-400 text-[10.5px]">Friendly bond &amp; loyalty</text>
+
+          <text x="518" y="154" className="fill-slate-800 dark:fill-slate-200 text-[11px] font-semibold">3. Eros —</text>
+          <text x="572" y="154" className="fill-slate-600 dark:fill-slate-400 text-[10.5px]">Romantic love &amp; desire</text>
+
+          <text x="518" y="184" className="fill-slate-800 dark:fill-slate-200 text-[11px] font-semibold">4. Xenia —</text>
+          <text x="578" y="184" className="fill-slate-600 dark:fill-slate-400 text-[10.5px]">Guest / hospitality love</text>
+
+          <text x="518" y="214" className="fill-teal-700 dark:fill-teal-300 text-[11px] font-bold">5. Agape —</text>
+          <text x="582" y="214" className="fill-slate-700 dark:fill-slate-300 text-[10.5px]">Unconditional Divine love</text>
+
+          <text x="621" y="247" textAnchor="middle" className="fill-slate-500 dark:fill-slate-400 text-[9.5px]">
+            (Castro &amp; Galace, 2010; OED)
+          </text>
+        </svg>
+      );
   }
 };

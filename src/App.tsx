@@ -393,7 +393,7 @@ export default function App() {
       {/* Clean Minimal Footer with clearance for bottom floating dock */}
       <footer className="no-print border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 pb-20 sm:pb-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 py-4 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-slate-500 dark:text-slate-400">
-          <span>FPE 101: Fundamentals of Peace Education · Modules 3, 4 &amp; 5 Exam Workbook</span>
+          <span>FPE 101: Fundamentals of Peace Education · Modules 1–5 Exam Workbook</span>
           <span>Progress auto-saved locally in your browser</span>
         </div>
       </footer>

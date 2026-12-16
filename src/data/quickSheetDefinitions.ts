@@ -1,3 +1,5 @@
+import { ModuleId } from '../types/study';
+
 export interface QuickDefinitionSubItem {
   word: string;
   meaning: string;
@@ -15,7 +17,7 @@ export interface QuickDefinitionEntry {
 
 export interface QuickSheetGroup {
   id: string;
-  moduleId: 3 | 4 | 5;
+  moduleId: ModuleId;
   lessonId: string;
   lessonNumber: number;
   lessonTitle: string;
@@ -25,6 +27,258 @@ export interface QuickSheetGroup {
 }
 
 export const QUICK_SHEET_GROUPS: QuickSheetGroup[] = [
+  // =========================================================================
+  // MODULE 1 (4 LESSONS)
+  // =========================================================================
+  {
+    id: 'qs-m1-l1',
+    moduleId: 1,
+    lessonId: 'm1-l1',
+    lessonNumber: 1,
+    lessonTitle: 'Peace Education',
+    title: 'Module 1 · Lesson 1 — Peace Education',
+    subtitle: 'History (WWI–UNESCO 1946–CRC 1989), scholar definitions, 10 branches, and Miriam College rationales (pp. 37–45).',
+    entries: [
+      {
+        id: 'm1-peace-ed-core',
+        word: 'Peace Education ("Soul of Education" — Mukhopadhyay, 2005)',
+        meaning:
+          'Holistic educational effort countering war in human minds; Miriam College (Castro & Galace, 2010) grounds it as both a Practical Alternative and an Ethical Imperative.',
+        shortMeaning: '"Soul of education"; Practical Alternative + Ethical Imperative.',
+        subItems: [
+          {
+            word: 'Betty Reardon (1988)',
+            meaning: 'Develops "planetary consciousness" so learners reshape social structures and thought patterns as global citizens.',
+            shortMeaning: 'Cultivates "planetary consciousness."',
+          },
+          {
+            word: 'Paulo Freire (2006)',
+            meaning: 'Education for "conscientisation"—critical awareness of oppression joined with liberating action.',
+            shortMeaning: 'Critical awareness ("conscientisation").',
+          },
+          {
+            word: 'Historical Milestones',
+            meaning: 'WWI NGOs/Int. Institute of Intellectual Cooperation → WWII Hiroshima/Holocaust → UN & UNESCO (1946) + Montessori → UN CRC (1989).',
+            shortMeaning: 'WWI → WWII/UNESCO (1946) + Montessori → CRC (1989).',
+          },
+          {
+            word: '10 Branches of Peace Education',
+            meaning: 'Disarmament (IANSA/PhilANSA), Human Rights (UDHR/CEDAW/CRC), Global (Fersh), Conflict Resolution (Jones/Galace), Multicultural, Intl. Understanding, Interfaith (1893/Puett), Development (Harris), Gender-Fair (Moffat), Environmental (Galang).',
+            shortMeaning: 'Ten themes from Disarmament and Human Rights to Interfaith and Ecology.',
+          },
+        ],
+      },
+    ],
+  },
+  {
+    id: 'qs-m1-l2',
+    moduleId: 1,
+    lessonId: 'm1-l2',
+    lessonNumber: 2,
+    lessonTitle: 'Peace: Definitions and Concepts',
+    subtitle: 'Latin pax, Hugo Grotius (1625), Hicks (1987), Galtung’s Positive Peace Theory, and p. 48 chart (pp. 46–48).',
+    entries: [
+      {
+        id: 'm1-neg-pos-peace',
+        word: 'Negative Peace vs. Positive Peace (p. 48)',
+        meaning:
+          'Negative Peace ends Direct Violence (absent war/assault; Hugo Grotius, 1625); Positive Peace removes Structural, Socio-Cultural, and Ecological Violence through justice, equality, and human/ecological well-being (Galtung; Castro & Galace, 2010).',
+        shortMeaning: 'Absence of Direct Violence vs. removal of Structural, Socio-Cultural & Ecological Violence.',
+      },
+    ],
+  },
+  {
+    id: 'qs-m1-l3',
+    moduleId: 1,
+    lessonId: 'm1-l3',
+    lessonNumber: 3,
+    lessonTitle: 'Components of Peace',
+    subtitle: 'Four interrelated harmonies (God, Self, Others/kapwa, Nature) and p. 51 concentric levels (pp. 49–52).',
+    entries: [
+      {
+        id: 'm1-four-components',
+        word: 'Four Components of Peace & Kapwa (p. 51)',
+        meaning:
+          '(1) Harmony with God/Sacred Source, (2) Harmony with Self (Personal Peace: self-respect, love, hope), (3) Harmony with Others (Interpersonal & Intergroup Peace via Filipino kapwa—"there is no Other"), and (4) Harmony with Nature (sustainable, simple living).',
+        shortMeaning: 'God, Self, Others (kapwa), and Nature mapped from Personal to Earth & Beyond.',
+      },
+    ],
+  },
+  {
+    id: 'qs-m1-l4',
+    moduleId: 1,
+    lessonId: 'm1-l4',
+    lessonNumber: 4,
+    lessonTitle: 'Culture of Peace',
+    subtitle: '1989 Yamoussoukro origin, UNESCO (1999), Cawagas & Toh Flower-Petal Model (2002), and Integral Model (pp. 53–55).',
+    entries: [
+      {
+        id: 'm1-culture-models',
+        word: 'Three Culture of Peace Models',
+        meaning:
+          'Coined at 1989 Yamoussoukro Congress. UNESCO (1999) lists 8 Action Areas (critiqued for omitting inner peace); Cawagas & Toh (2002, p. 55) surround "Educating for a culture of peace" with 6 petals including Inner Peace; UPEACE Integral Model centers the human person.',
+        shortMeaning: 'UNESCO (8 areas) vs. Flower-Petal (6 petals + inner peace) vs. UPEACE Integral.',
+      },
+    ],
+  },
+
+  // =========================================================================
+  // MODULE 2 (9 LESSONS, pp. 56–108)
+  // =========================================================================
+  {
+    id: 'qs-m2-l1',
+    moduleId: 2,
+    lessonId: 'm2-l1',
+    lessonNumber: 1,
+    lessonTitle: 'The Fundamental Teachings of Islam',
+    subtitle: 'Salam/Silm, 4 meanings of Deen, 6 Articles of Iman (seed), and 5 Pillars (tree) (pp. 56–64).',
+    entries: [
+      {
+        id: 'm2-iman-pillars',
+        word: 'Iman (Seed) & Five Pillars of Islam (Tree)',
+        meaning:
+          'Islam (from Salam=peace, Silm=surrender) is a complete Deen (Qur’an 3:19). Inward Iman spans 6 Articles (Allah/Tawhid, 10 named Angels of light, 4 Kutub [Tawrah, Zabur, Injil, Qur’an revealed 23 yrs], 124,000/25 named Messengers ending with Khatam-an-Nabiyyin Muhammad, Qiyamah, non-fatalistic Al-Qadar) nourishing 5 Pillars (Shahadatayn, Salah, Zakah above Nisaab curing plutolatry, Sawm, Hajj).',
+        shortMeaning: '6 Articles of Faith (seed) + 5 Pillars (Shahadatayn, Salah, Zakah, Sawm, Hajj).',
+      },
+    ],
+  },
+  {
+    id: 'qs-m2-l2',
+    moduleId: 2,
+    lessonId: 'm2-l2',
+    lessonNumber: 2,
+    lessonTitle: 'The Concept of Peace in Islam',
+    subtitle: 'As-Salam (59:23), Dar as-Salam (6:127), Prophet as universal mercy (21:107), and 7 Prophetic duties (pp. 65–69).',
+    entries: [
+      {
+        id: 'm2-peace-sources',
+        word: 'Four Islamic Sources of Peace & 7 Commands',
+        meaning:
+          '(1) Allah as As-Salam (59:23), (2) Qur’an via Jibreel guiding to Dar as-Salam (6:127; 97:1-5), (3) Muhammad as mercy to ‘Alamin (21:107), (4) Every Muslim greeting with Assalamu alaykum (24:27; 4:86; 25:63) & fulfilling 7 duties (sick, funerals, sneezer, weak, oppressed, salam, oaths).',
+        shortMeaning: 'Allah (As-Salam), Qur’an, Prophet (‘Alamin), and Muslims spreading salam.',
+      },
+    ],
+  },
+  {
+    id: 'qs-m2-l3',
+    moduleId: 2,
+    lessonId: 'm2-l3',
+    lessonNumber: 3,
+    lessonTitle: 'Stewardship and Accountability',
+    subtitle: 'Khalifa (2:30), individual accountability (53:38-41), ban on ecological fasad (7:56; 30:41), Abi Sa’eed Hadith (pp. 70–76).',
+    entries: [
+      {
+        id: 'm2-khalifa',
+        word: 'Khalifa (Vicegerent), Tawhid & Abi Sa’eed’s 3-Step Duty',
+        meaning:
+          'Humankind is Allah’s accountable trustee (2:30; 53:38-41) forbidden from ecological mischief (fasad: dynamite fishing, felling 50-yr trees, Al-Musrifun waste). Witnessing harm: correct by (1) Hand, (2) Tongue, or (3) Heart (weakest Iman).',
+        shortMeaning: 'Accountable Earth steward banning ecological fasad; act by Hand → Tongue → Heart.',
+      },
+    ],
+  },
+  {
+    id: 'qs-m2-l4',
+    moduleId: 2,
+    lessonId: 'm2-l4',
+    lessonNumber: 4,
+    lessonTitle: 'Rights and Responsibilities',
+    subtitle: 'Haq, Needs vs. Wants, Badawi’s Women’s Rights, and Children’s Birth Rites (pp. 77–85).',
+    entries: [
+      {
+        id: 'm2-haq-rights',
+        word: 'Haq & Protections for Women and Children',
+        meaning:
+          'Haq unites rights & responsibilities (Salman & Abu Darda’ Hadith). Women hold equal spiritual rank (4:1; shared Eden 2:36-37), full property rights, contextual inheritance (4:11), and anti-infanticide protection (81:8-9). Children receive Azan (right ear) & Iqamah (left ear), Day 7 Aqiqa, ban on abortion (17:31), and upbringing/education.',
+        shortMeaning: 'Unified Haq balancing self, family, non-Muslims, women’s equity & children’s rights.',
+      },
+    ],
+  },
+  {
+    id: 'qs-m2-l5',
+    moduleId: 2,
+    lessonId: 'm2-l5',
+    lessonNumber: 5,
+    lessonTitle: 'Jihad and Peace',
+    subtitle: 'Moral striving (29:6), 5 Ulama forms, Ibn Qayyim’s 4 tools, and Greater vs. Lesser Jihad (pp. 86–89).',
+    entries: [
+      {
+        id: 'm2-jihad-chart',
+        word: 'Greater (Inner) Jihad vs. Lesser (Defensive Qital)',
+        meaning:
+          'Jihad means striving, NOT "holy war" (2:256 forbids compulsion). Classical Ulama cite 5 forms (Nafs, Devil, Tongue, Aggression, Hypocrisy); Ibn Qayyim names Heart, Tongue, Money, Hand. Diampuan distinguishes lifelong Jihad An-Nafs from strictly defensive Qital (22:39-41) protecting civilians, monks, and crops.',
+        shortMeaning: 'Moral self-mastery (Greater) vs. strictly regulated defensive Qital (Lesser).',
+      },
+    ],
+  },
+  {
+    id: 'qs-m2-l6',
+    moduleId: 2,
+    lessonId: 'm2-l6',
+    lessonNumber: 6,
+    lessonTitle: 'Christ’s Concept of Peace and Approaches with Others',
+    subtitle: 'Shalom, Jesus’ 3 peace approaches (Castro & Galace, 2008), Justice/Love/Worth, Beatitudes & 9 traits (pp. 89–92).',
+    entries: [
+      {
+        id: 'm2-shalom-intro',
+        word: 'Biblical Shalom, Jesus’ 3 Approaches & 9 Traits',
+        meaning:
+          'Hebrew Shalom means wholeness, health, and healing (Isa 2:4; Hos 2:18; Luke 2:14; KJV "peace" 429x). Castro & Galace (2008) detail Jesus’ 3 approaches: (1) reject violence (Matt 26:51-52), (2) love/reconciliation over retaliation (Matt 5:43-44; Rom 12:17-21), (3) transforming initiatives (Matt 5:39-41)—grounded in Justice (Ps 85:10), Love (1 Cor 13:4-5; Warren), Human Worth (Gen 1:27-28), Matt 5:9, Col 3:8/15, and 9 peacemaker traits.',
+        shortMeaning: 'Shalom (wholeness), 3 Gospel peace approaches, Justice/Love/Worth, and 9 traits.',
+      },
+    ],
+  },
+  {
+    id: 'qs-m2-l7',
+    moduleId: 2,
+    lessonId: 'm2-l7',
+    lessonNumber: 7,
+    lessonTitle: 'Peace in Other Major Religions of the World',
+    subtitle: 'Universals, Confucianism (jen/chung-yung), Taoism (wu-wei/Yin-Yang), Buddhism, Hinduism & Jainism (pp. 93–103).',
+    entries: [
+      {
+        id: 'm2-world-religions',
+        word: 'Universals & Five Major Religious Peace Traditions',
+        meaning:
+          'All major faiths share two Universals: the Golden Rule and non-maleficence ("Do no harm"). Confucianism: jen, chun-tzu, li, chung-yung (Tzu-hsu) vs. Mo Tzu’s universal agape. Taoism: Lao Tzu, Tao, Te (water/softness), Yin–Yang, wu-wei. Buddhism: trilaksana (anitya, dukha, anatman), Four Noble Truths, Eightfold Path, Nirvana. Hinduism: shruti Vedas, Upanishads, dharma (Rama-rajya), karma. Jainism: Mahavira (nastika), jiva, Three Jewels, Five Vows led by radical ahimsa (sallekhana, Gandhi root).',
+        shortMeaning: 'Golden Rule + Do No Harm uniting Confucian, Taoist, Buddhist, Hindu & Jain ethics.',
+      },
+    ],
+  },
+  {
+    id: 'qs-m2-l8',
+    moduleId: 2,
+    lessonId: 'm2-l8',
+    lessonNumber: 8,
+    lessonTitle: 'Similarities in Islam, Christianity, and Other Spiritual Beliefs',
+    subtitle: 'Appleby (2000) substantive vs. functional, Gellner, and the 3-way Islam/Christianity/Lumad matrix (pp. 104–106).',
+    entries: [
+      {
+        id: 'm2-interfaith-matrix',
+        word: 'Appleby, Gellner & Islam–Christianity–Lumad Convergence',
+        meaning:
+          'Appleby (2000) pairs substantive doctrine with functional ethics; Gellner highlights shared ritual/loyalty. Islam ties justice/security from conscience → home → community → government → world peace. Christianity cites Luke 2:14, Matt 5:9 (Kingdom Constitution), John 14:27, John 20:21, and Rom 14:17. Lumads/IPs revere land as God’s sacred gift and practice restorative forgiveness ("If you break something, you repair it"; sentence only after knowing the cause).',
+        shortMeaning: 'Functional ethics & convergence of Islamic nested peace, Gospel texts, and Lumad repair.',
+      },
+    ],
+  },
+  {
+    id: 'qs-m2-l9',
+    moduleId: 2,
+    lessonId: 'm2-l9',
+    lessonNumber: 9,
+    lessonTitle: 'Common Universal Values among Other Spiritual Traditions',
+    subtitle: 'Nine Common Universal Values (Castro & Galace, 2010) and Five Ancient Greek Loves (pp. 107–108).',
+    entries: [
+      {
+        id: 'm2-universal-values',
+        word: '9 Universal Values & 5 Greek Loves (OED)',
+        meaning:
+          '(1) Love — OED cites 5 Greek forms: Storge (familial), Philia (friendly), Eros (romantic), Xenia (guest hospitality), Agape (Divine); (2) Compassion; (3) Openness/Tolerance; (4) Harmony; (5) Gratitude (readiness to return kindness); (6) Interdependence; (7) Empathy; (8) Caring & Sharing; (9) Spirituality.',
+        shortMeaning: 'Love (Storge/Philia/Eros/Xenia/Agape), Compassion, Openness, Harmony, Gratitude, Interdependence, Empathy, Sharing, Spirituality.',
+      },
+    ],
+  },
+
   // =========================================================================
   // MODULE 3 (9 LESSONS)
   // =========================================================================

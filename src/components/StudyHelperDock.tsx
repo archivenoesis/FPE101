@@ -162,9 +162,9 @@ function FormattedAnswer({ text }: { text: string }) {
 }
 
 const STARTER_PROMPTS = [
-  'What is extremism and radicalization?',
-  'Summarize Module 4: Resolving Conflict',
   'Contrast Negative Peace vs. Positive Peace with examples.',
+  'Explain Khalifa stewardship and Greater vs. Lesser Jihad.',
+  'Summarize Module 4: Resolving Conflict',
   'What is Rido, Kanduli, and Salsilah in Mindanao ADR?',
 ];
 
@@ -276,7 +276,7 @@ export function StudyHelperDock({
     return () => window.clearTimeout(timer);
   }, [isOpen, drawerTab]);
 
-  // Instant Textbook Search across all 41 FAQs, 17 lessons, 66 glossary terms, and 66 quizzes
+  // Instant Textbook Search across all FAQs, lessons, glossary terms, and quizzes
   const searchResults = useMemo(() => {
     const q = searchQuery.trim().toLowerCase();
     if (!q) {
@@ -395,6 +395,8 @@ export function StudyHelperDock({
   const faqCounts = useMemo(
     () => ({
       all: FPE_FAQS.length,
+      1: FPE_FAQS.filter((f) => f.moduleId === 1).length,
+      2: FPE_FAQS.filter((f) => f.moduleId === 2).length,
       3: FPE_FAQS.filter((f) => f.moduleId === 3).length,
       4: FPE_FAQS.filter((f) => f.moduleId === 4).length,
       5: FPE_FAQS.filter((f) => f.moduleId === 5).length,
@@ -448,7 +450,7 @@ export function StudyHelperDock({
           {
             id: `nomatch-${Date.now() + 1}`,
             role: 'model',
-            text: 'I could not find an exact match for that phrasing in the Modules 3–5 reviewer or FAQs. Try asking with a key concept (for example, "What is Galtung\'s violence triangle?" or "Summarize Module 5"), pick a related FAQ below, or browse all FAQs in Textbook Search.',
+            text: 'I could not find an exact match for that phrasing in the Modules 1–5 reviewer or FAQs. Try asking with a key concept (for example, "What is Negative vs. Positive Peace?", "Explain Greater vs. Lesser Jihad", or "Summarize Module 5"), pick a related FAQ below, or browse all FAQs in Textbook Search.',
             noMatch: true,
             suggestedFaqs: suggestions,
           },
@@ -729,8 +731,8 @@ export function StudyHelperDock({
                           <HelpCircle className="w-3.5 h-3.5" />
                           <span>Frequently Asked Exam Questions ({visibleFaqs.length})</span>
                         </h3>
-                        <div className="flex items-center gap-1">
-                          {(['all', 3, 4, 5] as const).map((mod) => (
+                        <div className="flex flex-wrap items-center gap-1">
+                          {(['all', 1, 2, 3, 4, 5] as const).map((mod) => (
                             <button
                               key={String(mod)}
                               type="button"
@@ -779,7 +781,7 @@ export function StudyHelperDock({
                     </h3>
                     {searchResults.lessons.length === 0 ? (
                       <p className="text-sm text-slate-500 dark:text-slate-400 py-2">
-                        No exact lesson match for “{searchQuery}”. Try a broader keyword or browse the 41 exam FAQs.
+                        No exact lesson match for “{searchQuery}”. Try a broader keyword or browse the {FPE_FAQS.length} exam FAQs.
                       </p>
                     ) : (
                       <div className="space-y-2">
@@ -928,7 +930,7 @@ export function StudyHelperDock({
                           <span>FPE 101 FAQ &amp; Reviewer Study Chat</span>
                         </div>
                         <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
-                          Ask any definition, module summary, or exam comparison from Modules 3–5. Answers are extracted live from the textbook, 41 exam FAQs, and 70 glossary terms—then follow up with{' '}
+                          Ask any definition, module summary, or exam comparison from Modules 1–5. Answers are extracted live from the textbook, {FPE_FAQS.length} exam FAQs, and {GLOSSARY_TERMS.length} glossary terms—then follow up with{' '}
                           <strong className="font-medium text-slate-800 dark:text-slate-100">
                             “Give an example”
                           </strong>

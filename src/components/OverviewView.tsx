@@ -49,6 +49,18 @@ export const OverviewView: React.FC<OverviewViewProps> = ({
 
   const modules: { id: ModuleId; title: string; subtitle: string; firstLessonId: string }[] = [
     {
+      id: 1,
+      title: 'Module 1: Understanding Peace Concepts',
+      subtitle: 'Peace Education (Castro & Galace), UNESCO pillars, Negative vs. Positive Peace, Johan Galtung’s definitions, and the 6 Components & Culture of Peace.',
+      firstLessonId: 'm1-l1',
+    },
+    {
+      id: 2,
+      title: 'Module 2: Peace in Islam & Spiritual Traditions',
+      subtitle: 'Iman & Five Pillars, Islamic peace & Khalifa stewardship, Haq, Jihad, Christ’s Shalom, World Religions (Confucianism–Jainism), Interfaith similarities, and 9 Universal Values.',
+      firstLessonId: 'm2-l1',
+    },
+    {
       id: 3,
       title: 'Module 3: Understanding Conflict and Violence',
       subtitle: 'Definitions, constructive conflict, levels & power, oppression, ABC & Conflict Tree, Mindanao history, Galtung’s violence triangle, and violent extremism.',
@@ -77,13 +89,13 @@ export const OverviewView: React.FC<OverviewViewProps> = ({
         <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-5 sm:gap-6">
           <div className="space-y-2 max-w-2xl">
             <div className="text-xs font-medium text-teal-700 dark:text-teal-400">
-              FPE 101 · Fundamentals of Peace Education · Modules 3, 4 &amp; 5
+              FPE 101 · Fundamentals of Peace Education · Modules 1–5
             </div>
             <h1 className="text-xl sm:text-3xl font-semibold tracking-tight text-slate-900 dark:text-slate-100">
               Digital Textbook &amp; Exam Workbook
             </h1>
             <p className="text-sm sm:text-base text-slate-600 dark:text-slate-400 leading-relaxed">
-              Complete Modules 3–5 study guide covering conflict theory, Mindanao peacebuilding, Thomas-Kilmann &amp; customary resolution, and Lederach’s conflict transformation—with diagrams, interactive drills, and timed mock exams.
+              Modules 1–5 study guide covering Peace Education foundations, Islamic, Christian, Eastern &amp; Indigenous peace traditions, conflict theory, Mindanao peacebuilding, customary resolution, and Lederach’s conflict transformation—with diagrams, interactive drills, and timed mock exams.
             </p>
           </div>
 
@@ -116,7 +128,7 @@ export const OverviewView: React.FC<OverviewViewProps> = ({
         {/* Overall Course Progress Bar */}
         <div className="mt-6 pt-5 sm:pt-6 border-t border-slate-200 dark:border-slate-800">
           <div className="flex items-center justify-between text-xs text-slate-600 dark:text-slate-400 mb-2">
-            <span>Module 3–5 Lesson Coverage</span>
+            <span>Module 1–5 Lesson Coverage</span>
             <span className="font-mono-tabular font-medium text-slate-900 dark:text-slate-100">
               {reviewedCount} / {totalLessons} lessons ({lessonPercent}%)
             </span>
@@ -141,7 +153,7 @@ export const OverviewView: React.FC<OverviewViewProps> = ({
             {reviewedCount} / {totalLessons}
           </div>
           <div className="mt-1 text-xs text-slate-500 dark:text-slate-400">
-            Across Modules 3, 4 &amp; 5
+            Across Modules 1–5
           </div>
         </div>
 
@@ -189,14 +201,14 @@ export const OverviewView: React.FC<OverviewViewProps> = ({
       <section className="space-y-4">
         <div className="flex flex-wrap items-center justify-between gap-2">
           <h2 className="text-lg sm:text-xl font-semibold text-slate-900 dark:text-slate-100">
-            Course Scope: Modules 3, 4 &amp; 5
+            Course Scope: Modules 1–5
           </h2>
           <span className="text-xs text-slate-500 dark:text-slate-400">
             Strict FPE 101 Exam Coverage
           </span>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
           {modules.map((mod) => {
             const modLessons = LESSONS.filter((l) => l.moduleId === mod.id);
             const modDone = modLessons.filter((l) => progress.reviewedLessons.includes(l.id)).length;

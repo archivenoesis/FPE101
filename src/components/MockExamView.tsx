@@ -44,6 +44,8 @@ export const MockExamView: React.FC<MockExamViewProps> = ({
 
   const finishExam = React.useCallback(() => {
     const byModule: Record<ModuleId, { total: number; correct: number }> = {
+      1: { total: 0, correct: 0 },
+      2: { total: 0, correct: 0 },
       3: { total: 0, correct: 0 },
       4: { total: 0, correct: 0 },
       5: { total: 0, correct: 0 },
@@ -52,6 +54,9 @@ export const MockExamView: React.FC<MockExamViewProps> = ({
     const missedIds: string[] = [];
 
     examQuestions.forEach((q) => {
+      if (!byModule[q.moduleId]) {
+        byModule[q.moduleId] = { total: 0, correct: 0 };
+      }
       byModule[q.moduleId].total += 1;
       const chosen = answers[q.id];
       if (chosen === q.correctIndex) {
@@ -130,8 +135,8 @@ export const MockExamView: React.FC<MockExamViewProps> = ({
               <div className="text-xs font-semibold text-slate-500 dark:text-slate-400">
                 1. Topic Scope
               </div>
-              <div className="grid grid-cols-2 gap-2">
-                {(['all', 3, 4, 5] as const).map((s) => (
+              <div className="grid grid-cols-2 sm:grid-cols-3 gap-2">
+                {(['all', 1, 2, 3, 4, 5] as const).map((s) => (
                   <button
                     key={String(s)}
                     type="button"
@@ -142,7 +147,7 @@ export const MockExamView: React.FC<MockExamViewProps> = ({
                         : 'border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-800'
                     }`}
                   >
-                    {s === 'all' ? 'All Modules 3–5' : `Module ${s} Only`}
+                    {s === 'all' ? 'All Modules 1–5' : `Module ${s} Only`}
                   </button>
                 ))}
               </div>
@@ -407,9 +412,9 @@ export const MockExamView: React.FC<MockExamViewProps> = ({
           </div>
 
           {/* Per-Module Score Breakdown */}
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-4 border-t border-slate-200 dark:border-slate-800">
-            {([3, 4, 5] as ModuleId[]).map((m) => {
-              const stat = latestResult.byModule[m];
+          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3 sm:gap-4 pt-4 border-t border-slate-200 dark:border-slate-800">
+            {([1, 2, 3, 4, 5] as ModuleId[]).map((m) => {
+              const stat = latestResult.byModule?.[m] ?? { total: 0, correct: 0 };
               const pct = stat.total > 0 ? Math.round((stat.correct / stat.total) * 100) : null;
               return (
                 <div

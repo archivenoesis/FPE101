@@ -1,4 +1,4 @@
-export type ModuleId = 3 | 4 | 5;
+export type ModuleId = 1 | 2 | 3 | 4 | 5;
 
 export type NavTab =
   | 'overview'
@@ -10,6 +10,19 @@ export type NavTab =
   | 'mockexam';
 
 export type DiagramId =
+  | 'peace-education-tree'
+  | 'defining-peace-chart'
+  | 'components-peace-concentric'
+  | 'culture-of-peace-flower'
+  | 'islam-pillars-iman'
+  | 'islam-peace-sources'
+  | 'stewardship-khalifa'
+  | 'islam-rights-haq'
+  | 'jihad-levels'
+  | 'christian-shalom-intro'
+  | 'world-religions-peace'
+  | 'interfaith-peace-matrix'
+  | 'universal-values-wheel'
   | 'conflict-emergence'
   | 'causes-emergence-spiral'
   | 'conflict-vs-violence'

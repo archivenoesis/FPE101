@@ -363,7 +363,7 @@ export const QuickSheetView: React.FC<QuickSheetViewProps> = ({
         <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
           <div>
             <h1 className="text-xl sm:text-2xl font-semibold text-slate-900 dark:text-slate-100">
-              FPE 101 Definitions Quick Sheet (Modules 3–5)
+              FPE 101 Definitions Quick Sheet (Modules 1–5)
             </h1>
             <p className="text-sm text-slate-600 dark:text-slate-400 mt-1">
               {summaryMode === 'short' ? (
@@ -394,7 +394,7 @@ export const QuickSheetView: React.FC<QuickSheetViewProps> = ({
         <div className="no-print pt-3 border-t border-slate-200 dark:border-slate-800 space-y-3">
           <div className="flex flex-wrap items-center justify-between gap-3">
             <div className="flex flex-wrap items-center gap-1.5">
-              {(['all', 3, 4, 5] as const).map((m) => (
+              {(['all', 1, 2, 3, 4, 5] as const).map((m) => (
                 <button
                   key={String(m)}
                   type="button"
@@ -405,7 +405,7 @@ export const QuickSheetView: React.FC<QuickSheetViewProps> = ({
                       : 'border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-800'
                   }`}
                 >
-                  {m === 'all' ? 'All Modules (3–5)' : `Module ${m}`}
+                  {m === 'all' ? 'All Modules (1–5)' : `Module ${m}`}
                 </button>
               ))}
             </div>

@@ -199,7 +199,7 @@ export const QuizzesView: React.FC<QuizzesViewProps> = ({
             <p className="text-sm text-slate-600 dark:text-slate-400 mt-1">
               {typeFilter === 'sheet'
                 ? 'Every term and sub-item from the Quick Sheet presented by its definition—type the matching concept, theorist, law, or milestone.'
-                : 'Active-recall identification prompts and close-distractor multiple-choice questions grounded in FPE 101 Modules 3–5.'}
+                : 'Active-recall identification prompts and close-distractor multiple-choice questions grounded in FPE 101 Modules 1–5.'}
             </p>
           </div>
           <div className="text-xs font-mono-tabular text-slate-600 dark:text-slate-400">
@@ -210,7 +210,7 @@ export const QuizzesView: React.FC<QuizzesViewProps> = ({
         <div className="flex flex-wrap items-center gap-2.5 sm:gap-3 pt-2 border-t border-slate-100 dark:border-slate-800">
           {/* Module Filter */}
           <div className="flex items-center gap-1 p-1 rounded-lg bg-slate-100 dark:bg-slate-800 overflow-x-auto no-scrollbar max-w-full">
-            {(['all', 3, 4, 5] as const).map((m) => (
+            {(['all', 1, 2, 3, 4, 5] as const).map((m) => (
               <button
                 key={String(m)}
                 type="button"

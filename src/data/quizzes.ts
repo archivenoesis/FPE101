@@ -2,6 +2,473 @@ import { QuizQuestion } from '../types/study';
 
 export const QUIZ_QUESTIONS: QuizQuestion[] = [
   // =========================================================================
+  // MODULE 1: UNDERSTANDING PEACE CONCEPTS (MCQs + Identification)
+  // =========================================================================
+  {
+    id: 'q-m1-1',
+    moduleId: 1,
+    lessonId: 'm1-l1',
+    type: 'mcq',
+    topic: 'History & Meaning of Peace Education',
+    prompt:
+      'In the Preface to UNESCO’s 2005 peace education volume, what phrase did Marmar Mukhopadhyay (NIEPA) use to describe peace education?',
+    options: [
+      '"The conscience of diplomacy"',
+      '"The backbone of citizenship"',
+      '"The soul of education"',
+      '"The shield of democracy"',
+    ],
+    correctIndex: 2,
+    explanation:
+      'Marmar Mukhopadhyay (2005) called peace education "the soul of education," reinforcing UNESCO’s mission to construct defenses of peace in human minds.',
+  },
+  {
+    id: 'q-m1-2',
+    moduleId: 1,
+    lessonId: 'm1-l1',
+    type: 'mcq',
+    topic: 'Scholars of Peace Education',
+    prompt:
+      'Which pair of scholars matches Betty Reardon (1988) and Paulo Freire (2006) in Module 1 Lesson 1?',
+    options: [
+      'Reardon: Planetary consciousness · Freire: Conscientisation',
+      'Reardon: Deterrence doctrine · Freire: Structural peace',
+      'Reardon: Integral mandala · Freire: Cultural solidarity',
+      'Reardon: Nonviolent coercion · Freire: Positive harmony',
+    ],
+    correctIndex: 0,
+    explanation:
+      'Betty Reardon (1988) emphasized developing "planetary consciousness," whereas Paulo Freire (2006) framed peace learning around "conscientisation" (critical consciousness).',
+  },
+  {
+    id: 'q-m1-3',
+    moduleId: 1,
+    lessonId: 'm1-l1',
+    type: 'mcq',
+    topic: 'Branches of Peace Education',
+    prompt:
+      'Which of the ten branches of peace education traces modern interreligious dialogue to the 1893 World’s Parliament of Religions in Chicago and renewed post-9/11 dialogue (Puett, 2005)?',
+    options: [
+      'Development Education',
+      'Multicultural Education',
+      'Human Rights Education',
+      'Interfaith Education',
+    ],
+    correctIndex: 3,
+    explanation:
+      'Interfaith Education (Puett, 2005) traces modern interreligious cooperation back to the 1893 World’s Parliament of Religions in Chicago.',
+  },
+  {
+    id: 'q-m1-4',
+    moduleId: 1,
+    lessonId: 'm1-l1',
+    type: 'mcq',
+    topic: 'Significance of Peace Education',
+    prompt:
+      'At Miriam College’s Center for Peace Education, Castro & Galace (2010) highlight what twin rationales for teaching peace education?',
+    options: [
+      'A Practical Alternative and an Ethical Imperative',
+      'A Legal Mandate and an Institutional Strategy',
+      'A Cultural Standard and a Diplomatic Protocol',
+      'A Civic Requirement and a Structural Mandate',
+    ],
+    correctIndex: 0,
+    explanation:
+      'Miriam College frames peace education as both a Practical Alternative (working better than violence) and an Ethical Imperative (a moral duty to dignity and the Earth).',
+  },
+  {
+    id: 'q-m1-5',
+    moduleId: 1,
+    lessonId: 'm1-l2',
+    type: 'mcq',
+    topic: 'Negative vs. Positive Peace',
+    prompt:
+      'In the Defining Peace diagram on page 48 of Module 1, which three forms of violence are addressed under POSITIVE PEACE?',
+    options: [
+      'Direct Assault, Civil War, and Armed Rebellion',
+      'Interpersonal Harm, Intragroup Feuds, and State Force',
+      'Structural, Socio-Cultural, and Ecological Violence',
+      'Arms Proliferation, Border Clashes, and Martial Rule',
+    ],
+    correctIndex: 2,
+    explanation:
+      'Textbook p. 48 links Negative Peace to ending Direct Violence, while Positive Peace removes Structural Violence, Socio-Cultural Violence, and Ecological Violence.',
+  },
+  {
+    id: 'q-m1-6',
+    moduleId: 1,
+    lessonId: 'm1-l2',
+    type: 'mcq',
+    topic: 'Evolution of Peace Concepts',
+    prompt:
+      'Which 1625 legal scholar originally defined peace mainly as the absence of war and organized violence before late-1960s researchers expanded the definition (Hicks, 1987)?',
+    options: [
+      'Johan Galtung',
+      'Hugo Grotius',
+      'Marmar Mukhopadhyay',
+      'Virginia Cawagas',
+    ],
+    correctIndex: 1,
+    explanation:
+      'Hugo Grotius (1625) framed peace narrowly as the absence of war, a view challenged in the late 1960s (Hicks, 1987) once structural violence gained recognition.',
+  },
+  {
+    id: 'q-m1-7',
+    moduleId: 1,
+    lessonId: 'm1-l3',
+    type: 'mcq',
+    topic: 'Components & Levels of Peace',
+    prompt:
+      'In the textbook p. 51 Concentric Levels of Peace diagram, which two concentric spheres fall together under "Harmony with Others" (kapwa)?',
+    options: [
+      'Personal Peace and Global Peace',
+      'Interpersonal and Intergroup Peace',
+      'Ecological Peace and Sacred Peace',
+      'Personal Peace and Ecological Peace',
+    ],
+    correctIndex: 1,
+    explanation:
+      'Both Interpersonal Peace and Intergroup/Social Peace represent Harmony with Others (anchored in Filipino kapwa—"there is no Other").',
+  },
+  {
+    id: 'q-m1-8',
+    moduleId: 1,
+    lessonId: 'm1-l4',
+    type: 'mcq',
+    topic: 'Culture of Peace Models',
+    prompt:
+      'Where was the term "Culture of Peace" formally coined in 1989, and what major gap did critics spot in UNESCO’s 1999 Action Areas model?',
+    options: [
+      'Geneva, Switzerland · It omitted economic fairness',
+      'Hiroshima, Japan · It ignored arms disarmament',
+      'Manila, Philippines · It excluded gender justice',
+      'Yamoussoukro, Côte d’Ivoire · It lacked inner peace',
+    ],
+    correctIndex: 3,
+    explanation:
+      'The term originated at the 1989 Yamoussoukro Congress in Côte d’Ivoire; scholars later noted that UNESCO’s 1999 eight Action Areas overlooked personal/inner peace—addressed in Cawagas & Toh’s (2002) Flower-Petal Model.',
+  },
+  {
+    id: 'q-da-m1-1',
+    moduleId: 1,
+    lessonId: 'm1-l1',
+    type: 'direct',
+    topic: 'Peace Education Scholars',
+    prompt:
+      'What two-word concept did Betty Reardon (1988) say peace education develops so learners act responsibly as global citizens?',
+    acceptedAnswers: ['planetary consciousness'],
+    canonicalAnswer: 'Planetary consciousness',
+    explanation:
+      'Betty Reardon (1988) defined peace education as nurturing planetary consciousness to transform social structures and thought.',
+  },
+  {
+    id: 'q-da-m1-2',
+    moduleId: 1,
+    lessonId: 'm1-l2',
+    type: 'direct',
+    topic: 'Classical Etymology of Peace',
+    prompt:
+      'From what single Latin word meaning peace or treaty-based calm does the English word "peace" derive?',
+    acceptedAnswers: ['pax'],
+    canonicalAnswer: 'Pax',
+    explanation:
+      'Peace derives from the Latin pax, historically linked to treaties ending organized war.',
+  },
+  {
+    id: 'q-da-m1-3',
+    moduleId: 1,
+    lessonId: 'm1-l3',
+    type: 'direct',
+    topic: 'Filipino Peace Value',
+    prompt:
+      'In Module 1 Lesson 3, what Filipino relational value means shared humanity ("there is no Other") and anchors Harmony with Others?',
+    acceptedAnswers: ['kapwa'],
+    canonicalAnswer: 'Kapwa',
+    explanation:
+      'Kapwa affirms shared identity and empathy across family, workplace, and Christian–Muslim–Lumad solidarity in Mindanao.',
+  },
+  {
+    id: 'q-da-m1-4',
+    moduleId: 1,
+    lessonId: 'm1-l4',
+    type: 'direct',
+    topic: 'Culture of Peace Visual Model',
+    prompt:
+      'In Cawagas & Toh’s (2002) six-petal Flower-Petal Model (Figure 2, p. 55), what five-word phrase sits at the very CENTER surrounded by the six petals?',
+    acceptedAnswers: ['educating for a culture of peace'],
+    canonicalAnswer: 'Educating for a culture of peace',
+    explanation:
+      '"Educating for a culture of peace" forms the center of Cawagas & Toh’s (2002) six-petal flower diagram.',
+  },
+
+  // =========================================================================
+  // MODULE 2: PEACE CONCEPTS IN ISLAM & OTHER FAITHS (MCQs + Identification)
+  // =========================================================================
+  {
+    id: 'q-m2-1',
+    moduleId: 2,
+    lessonId: 'm2-l1',
+    type: 'mcq',
+    topic: 'Foundations of Islam',
+    prompt:
+      'From which two closely related Arabic root words does "Islam" derive, and how is Iman related to Islam?',
+    options: [
+      'Salam (peace) and Silm (surrender); Iman is the inward seed feeding the tree of Islam',
+      'Qital (defense) and Jihad (striving); Iman is the ritual pillar performed during Hajj',
+      'Haq (justice) and Deen (covenant); Iman is the outward legal code governing society',
+      'Nisaab (threshold) and Zakah (charity); Iman is the public testimony spoken in prayer',
+    ],
+    correctIndex: 0,
+    explanation:
+      'Islam derives from Salam (peace) and Silm (surrender/submission to Allah); without the inward seed of Iman (Six Articles of Faith), the tree of Islam cannot take root.',
+  },
+  {
+    id: 'q-m2-2',
+    moduleId: 2,
+    lessonId: 'm2-l1',
+    type: 'mcq',
+    topic: 'Revealed Books & Prophets',
+    prompt:
+      'Which list accurately pairs ALL FOUR Revealed Books (Kutub) with the prophets to whom they were revealed?',
+    options: [
+      'Tawrah (Dawud), Zabur (Musa), Injil (Muhammad), Qur’an (‘Isa)',
+      'Tawrah (‘Isa), Zabur (Sulaiman), Injil (Musa), Qur’an (Jibreel)',
+      'Tawrah (Musa), Zabur (Dawud), Injil (‘Isa), Qur’an (Muhammad)',
+      'Tawrah (Ibrahim), Zabur (Yusuf), Injil (Yahya), Qur’an (Adam)',
+    ],
+    correctIndex: 2,
+    explanation:
+      'Islam teaches belief in Tawrah (Torah to Musa), Zabur (Psalms to Dawud), Injil (Gospel to ‘Isa), and the final unaltered Qur’an (revealed over 23 years to Muhammad).',
+  },
+  {
+    id: 'q-m2-3',
+    moduleId: 2,
+    lessonId: 'm2-l1',
+    type: 'mcq',
+    topic: 'Five Pillars & Social Solidarity',
+    prompt:
+      'Which Pillar of Islam literally means "purification," applies annually above the Nisaab threshold, and explicitly cures selfishness and plutolatry (worship of wealth)?',
+    options: [
+      'Shahadatayn (Testimony)',
+      'Zakah (Obligatory Poor Due)',
+      'Salah (Five Daily Prayers)',
+      'Sawm (Ramadhan Fasting)',
+    ],
+    correctIndex: 1,
+    explanation:
+      'Zakah means purification; redistributing a share of accumulated wealth above the Nisaab threshold cures greed/plutolatry and builds solidarity between rich and needy.',
+  },
+  {
+    id: 'q-m2-4',
+    moduleId: 2,
+    lessonId: 'm2-l1',
+    type: 'mcq',
+    topic: 'Articles of Iman: Al-Qadar',
+    prompt:
+      'How does Module 2 explain the sixth Article of Iman—belief in Divine Measurement (Al-Qadar)?',
+    options: [
+      'It eliminates human free choice so believers accept oppression without taking moral action',
+      'It confines God’s eternal decree strictly to physical creation rather than human conduct',
+      'It holds that unseen angels rewrite human fate independently of Allah’s foreknowledge',
+      'It balances Allah’s timeless knowledge with genuine human moral freedom and accountability',
+    ],
+    correctIndex: 3,
+    explanation:
+      'Module 2 clarifies that Al-Qadar does NOT make humans fatalistic—it distinguishes Allah’s sovereign knowledge from human free choice and accountability.',
+  },
+  {
+    id: 'q-m2-5',
+    moduleId: 2,
+    lessonId: 'm2-l2',
+    type: 'mcq',
+    topic: 'Concept of Peace in Islam',
+    prompt:
+      'In Qur’an 59:23 and 6:127 respectively, how are "As-Salam" and "Dar as-Salam" used?',
+    options: [
+      'As-Salam names Paradise, while Dar as-Salam designates the Sacred Mosque in Mecca',
+      'As-Salam refers to human covenants, while Dar as-Salam refers to diplomatic truces',
+      'As-Salam is Allah’s Divine Name, while Dar as-Salam ("Home of Peace") names Paradise',
+      'As-Salam names the Angel of Peace, while Dar as-Salam names the city of Madinah',
+    ],
+    correctIndex: 2,
+    explanation:
+      'Qur’an 59:23 names Allah As-Salam (Source of Peace), while Qur’an 6:127 invites believers toward Dar as-Salam (the Home of Peace).',
+  },
+  {
+    id: 'q-m2-6',
+    moduleId: 2,
+    lessonId: 'm2-l2',
+    type: 'mcq',
+    topic: 'Prophet Muhammad as Universal Mercy',
+    prompt:
+      'When Qur’an 21:107 declares Prophet Muhammad a mercy to ‘Alamin, what does ‘Alamin encompass?',
+    options: [
+      'All the worlds—mankind, jinns, and all creation',
+      'Solely residents living across the Arabian Peninsula',
+      'Only believing communities in the seventh century',
+      'Strictly religious scholars and appointed guardians',
+    ],
+    correctIndex: 0,
+    explanation:
+      'Prophet Muhammad was sent as a universal mercy to ‘Alamin—all mankind, jinns, and creation—not as a tribal or national monopoly.',
+  },
+  {
+    id: 'q-m2-7',
+    moduleId: 2,
+    lessonId: 'm2-l3',
+    type: 'mcq',
+    topic: 'Stewardship & Civic Duty',
+    prompt:
+      'According to the Hadith of Abi Sa’eed Al-Khudree cited in Lesson 3, what is the proper three-level hierarchy when witnessing ecological harm or wrongdoing?',
+    options: [
+      'Report it silently in the heart first, debate by tongue second, and leave physical action to rulers',
+      'Stop it physically by Hand, speak out by Tongue if unable, or reject it in Heart (weakest Iman)',
+      'Condemn it inwardly in the Heart as the highest duty, speaking aloud only if forced by community',
+      'Withdraw quietly from society first, counsel wrongdoers privately second, and avoid confrontation',
+    ],
+    correctIndex: 1,
+    explanation:
+      'Abi Sa’eed Al-Khudree’s Hadith commands acting with one’s Hand first, speaking out with the Tongue second, and notes that mere silent disapproval in the Heart is the weakest Iman.',
+  },
+  {
+    id: 'q-m2-8',
+    moduleId: 2,
+    lessonId: 'm2-l4',
+    type: 'mcq',
+    topic: 'Rights of Women in Islam',
+    prompt:
+      'Which statement accurately reflects Jamal Badawi’s (1995) presentation of women’s rights in Module 2 Lesson 4?',
+    options: [
+      'Qur’an 2:36-37 assigns primary blame to Eve for Eden while restricting women’s estate shares equally to half',
+      'Marriage transfers a woman’s personal property under her husband’s guardianship while preserving equal prayer rank',
+      'Female infanticide persisted in early customary law until civil codes substituted bridal gifts (mahr) for inheritance',
+      'Women hold equal spiritual origin (4:1), independent property rights, and contextual inheritance shares (4:11)',
+    ],
+    correctIndex: 3,
+    explanation:
+      'Module 2 teaches shared responsibility in Eden (no sole Eve blame), equal spiritual worth (4:1, 49:13), full independent property rights under Shari’ah, contextual inheritance (4:11), and categorical prohibition of female infanticide (81:8-9).',
+  },
+  {
+    id: 'q-m2-9',
+    moduleId: 2,
+    lessonId: 'm2-l4',
+    type: 'mcq',
+    topic: 'Children’s Birth Rites',
+    prompt:
+      'At the birth of a Muslim child, what is traditionally recited in the newborn’s ears, and what occurs on Day 7?',
+    options: [
+      'Iqamah in right ear, Azan in left ear; fasting and prayer on Day 7',
+      'Silent du’a in both ears at birth; naming and circumcision on Day 40',
+      'Azan in right ear, Iqamah in left ear; naming, shaving, and Aqiqa on Day 7',
+      'Aqiqa sacrifice at birth; Azan recitation and charity feast on Day 7',
+    ],
+    correctIndex: 2,
+    explanation:
+      'The father calls Azan in the right ear and Iqamah in the left ear at birth, followed on Day 7 by giving a pleasant name, shaving the head, and offering Aqiqa shared with the poor.',
+  },
+  {
+    id: 'q-m2-10',
+    moduleId: 2,
+    lessonId: 'm2-l5',
+    type: 'mcq',
+    topic: 'Greater vs. Lesser Jihad',
+    prompt:
+      'In Potre Dirampaten Diampuan’s comparison and classical scholarship, how does Greater Jihad (Jihad An-Nafs) differ from Lesser Struggle (Jihad al-Qital)?',
+    options: [
+      'Greater Jihad denotes armed defense of borders; Lesser Jihad denotes private charity and fasting',
+      'Greater Jihad translates literally as "holy war" (harb muqaddasah); Qital permits forced belief',
+      'Greater Jihad is lifelong moral striving against ego; Qital is defensive and protects civilians',
+      'Greater Jihad belongs solely to scholars and rulers; Qital is an individual’s unrestrained duty',
+    ],
+    correctIndex: 2,
+    explanation:
+      'Jihad means striving/struggling in God’s way (not "holy war"). Inner Jihad An-Nafs is the Greater lifelong moral struggle, whereas Qital is strictly defensive (22:39-41) and forbids harming non-combatants or crops.',
+  },
+  {
+    id: 'q-m2-11',
+    moduleId: 2,
+    lessonId: 'm2-l6',
+    type: 'mcq',
+    topic: 'Christian Concept of Peace',
+    prompt:
+      'According to Module 2 Lesson 6 (citing Castro & Galace, 2008), what does the Hebrew biblical word "Shalom" signify?',
+    options: [
+      'Wholeness, completeness, well-being, health, and healing',
+      'A brief diplomatic truce between warring ancient states',
+      'Quiet monastic separation from civic responsibilities',
+      'Stoic endurance of injustice without speaking aloud',
+    ],
+    correctIndex: 0,
+    explanation:
+      'Shalom means holistic wholeness, completeness, well-being, health, and healing—illustrated prophetically in Isaiah 2:4 ("swords into plowshares") and Hosea 2:18.',
+  },
+  {
+    id: 'q-da-m2-1',
+    moduleId: 2,
+    lessonId: 'm2-l1',
+    type: 'direct',
+    topic: 'Seal of the Prophets',
+    prompt:
+      'In Surah Al-Ahzab (Qur’an 33:40), what Arabic title designates Prophet Muhammad as the last and "Seal of the Prophets"?',
+    acceptedAnswers: ['khatam-an-nabiyyin', 'khatam an nabiyyin', 'khatam an-nabiyyin', 'seal of the prophets'],
+    canonicalAnswer: 'Khatam-an-Nabiyyin',
+    explanation:
+      'Khatam-an-Nabiyyin ("Seal of the Prophets," Qur’an 33:40) marks Prophet Muhammad as the final prophet completing divine revelation.',
+  },
+  {
+    id: 'q-da-m2-2',
+    moduleId: 2,
+    lessonId: 'm2-l2',
+    type: 'direct',
+    topic: 'Home of Peace',
+    prompt:
+      'In Qur’an 6:127, what two- or three-word Arabic phrase names Paradise as "the Home of Peace"?',
+    acceptedAnswers: ['dar as-salam', 'dar as salam', 'dar al-salam', 'darus salam'],
+    canonicalAnswer: 'Dar as-Salam',
+    explanation:
+      'Qur’an 6:127 invites righteous humanity to Dar as-Salam—the Home of Peace.',
+  },
+  {
+    id: 'q-da-m2-3',
+    moduleId: 2,
+    lessonId: 'm2-l3',
+    type: 'direct',
+    topic: 'Human Stewardship in Islam',
+    prompt:
+      'In Qur’an 2:30, what Arabic term designates humanity as Allah’s responsible steward or "vicegerent" placed upon the earth?',
+    acceptedAnswers: ['khalifa', 'khalifah', 'vicegerent'],
+    canonicalAnswer: 'Khalifa (Vicegerent)',
+    explanation:
+      'As Khalifa (Qur’an 2:30), humans act as accountable trustees over the Earth rather than owners free to commit ecological mischief (fasad).',
+  },
+  {
+    id: 'q-da-m2-4',
+    moduleId: 2,
+    lessonId: 'm2-l4',
+    type: 'direct',
+    topic: 'Islamic Rights & Duties',
+    prompt:
+      'What single Arabic word in Module 2 Lesson 4 denotes BOTH a person’s right and reciprocal responsibility simultaneously, tied to God’s name "The Truth"?',
+    acceptedAnswers: ['haq', 'al haq', 'al-haq'],
+    canonicalAnswer: 'Haq',
+    explanation:
+      'Haq (related to Allah’s name Al Haq, The Truth) binds rights and duties together across self, family, neighbors, women, and children.',
+  },
+  {
+    id: 'q-da-m2-5',
+    moduleId: 2,
+    lessonId: 'm2-l5',
+    type: 'direct',
+    topic: 'Four Instruments of Jihad',
+    prompt:
+      'According to Imam Ibn Qayyim, a believer wages Jihad using four peaceful/disciplined instruments: the Heart, the Tongue, the Hand, and what fourth resource?',
+    acceptedAnswers: ['money', 'wealth'],
+    canonicalAnswer: 'Money (Wealth)',
+    explanation:
+      'Ibn Qayyim’s four instruments of Jihad are the Heart, Tongue, Money (wealth spent in goodness), and Hand.',
+  },
+
+  // =========================================================================
   // MODULE 3: UNDERSTANDING CONFLICT AND VIOLENCE (MCQs + Identification)
   // =========================================================================
   {
@@ -823,10 +1290,10 @@ export const QUIZ_QUESTIONS: QuizQuestion[] = [
     prompt:
       'Under Gene Sharp’s (2005) four mechanisms of nonviolent change, which mechanism occurs when rulers STILL want to resist, yet cannot because their sources of power have been withdrawn or severed?',
     options: [
-      'Conversion',
-      'Accommodation',
+      'Moral conversion',
+      'Mutual accommodation',
       'Nonviolent coercion',
-      'Political assimilation',
+      'Political integration',
     ],
     correctIndex: 2,
     explanation:
@@ -949,10 +1416,10 @@ export const QUIZ_QUESTIONS: QuizQuestion[] = [
     prompt:
       'Inside the Mediation Table ("Mediation Road Map"), what step immediately follows "Parties’ Sharing of Perspectives on the Problem" and precedes "Problem Solving on Each Issue"?',
     options: [
-      'Conflict Mapping and Pre-Mediation Conciliation',
-      'Mediator’s Summary of Issues',
-      'Post-Mediation Monitoring and Evaluation',
-      'Giving of Hiyas and Kandori Celebration',
+      'Conflict Mapping and Pre-Mediation Review',
+      'Mediator’s Clear Summary of Core Issues',
+      'Post-Mediation Monitoring and Follow-Up',
+      'Giving of Hiyas and Kandori Settlement',
     ],
     correctIndex: 1,
     explanation:
@@ -2041,9 +2508,9 @@ export const QUIZ_QUESTIONS: QuizQuestion[] = [
       'In the concentric conflict emergence diagram on page 119, what exact inner sequence progresses outward or inward as external CAUSES feed escalation?',
     options: [
       'Conditions favourable to conflict → Tensions → Incident → Conflict',
-      'Incident → Stereotyping → Cultural Violence → Conflict',
+      'Incident → Stereotyping → Cultural Violence → Open Conflict',
       'Prejudice → Discrimination → Oppression → Nonviolent Coercion',
-      'Attitude → Behavior → Context → Mediation',
+      'Attitudes → Behaviors → Context → Active Peacekeeping Talks',
     ],
     correctIndex: 0,
     explanation:
@@ -2058,10 +2525,10 @@ export const QUIZ_QUESTIONS: QuizQuestion[] = [
     prompt:
       'Which pair of pre-war colonial actions in Mindanao occurred under the American Regime (1898–1945) according to the Module 3 timeline table?',
     options: [
-      '1636 Simuay Treaty and 1645 Sulu–Spanish Treaty',
-      '1903 Moro Province and 1913 Act No. 2254 (Agricultural Colonies)',
-      '1976 Tripoli Agreement and 1989 RA 6734',
-      '1992 National Unification Commission and 1996 Jakarta Agreement',
+      '1636 Simuay Treaty and 1645 Sulu–Spanish Pact (Spanish Era)',
+      '1903 Moro Province and 1913 Act No. 2254 (Colony Grants)',
+      '1976 Tripoli Accord and 1989 RA 6734 (Autonomous Regions)',
+      '1992 Unification Body and 1996 Jakarta Accord (Peace Talks)',
     ],
     correctIndex: 1,
     explanation:
@@ -2076,12 +2543,12 @@ export const QUIZ_QUESTIONS: QuizQuestion[] = [
     prompt:
       'In Castro & Galace’s (2010) Figure 2 diagram of conflict responses (p. 151), what two axes classify movements away (Avoidance), toward (Accommodation/Collaboration), and against (Competition)?',
     options: [
-      'Physical Force vs. Emotional Control',
-      'Formal Rank vs. Expert Knowledge',
       'Importance of Issues/Goals vs. Importance of Relationships',
-      'Short-Term Escalation vs. Long-Term Reconciliation',
+      'Strength of Physical Force vs. Level of Emotional Control',
+      'Formal Position Rank vs. Recognized Technical Expertise',
+      'Short-Term Escalation vs. Long-Term Mutual Reconciliation',
     ],
-    correctIndex: 2,
+    correctIndex: 0,
     explanation:
       'Figure 2 (p. 151) plots the vertical axis ("Importance of issues, concern for goals") against the horizontal axis ("Importance of and concern for relationships").',
   },
@@ -2094,9 +2561,9 @@ export const QUIZ_QUESTIONS: QuizQuestion[] = [
     prompt:
       'Which combination lists ALL THREE defining "Features of a Dialogue" highlighted in the visual box on page 158?',
     options: [
-      'Winning arguments, defending assumptions, and seeking a vote',
-      'Equality/absence of coercion, listening with empathy, and opening assumptions',
-      'Rapid arbitration, binding rulings, and confidential secrecy',
+      'Winning arguments, defending views, and calling a formal vote',
+      'Equality without coercion, empathy listening, open assumptions',
+      'Rapid arbitration, binding rulings, and private deliberations',
       'Coercive demands, one-way messaging, and strict debate rules',
     ],
     correctIndex: 1,
@@ -2130,10 +2597,10 @@ export const QUIZ_QUESTIONS: QuizQuestion[] = [
     prompt:
       'In Hugh Miall’s Figure 1 (p. 179), what constructive forces balance external Triggers (arms sales, diasporas, regional overspill) to push conflict systems toward transformation?',
     options: [
-      'Unilateral military strikes and forced assimilation',
-      'Transformers operating across Track I, Track II, and Track III initiatives',
-      'Restoring pre-conflict status quo structures without reform',
-      'Eliminating local communities from global context awareness',
+      'Unilateral military strikes and forced civic unity',
+      'Transformers across Track I, II, and III efforts',
+      'Restoring old status quo systems without real change',
+      'Shielding communities from global economic awareness',
     ],
     correctIndex: 1,
     explanation:
@@ -2203,6 +2670,1488 @@ export const QUIZ_QUESTIONS: QuizQuestion[] = [
     canonicalAnswer: 'Conflict Mapping',
     explanation:
       'Conflict Mapping sits at the top of the Mediation Road Map cycle (guiding Pre-Mediation) and serves as Step a in Traditional Mindanao Conflict Resolution.',
+  },
+  // =========================================================================
+  // MODULE 2 LESSONS 6–9 (CHRISTIANITY, WORLD RELIGIONS, INTERFAITH & VALUES)
+  // =========================================================================
+  {
+    id: 'q-m2-12',
+    moduleId: 2,
+    lessonId: 'm2-l6',
+    type: 'mcq',
+    topic: 'Jesus’ Three Approaches to Peace',
+    prompt:
+      'Which triad accurately states Jesus Christ’s three approaches to peace identified by Castro & Galace (2008) in Module 2 Lesson 6?',
+    options: [
+      'Moral debate, community arbitration, and formal restitution',
+      'Quiet retreat, ascetic fasting, and separating from civil duties',
+      'Armed self-defense, judicial fines, and strict boundary keeping',
+      'Nonviolence, enemy-love/reconciliation, and creative initiatives',
+    ],
+    correctIndex: 3,
+    explanation:
+      'Castro & Galace (2008) synthesize Jesus’ peace approach into: (1) Rejection of violence (Matt 26:51-52), (2) Love & reconciliation over retaliation (Matt 5:43-44; Rom 12:17-21), and (3) Transforming initiatives (Matt 5:39-41).',
+  },
+  {
+    id: 'q-m2-13',
+    moduleId: 2,
+    lessonId: 'm2-l7',
+    type: 'mcq',
+    topic: 'Universals Across World Religions',
+    prompt:
+      'In Module 2 Lesson 7 (p. 93), which two overarching moral "Universals" unite major religious and spiritual traditions?',
+    options: [
+      'The Golden Rule (reciprocity) and non-maleficence ("Do no harm")',
+      'Retributive fairness and cultural preservation ("Honor heritage")',
+      'Liturgical unity and bodily discipline ("Master personal desires")',
+      'Civic sovereignty and armed deterrence ("Defend sacred borders")',
+    ],
+    correctIndex: 0,
+    explanation:
+      'Page 93 identifies the Golden Rule ("Do not do unto others what you do not want others to do unto you") and non-maleficence ("Do no harm") as shared universal principles supported by rights, justice, and charity.',
+  },
+  {
+    id: 'q-m2-14',
+    moduleId: 2,
+    lessonId: 'm2-l7',
+    type: 'mcq',
+    topic: 'Confucianism vs. Mo Tzu',
+    prompt:
+      'How did Mo Tzu (Mo Ti) diverge from Confucius’ teaching on love (jen) in Module 2 Lesson 7?',
+    options: [
+      'Mo Tzu replaced ethical education with strict punishments, while Confucius valued poetry',
+      'Confucius restricted jen solely to political rulers, while Mo Tzu limited love to kin',
+      'Confucius taught gradated family affection, while Mo Tzu preached impartial universal love',
+      'Mo Tzu rejected the Doctrine of the Mean, while Confucius discarded ritual propriety (li)',
+    ],
+    correctIndex: 2,
+    explanation:
+      'Confucius grounded jen in gradated natural affections starting with family, whereas Mo Tzu championed unconditional universal love (agape) equally for everyone.',
+  },
+  {
+    id: 'q-m2-15',
+    moduleId: 2,
+    lessonId: 'm2-l7',
+    type: 'mcq',
+    topic: 'Taoism: Wu-Wei & Water',
+    prompt:
+      'In Taoist philosophy (Lao Tzu), what does the principle of "wu-wei" signify?',
+    options: [
+      'Passive detachment and total withdrawal from civic community duties',
+      'Assertive intervention to enforce moral uniformity upon neighbors',
+      'Strict adherence to rigid legal statutes over personal humility',
+      'Effortless, unforced action aligned with Nature without selfish meddling',
+    ],
+    correctIndex: 3,
+    explanation:
+      'Wu-wei ("non-action") does NOT mean passive apathy; it means effortless, non-coercive action flowing with nature (Tao), summed up as "The leader governs best who governs least."',
+  },
+  {
+    id: 'q-m2-16',
+    moduleId: 2,
+    lessonId: 'm2-l7',
+    type: 'mcq',
+    topic: 'Buddhism: Three Marks of Existence',
+    prompt:
+      'Which combination correctly identifies the Buddhist Three Marks of Existence (trilaksana)?',
+    options: [
+      'Jen (benevolence), Li (propriety), and Chung-yung (harmony)',
+      'Dharma (righteousness), Artha (prosperity), and Kama (desire)',
+      'Anitya (impermanence), Dukha (suffering), and Anatman (no-self)',
+      'Storge (kin affection), Philia (friendship), and Agape (love)',
+    ],
+    correctIndex: 2,
+    explanation:
+      'Buddhism’s Three Marks of Existence (trilaksana) are anitya (impermanence), dukha (suffering/unsatisfactoriness), and anatman (non-self / no unchanging soul).',
+  },
+  {
+    id: 'q-m2-17',
+    moduleId: 2,
+    lessonId: 'm2-l7',
+    type: 'mcq',
+    topic: 'Hinduism & Jainism',
+    prompt:
+      'Why is Jainism classified among India’s "nastika" philosophical schools, and which vow stands as its supreme ethical principle?',
+    options: [
+      'It rejected divine Vedic authority; its supreme vow is ahimsa (nonharming)',
+      'It revered the Rig Veda alone; its supreme vow is satya (truthful speaking)',
+      'It practiced Vedic fire sacrifices; its supreme vow is asteya (nonstealing)',
+      'It affirmed eternal fatalism; its supreme vow is aparigraha (nongrasping)',
+    ],
+    correctIndex: 0,
+    explanation:
+      'Jainism is a nastika school because it rejected divine Vedic authority; Mahavira placed ahimsa (nonharming to all living beings, jivas) at the center of its Five Vows.',
+  },
+  {
+    id: 'q-m2-18',
+    moduleId: 2,
+    lessonId: 'm2-l8',
+    type: 'mcq',
+    topic: 'Appleby: Substantive vs. Functional',
+    prompt:
+      'In R. Scott Appleby’s (2000) The Ambivalence of the Sacred cited in Lesson 8, how does a "functional" perspective complement a "substantive" view of religion?',
+    options: [
+      'Functional focuses on sacred scriptures, while substantive examines charitable relief budgets',
+      'Substantive centers on sacred doctrines, while functional studies how ethics guide peacemaking',
+      'Functional dismisses moral convictions, while substantive relies strictly on secular court norms',
+      'Substantive studies historical rituals, while functional treats religion purely as political power',
+    ],
+    correctIndex: 1,
+    explanation:
+      'Appleby complements the substantive view (doctrines/deity) with the functional view—highlighting how lived ethical convictions motivate peacemaking and reconciliation.',
+  },
+  {
+    id: 'q-m2-19',
+    moduleId: 2,
+    lessonId: 'm2-l8',
+    type: 'mcq',
+    topic: 'Lumad Restorative Justice',
+    prompt:
+      'According to the Module 2 comparative matrix (p. 106), how do Indigenous Peoples (Lumads) view land and practice forgiveness and reconciliation?',
+    options: [
+      'Land is private clan property, and rapid verbal apologies close community disputes completely',
+      'Elders issue swift punitive fines without investigating root causes to preserve tribal silence',
+      'Land is God’s shared gift with spirits, and reconciliation demands repairing broken damage',
+      'Disputes are transferred directly to state judges rather than settled by restorative elders',
+    ],
+    correctIndex: 2,
+    explanation:
+      'Lumads revere land as God’s gift shared with spirits and practice restorative justice—investigating causes carefully before judging and requiring tangible repair alongside forgiveness.',
+  },
+  {
+    id: 'q-m2-20',
+    moduleId: 2,
+    lessonId: 'm2-l9',
+    type: 'mcq',
+    topic: 'Five Greek Forms of Love',
+    prompt:
+      'Under Lesson 9’s first universal value ("Love," citing the Oxford English Dictionary), which ancient Greek term specifically signifies guest-friendship and welcoming hospitality?',
+    options: [
+      'Storge (familial love)',
+      'Philia (friendly bond)',
+      'Eros (romantic love)',
+      'Xenia (guest hospitality)',
+    ],
+    correctIndex: 3,
+    explanation:
+      'The OED lists five Greek forms of love on p. 107: Storge (familial), Philia (friendly), Eros (romantic), Xenia (guest-friendship/hospitality), and Agape (unconditional Divine love).',
+  },
+  {
+    id: 'q-da-m2-12',
+    moduleId: 2,
+    lessonId: 'm2-l7',
+    type: 'direct',
+    topic: 'Confucian Key Virtue',
+    prompt:
+      'In Confucian philosophy (pp. 93–94), what three-letter romanized term denotes Confucius’ foremost virtue of love, humanity, benevolence, and human-heartedness?',
+    acceptedAnswers: ['jen', 'ren'],
+    canonicalAnswer: 'Jen',
+    explanation:
+      'Confucius (551–479 B.C.) grounded his philosophy in jen—humaneness and benevolence, echoed in "I am because you are."',
+  },
+  {
+    id: 'q-da-m2-6',
+    moduleId: 2,
+    lessonId: 'm2-l7',
+    type: 'direct',
+    topic: 'Doctrine of the Mean',
+    prompt:
+      'What hyphenated Chinese title names the Confucian Doctrine of the Mean (centrality and universal harmony) attributed to Confucius’ grandson Tzu-hsu?',
+    acceptedAnswers: ['chung-yung', 'chung yung'],
+    canonicalAnswer: 'Chung-yung',
+    explanation:
+      'Chung-yung combines chung (centrality/equilibrium) and yung (universal harmony) as a guide against extremes.',
+  },
+  {
+    id: 'q-da-m2-7',
+    moduleId: 2,
+    lessonId: 'm2-l7',
+    type: 'direct',
+    topic: 'Taoist Non-Action',
+    prompt:
+      'In Taoism, what hyphenated principle literally means "non-action"—acting spontaneously in harmony with the Tao without selfish forcing?',
+    acceptedAnswers: ['wu-wei', 'wu wei'],
+    canonicalAnswer: 'Wu-wei',
+    explanation:
+      'Wu-wei signifies unforced, spontaneous alignment with Nature rather than coercive intervention.',
+  },
+  {
+    id: 'q-da-m2-8',
+    moduleId: 2,
+    lessonId: 'm2-l7',
+    type: 'direct',
+    topic: 'Jain Primary Vow',
+    prompt:
+      'Among the Five Primary Vows of Jainism (and Mahatma Gandhi’s core ethic), what Sanskrit term means strict "nonharming" toward all living beings in both action and intent?',
+    acceptedAnswers: ['ahimsa'],
+    canonicalAnswer: 'Ahimsa',
+    explanation:
+      'Ahimsa (nonharming) stands first among Jainism’s Five Vows alongside satya, asteya, brahmacarya, and aparigraha.',
+  },
+  {
+    id: 'q-da-m2-9',
+    moduleId: 2,
+    lessonId: 'm2-l7',
+    type: 'direct',
+    topic: 'Hindu Ideal Reign',
+    prompt:
+      'In Hinduism (p. 100), what hyphenated phrase did Mahatma Gandhi adopt—inspired by Rama overcoming adharma in the Ramayana—for an ideal peaceful rule of righteousness?',
+    acceptedAnswers: ['rama-rajya', 'rama rajya', 'ramarajya'],
+    canonicalAnswer: 'Rama-rajya',
+    explanation:
+      'Gandhi championed Rama-rajya (literally the righteous reign of Rama) as a symbol of moral governance anchored in dharma.',
+  },
+  {
+    id: 'q-da-m2-10',
+    moduleId: 2,
+    lessonId: 'm2-l7',
+    type: 'direct',
+    topic: 'Hindu Vedic Scriptures',
+    prompt:
+      'In Hinduism (p. 99), what Sanskrit term literally means "that which was heard" and designates the four sacred Vedas (Rig, Sama, Yajur, Atharva)?',
+    acceptedAnswers: ['shruti', 'sruti'],
+    canonicalAnswer: 'Shruti',
+    explanation:
+      'The four Vedas (Samhitas) are revered as shruti ("that which was heard") alongside philosophical Upanishads ("to sit near").',
+  },
+  {
+    id: 'q-da-m2-11',
+    moduleId: 2,
+    lessonId: 'm2-l9',
+    type: 'direct',
+    topic: 'Greek Divine Love',
+    prompt:
+      'Of the five ancient Greek forms of love cited in Module 2 Lesson 9 (p. 107), which five-letter term specifically denotes unconditional, Divine love?',
+    acceptedAnswers: ['agape'],
+    canonicalAnswer: 'Agape',
+    explanation:
+      'Agape signifies selfless, unconditional Divine love—contrasted with Storge (familial), Philia (friendly), Eros (romantic), and Xenia (guest hospitality).',
+  },
+  // === EXPANSION BATCH: MODULE 1 (MCQs & Direct) ===
+  {
+    id: 'q-m1-9',
+    moduleId: 1,
+    lessonId: 'm1-l1',
+    type: 'mcq',
+    topic: 'History of Peace Education',
+    prompt:
+      'According to Ian Harris (2008) in Module 1 Lesson 1, what institution emerged after World War I as an early predecessor to UNESCO before World War II spurred UNESCO’s founding in 1946?',
+    options: [
+      'The International Institute of Intellectual Cooperation',
+      'The International Court for Disarmament Education',
+      'The Hague Appeal for Nonviolent Action Council',
+      'The Global Federation for Childhood Reconciliation',
+    ],
+    correctIndex: 0,
+    explanation:
+      'After World War I, peace societies and educators formed the International Institute of Intellectual Cooperation—an institutional predecessor to UNESCO—to replace nationalist hatred with international understanding.',
+  },
+  {
+    id: 'q-m1-10',
+    moduleId: 1,
+    lessonId: 'm1-l1',
+    type: 'mcq',
+    topic: 'Scholars of Peace Education',
+    prompt:
+      'In Module 1’s table of eight foundational scholars, how does R.D. Laing (1978) primarily frame the scope and goal of peace education?',
+    options: [
+      'Awakening critical conscientisation against structural oppression',
+      'Cultivating planetary consciousness through global citizenship',
+      'Responding to conflict across global to personal scales for just futures',
+      'Building reverent classroom habits via formal peace declarations',
+    ],
+    correctIndex: 2,
+    explanation:
+      'R.D. Laing (1978) defines peace education as responding to conflict and violence across scales from global and national down to local and personal, exploring ways to create just and sustainable futures.',
+  },
+  {
+    id: 'q-m1-11',
+    moduleId: 1,
+    lessonId: 'm1-l1',
+    type: 'mcq',
+    topic: 'Global Education Branch',
+    prompt:
+      'Around which three core themes does the Philippine Council for Peace and Global Education organize Global Education (Fersh, 1990)?',
+    options: [
+      'Disarmament, border security, and treaty law',
+      'Interdependence, change, and conflict resolution',
+      'Patriotism, economic growth, and cultural unity',
+      'Human rights, religious toleration, and ecology',
+    ],
+    correctIndex: 1,
+    explanation:
+      'Module 1 Lesson 1 specifies that in the Philippines, the Philippine Council for Peace and Global Education frames Global Education around three themes: interdependence, change, and conflict resolution.',
+  },
+  {
+    id: 'q-m1-12',
+    moduleId: 1,
+    lessonId: 'm1-l1',
+    type: 'mcq',
+    topic: 'Conflict Resolution Education',
+    prompt:
+      'According to Conflict Resolution Education scholarship (Galace, 2006; Tricia Jones, 2006), what three institutional goals guide programs such as Miriam College peer mediation?',
+    options: [
+      'Strict discipline, uniform testing, and quiet compliance',
+      'Deterrence policies, rapid expulsions, and parent fines',
+      'Global treaties, military cutbacks, and arms monitoring',
+      'Safe spaces, constructive rooms, and responsible citizens',
+    ],
+    correctIndex: 3,
+    explanation:
+      'Galace (2006) and Jones (2006) summarize three goals for Conflict Resolution Education: safe learning environments, constructive conflict-learning classrooms, and socially responsible citizens.',
+  },
+  {
+    id: 'q-m1-13',
+    moduleId: 1,
+    lessonId: 'm1-l1',
+    type: 'mcq',
+    topic: 'Interfaith & Development Branches',
+    prompt:
+      'Which pairing accurately matches two specialized branches of peace education with their historical origin cited in Module 1 Lesson 1?',
+    options: [
+      'Development (1960s economic critiques) and Interfaith (1893 Chicago)',
+      'Disarmament (1960s economic critiques) and Multicultural (1893 Chicago)',
+      'Environmental (1946 Geneva accords) and Global (1989 CRC treaty)',
+      'Gender-Fair (1974 UNESCO text) and Human Rights (1918 Versailles)',
+    ],
+    correctIndex: 0,
+    explanation:
+      'Development Education originated in 1960s critiques of unjust global economics (Harris, 2003), while Interfaith Education traces modern dialogue to the 1893 World’s Parliament of Religions in Chicago (Puett, 2005).',
+  },
+  {
+    id: 'q-m1-14',
+    moduleId: 1,
+    lessonId: 'm1-l1',
+    type: 'mcq',
+    topic: 'Significance of Peace Education',
+    prompt:
+      'Why does Module 1 cite Albert Einstein’s remark ("Peace cannot be kept by force; it can only be achieved by understanding") alongside Castro & Galace (2010)?',
+    options: [
+      'To prove armed policing succeeds where school dialogue fails',
+      'To argue peace education is both practical and morally required',
+      'To limit peace curricula strictly to military academy courses',
+      'To show legal treaties alone prevent cycles of human trauma',
+    ],
+    correctIndex: 1,
+    explanation:
+      'Einstein’s warning supports Castro & Galace’s dual rationale at Miriam College: peace education is both a Practical Alternative (working better than retaliatory force) and an Ethical Imperative.',
+  },
+  {
+    id: 'q-m1-15',
+    moduleId: 1,
+    lessonId: 'm1-l2',
+    type: 'mcq',
+    topic: 'Classical vs. Modern Peace',
+    prompt:
+      'Which statement accurately describes the historical shift in defining peace traced by Hugo Grotius (1625) and David Hicks (1987)?',
+    options: [
+      'Grotius prioritized poverty relief while Hicks narrowed peace to treaties',
+      'Both scholars restricted peace solely to inner spiritual tranquility',
+      'Grotius equated peace with non-war; 1960s scholars added justice',
+      'Hicks rejected structural analysis in favor of Roman imperial pax',
+    ],
+    correctIndex: 2,
+    explanation:
+      'Hugo Grotius (1625) defined peace simply as the absence of war, whereas Hicks (1987) documents how peace researchers in the late 1960s challenged that minimal view by exposing silent violence like poverty and tyranny.',
+  },
+  {
+    id: 'q-m1-16',
+    moduleId: 1,
+    lessonId: 'm1-l2',
+    type: 'mcq',
+    topic: 'Galtung’s Core Values',
+    prompt:
+      'In Johan Galtung’s two-column comparison (Module 1 Lesson 2), which cluster of values defines Negative Peace rather than Positive Peace?',
+    options: [
+      'Cooperation, human integration, and fair economic opportunity',
+      'Social justice, creative support, and dismantling exploitation',
+      'Freedom, mutual equality, health, and civic happiness',
+      'Ceasefire, border stability, deterrence, and halting combat',
+    ],
+    correctIndex: 3,
+    explanation:
+      'Galtung associates Negative Peace with ceasefire, border stability, military deterrence, and cessation of direct combat—while integration, equality, justice, and fair opportunity belong to Positive Peace.',
+  },
+  {
+    id: 'q-m1-17',
+    moduleId: 1,
+    lessonId: 'm1-l3',
+    type: 'mcq',
+    topic: 'Concentric Levels & Nature',
+    prompt:
+      'In the Lesson 3 concentric diagram (p. 51), which combination accurately captures Personal Peace at the center and Harmony with Nature at the outer ring?',
+    options: [
+      'Inner love/hope/self-respect paired with sustainable, simple living',
+      'High military readiness paired with industrial resource extraction',
+      'Private material wealth paired with strict national border walls',
+      'Formal classroom obedience paired with competitive urban growth',
+    ],
+    correctIndex: 0,
+    explanation:
+      'At the center, Personal Peace (Harmony with the Self) draws on inner resources like love, hope, and self-respect; at the outermost ring, humans practice sustainability, simple living, and respect for the Earth.',
+  },
+  {
+    id: 'q-m1-18',
+    moduleId: 1,
+    lessonId: 'm1-l4',
+    type: 'mcq',
+    topic: 'Culture of Peace Models & Adaptation',
+    prompt:
+      'How do the UPEACE Integral Model and psychologist Michael Wessels each contribute to Lesson 4’s discussion of a Culture of Peace?',
+    options: [
+      'UPEACE omits personal ethics while Wessels mandates a single template',
+      'UPEACE focuses only on states while Wessels rejects local customs',
+      'UPEACE centers the person in a mandala; Wessels urges local fit',
+      'Both frameworks treat peace merely as passive military deterrence',
+    ],
+    correctIndex: 2,
+    explanation:
+      'The UPEACE Integral Model uses a mandala placing the individual person at the center across ethical/mental/emotional/action realms, while Michael Wessels cautions against imposing one rigid universal blueprint over diverse local cultures.',
+  },
+  {
+    id: 'q-da-m1-5',
+    moduleId: 1,
+    lessonId: 'm1-l1',
+    type: 'direct',
+    topic: 'UNESCO 2005 Quote',
+    prompt:
+      'In the preface to UNESCO’s 2005 peace education volume, Marmar Mukhopadhyay (NIEPA) famously called peace education the "____ of education." What four-letter noun completes the quote?',
+    acceptedAnswers: ['soul'],
+    canonicalAnswer: 'Soul',
+    explanation:
+      'Marmar Mukhopadhyay (2005) described peace education as "the soul of education," countering the tendency of wars to begin in human minds.',
+  },
+  {
+    id: 'q-da-m1-6',
+    moduleId: 1,
+    lessonId: 'm1-l1',
+    type: 'direct',
+    topic: 'Freire’s Key Concept',
+    prompt:
+      'In Paulo Freire’s (2006) definition of peace education, what single word names the awakening of critical consciousness so learners recognize oppression and take liberating action?',
+    acceptedAnswers: ['conscientisation', 'conscientization'],
+    canonicalAnswer: 'Conscientisation',
+    explanation:
+      'Freire defines peace education as education for "conscientisation"—helping learners perceive oppressive reality critically and transform it.',
+  },
+  {
+    id: 'q-da-m1-7',
+    moduleId: 1,
+    lessonId: 'm1-l1',
+    type: 'direct',
+    topic: 'Reardon’s Global Consciousness',
+    prompt:
+      'What two-word phrase does Betty Reardon (1988) use for the mindset peace education develops so learners function as global citizens transforming social structures?',
+    acceptedAnswers: ['planetary consciousness'],
+    canonicalAnswer: 'Planetary consciousness',
+    explanation:
+      'Betty Reardon (1988) centers peace education on developing a "planetary consciousness" to transform human conditions and patterns of thought.',
+  },
+  {
+    id: 'q-da-m1-8',
+    moduleId: 1,
+    lessonId: 'm1-l1',
+    type: 'direct',
+    topic: 'Philippine Disarmament Network',
+    prompt:
+      'Under Disarmament Education, alongside the global coalition IANSA, what acronym identifies the Philippine Action Network on Small Arms?',
+    acceptedAnswers: ['philansa'],
+    canonicalAnswer: 'PhilANSA',
+    explanation:
+      'Disarmament Education partners with networks like IANSA globally and PhilANSA in the Philippines to curb small-arms proliferation.',
+  },
+  {
+    id: 'q-da-m1-9',
+    moduleId: 1,
+    lessonId: 'm1-l1',
+    type: 'direct',
+    topic: 'Interfaith History Milestone',
+    prompt:
+      'In what year was the first World’s Parliament of Religions held in Chicago, cited by Puett (2005) as the modern origin of Interfaith Education?',
+    acceptedAnswers: ['1893'],
+    canonicalAnswer: '1893',
+    explanation:
+      'Puett (2005) traces modern interreligious dialogue to the 1893 World’s Parliament of Religions in Chicago, later revitalized after 9/11.',
+  },
+  {
+    id: 'q-da-m1-10',
+    moduleId: 1,
+    lessonId: 'm1-l2',
+    type: 'direct',
+    topic: 'Classical Legal Definition',
+    prompt:
+      'Which 1625 jurist defined peace minimally as merely the absence of war and organized violence—a view later challenged in the late 1960s?',
+    acceptedAnswers: ['hugo grotius', 'grotius'],
+    canonicalAnswer: 'Hugo Grotius',
+    explanation:
+      'Dutch jurist Hugo Grotius (1625) framed peace narrowly as the absence of war (negative peace) before 1960s peace researchers expanded the concept.',
+  },
+  {
+    id: 'q-da-m1-11',
+    moduleId: 1,
+    lessonId: 'm1-l4',
+    type: 'direct',
+    topic: 'Origin of Culture of Peace',
+    prompt:
+      'In what city in Côte d’Ivoire was the 1989 International Congress on Peace in the Minds of Men held, where the phrase "Culture of Peace" was coined?',
+    acceptedAnswers: ['yamoussoukro'],
+    canonicalAnswer: 'Yamoussoukro',
+    explanation:
+      'The phrase "Culture of Peace" was formally coined at the 1989 Yamoussoukro Congress in Côte d’Ivoire.',
+  },
+  {
+    id: 'q-da-m1-12',
+    moduleId: 1,
+    lessonId: 'm1-l4',
+    type: 'direct',
+    topic: 'UNESCO Declaration Year',
+    prompt:
+      'In what year did the UN General Assembly adopt the Declaration and Programme of Action on a Culture of Peace framing UNESCO’s eight Action Areas?',
+    acceptedAnswers: ['1999'],
+    canonicalAnswer: '1999',
+    explanation:
+      'Ten years after Yamoussoukro (1989), the UN General Assembly adopted its Culture of Peace Declaration and eight Action Areas in 1999.',
+  },
+  // === EXPANSION BATCH: MODULE 2 (MCQs & Direct) ===
+  {
+    id: 'q-m2-21',
+    moduleId: 2,
+    lessonId: 'm2-l1',
+    type: 'mcq',
+    topic: 'Four Meanings of Deen',
+    prompt:
+      'When Qur’an 3:19 describes Islam as a complete Deen ("Inna deena indaLlahil Islam"), what four comprehensive meanings does Deen carry in Arabic?',
+    options: [
+      'Mosque ritual, private prayer, annual tax, and tribal lineage',
+      'Secret doctrine, fasting rules, pilgrimage, and war strategy',
+      'Suzerainty, obedience, atonement, and a complete way of life',
+      'Legal code, clerical rank, sacred art, and dietary abstention',
+    ],
+    correctIndex: 2,
+    explanation:
+      'Module 2 Lesson 1 highlights four meanings of Deen: (1) supreme power/suzerainty, (2) obedience/submission, (3) compensation/atonement, and (4) a complete way of life and rule of conduct.',
+  },
+  {
+    id: 'q-m2-22',
+    moduleId: 2,
+    lessonId: 'm2-l1',
+    type: 'mcq',
+    topic: 'Angels in Islamic Faith',
+    prompt:
+      'Under the second Article of Iman (Al Imanu bi Malaa-ikatihi), which description accurately characterizes angels in Islamic doctrine?',
+    options: [
+      'Moral beings made of clay who choose freely between sin and grace',
+      'Sinless beings made of light without gender, sleep, or desire',
+      'Human prophets promoted after death to record earthly prayers',
+      'Lesser deities sharing sovereignty over seasons and rainfall',
+    ],
+    correctIndex: 1,
+    explanation:
+      'Islamic theology teaches angels are sinless beings created of light with life, speech, and reason—free of gender, parents, spouses, carnal desire, or sleep—faithfully obeying Allah and recording deeds.',
+  },
+  {
+    id: 'q-m2-23',
+    moduleId: 2,
+    lessonId: 'm2-l2',
+    type: 'mcq',
+    topic: 'Prophetic Salam & Qur’an 4:86',
+    prompt:
+      'Asked by Abdullah ibn Amr what makes Islam best, Prophet Muhammad answered—consistent with Qur’an 4:86 and 25:63—that a Muslim should:',
+    options: [
+      'Debate skeptics fiercely until every opposing voice concedes',
+      'Avoid speaking entirely to strangers outside one’s neighborhood',
+      'Reserve greetings strictly for close relatives inside the mosque',
+      'Feed people and extend salam to both acquaintances and strangers',
+    ],
+    correctIndex: 3,
+    explanation:
+      'Prophet Muhammad told Abdullah ibn Amr: "To feed people, and to say salam to those you know and those you do not know," matching Qur’an 4:86 (return greetings equally or better) and 25:63 (answering ignorance with "Peace!").',
+  },
+  {
+    id: 'q-m2-24',
+    moduleId: 2,
+    lessonId: 'm2-l3',
+    type: 'mcq',
+    topic: 'Ecological Fasad & Anti-Extravagance',
+    prompt:
+      'How do Qur’an 6:141 (condemning Al-Musrifun) and 7:56 / 30:41 connect Islamic theology with modern environmental conflict?',
+    options: [
+      'They warn wasteful extravagance and ecological fasad spark scarcity',
+      'They treat nature purely as inert raw wealth meant for rapid profit',
+      'They assign environmental repair exclusively to coastal governments',
+      'They excuse industrial pollution whenever trade raises city income',
+    ],
+    correctIndex: 0,
+    explanation:
+      'Qur’an 6:141 forbids waste (Al-Musrifun), while 7:56 and 30:41 condemn ecological mischief (fasad)—showing that breaking O₂/CO₂ symbiosis or blasting reefs fuels poverty and civil conflict.',
+  },
+  {
+    id: 'q-m2-25',
+    moduleId: 2,
+    lessonId: 'm2-l4',
+    type: 'mcq',
+    topic: 'Needs vs. Wants & Three Bonds',
+    prompt:
+      'In Lesson 4’s ethical duties toward self and fellow humans, which pairing accurately distinguishes essential Needs from the three recognized human bonds?',
+    options: [
+      'Luxuries protect dignity; bonds rest solely on shared nationality',
+      'Needs safeguard honor; three bonds span blood, faith, and civic goals',
+      'Wants come before duties; non-Muslims stand outside social justice',
+      'Reason separates angels; family bonds override fair civic courts',
+    ],
+    correctIndex: 1,
+    explanation:
+      'Module 2 distinguishes essential Needs (food, shelter, work—whose absence harms honor) from Wants (luxuries), and grounds equal Haq in three bonds: blood/nation, faith brotherhood, and shared civic goals.',
+  },
+  {
+    id: 'q-m2-26',
+    moduleId: 2,
+    lessonId: 'm2-l4',
+    type: 'mcq',
+    topic: 'Women’s Economic & Child Protections',
+    prompt:
+      'Which statement accurately reflects Islamic family and property protections detailed via Badawi (1995) and Qur’an 4:11 and 17:31?',
+    options: [
+      'A wife merges her pre-marital assets permanently into her husband’s estate',
+      'Female heirs always receive an exact half share across every kin tie',
+      'Women hold full property ownership while abortion is barred in 17:31',
+      'Newborn daughters wait until age seven for naming or family ceremony',
+    ],
+    correctIndex: 2,
+    explanation:
+      'Under Shari’ah, women retain independent legal ownership of property and mahr; Qur’anic shares (4:11) vary by kinship (sometimes equal or more), and abortion is prohibited (17:31; 6:140).',
+  },
+  {
+    id: 'q-m2-27',
+    moduleId: 2,
+    lessonId: 'm2-l5',
+    type: 'mcq',
+    topic: 'Five Classical Forms of Jihad',
+    prompt:
+      'Classical Ulama cited by Potre Dirampaten Diampuan recognize five authentic forms of Jihad. Which list includes three genuine forms from Module 2 Lesson 5?',
+    options: [
+      'Striving against Nafs, resisting the Devil, and confronting hypocrisy',
+      'Armed conquest of neighbors, forced conversion, and seizing crops',
+      'Silent apathy toward wrong, stockpiling weapons, and monastic vows',
+      'Destroying shrines, taxing dissenters, and retaliating on civilians',
+    ],
+    correctIndex: 0,
+    explanation:
+      'The five authentic forms of Jihad are: (1) conquering one’s lower desires (Nafs), (2) resisting Satanic temptation, (3) striving by the tongue, (4) defending against aggression, and (5) confronting hypocrisy and mischief.',
+  },
+  {
+    id: 'q-m2-28',
+    moduleId: 2,
+    lessonId: 'm2-l6',
+    type: 'mcq',
+    topic: 'Christian Peace Pillars & Conduct',
+    prompt:
+      'In Lesson 6 (pp. 91–92), how do Psalms 85:10, Genesis 1:27–28, and Colossians 3:8, 15 anchor Christian peacemaking?',
+    options: [
+      'Justice demands strict payback while peace remains purely futuristic',
+      'Peace precedes justice while speech stays fierce against adversaries',
+      'Righteousness alone suffices regardless of gentleness or compassion',
+      'Justice and peace kiss; humans bear God’s image; anger is put off',
+    ],
+    correctIndex: 3,
+    explanation:
+      'Psalms 85:10 declares "Justice and peace kiss/embrace," Genesis 1:27–28 affirms human worth in God’s image, and Colossians 3:8, 15 commands putting off anger/wrath so God’s peace rules in hearts.',
+  },
+  {
+    id: 'q-m2-29',
+    moduleId: 2,
+    lessonId: 'm2-l7',
+    type: 'mcq',
+    topic: 'Buddhism & Hinduism Doctrines',
+    prompt:
+      'Which pairing accurately links Buddhist and Hindu peace concepts presented in Module 2 Lesson 7 (pp. 98–101)?',
+    options: [
+      'Buddhist Eightfold Path ends trishna; Hindu Vedas rest on dharma/karma',
+      'Buddhist Upanishads affirm an eternal atman; Hindu Vedas reject rebirth',
+      'Buddhist moksha relies on animal sacrifice; Hindu ahimsa bans all vows',
+      'Both traditions deny moral causality and teach random cosmic chance',
+    ],
+    correctIndex: 0,
+    explanation:
+      'Buddhism teaches ending craving (trishna) via the Eightfold Path to reach nirodha/nirvana, while Hinduism anchors peace in the four Vedas (shruti), dharma (righteous duty), and karma (moral cause and effect).',
+  },
+  {
+    id: 'q-m2-30',
+    moduleId: 2,
+    lessonId: 'm2-l8',
+    type: 'mcq',
+    topic: 'Tri-People Peace & Universal Gratitude',
+    prompt:
+      'Across Lessons 8 and 9, how are Islam’s nested peace sequence and the universal value of Gratitude defined in Module 2?',
+    options: [
+      'Treaty → State → Conscience; Gratitude stops at polite spoken thanks',
+      'Conscience → Home → Community → State → World; Gratitude returns kindness',
+      'Tribe → Temple → Market → Army; Gratitude prioritizes equal wealth',
+      'Doctrinal creed → Ritual → Law; Gratitude excuses past injuries quietly',
+    ],
+    correctIndex: 1,
+    explanation:
+      'Lesson 8 outlines Islam’s five-tier nested peace chain (Conscience → Home → Community → Government → World), while Lesson 9 defines Gratitude not only as thankfulness but readiness to return kindness.',
+  },
+  {
+    id: 'q-da-m2-13',
+    moduleId: 2,
+    lessonId: 'm2-l1',
+    type: 'direct',
+    topic: 'Zakah Minimum Threshold',
+    prompt:
+      'In the third Pillar of Islam (Zakah), what Arabic term designates the minimum threshold of wealth above which the annual poor due becomes obligatory?',
+    acceptedAnswers: ['nisaab', 'nisab'],
+    canonicalAnswer: 'Nisaab',
+    explanation:
+      'Zakah ("purification") is levied annually on surplus wealth above the minimum Nisaab threshold to support the needy.',
+  },
+  {
+    id: 'q-da-m2-14',
+    moduleId: 2,
+    lessonId: 'm2-l1',
+    type: 'direct',
+    topic: 'Cure for Money Worship',
+    prompt:
+      'In Module 2 Lesson 1, Zakah is said to cure selfishness alongside what single technical English noun meaning the "worship of money"?',
+    acceptedAnswers: ['plutolatry'],
+    canonicalAnswer: 'Plutolatry',
+    explanation:
+      'Paying obligatory Zakah purifies wealth and protects believers from selfishness and plutolatry (idolatrous worship of money).',
+  },
+  {
+    id: 'q-da-m2-15',
+    moduleId: 2,
+    lessonId: 'm2-l1',
+    type: 'direct',
+    topic: 'Islamic Worship Root',
+    prompt:
+      'Derived from the Arabic root ‘Abd (servant/submission), what term covers every lawful action done sincerely to seek Allah’s pleasure—not merely mosque rituals?',
+    acceptedAnswers: ['ibadah', "'ibadah", '‘ibadah'],
+    canonicalAnswer: '‘Ibadah',
+    explanation:
+      '‘Ibadah encompasses all lawful daily conduct—family care, honest work, justice—performed sincerely in devotion to Allah.',
+  },
+  {
+    id: 'q-da-m2-16',
+    moduleId: 2,
+    lessonId: 'm2-l2',
+    type: 'direct',
+    topic: 'Divine Name of Peace',
+    prompt:
+      'In Qur’an 59:23, which Arabic Divine Name of Allah literally translates to "The Source of Peace"?',
+    acceptedAnswers: ['as-salam', 'al-salam', 'as salam', 'salam'],
+    canonicalAnswer: 'As-Salam',
+    explanation:
+      'Qur’an 59:23 names Allah "As-Salam" (The Peace / Source of Peace), affirmed aloud by Muslims after every daily prayer.',
+  },
+  {
+    id: 'q-da-m2-17',
+    moduleId: 2,
+    lessonId: 'm2-l3',
+    type: 'direct',
+    topic: 'Ecological Mischief',
+    prompt:
+      'In Qur’an 7:56 and 30:41, what five-letter transliterated Arabic term means corruption or "mischief" spread across land and sea by human hands?',
+    acceptedAnswers: ['fasad'],
+    canonicalAnswer: 'Fasad',
+    explanation:
+      'The Qur’an condemns ecological destruction and social corruption as fasad ("mischief"), prohibiting harm to the earth after God set it in order.',
+  },
+  {
+    id: 'q-da-m2-18',
+    moduleId: 2,
+    lessonId: 'm2-l4',
+    type: 'direct',
+    topic: 'Gender Equity Term',
+    prompt:
+      'In Lesson 4’s summary of women’s status as sisters in faith (p. 82), what Arabic term means "twin halves of men"?',
+    acceptedAnswers: ["shaqa'iq", 'shaqaiq', 'shaqa’iq'],
+    canonicalAnswer: 'Shaqa’iq',
+    explanation:
+      'Prophetic teaching affirms women as Shaqa’iq—"twin halves of men"—underscoring shared spiritual dignity and partnership.',
+  },
+  {
+    id: 'q-da-m2-19',
+    moduleId: 2,
+    lessonId: 'm2-l4',
+    type: 'direct',
+    topic: 'Islamic Marital Gift',
+    prompt:
+      'Under women’s economic rights in Lesson 4, what four-letter Arabic term names the mandatory bridal gift owned independently by the wife upon marriage?',
+    acceptedAnswers: ['mahr'],
+    canonicalAnswer: 'Mahr',
+    explanation:
+      'The bridal gift (mahr) belongs exclusively to the bride alongside full financial maintenance and independent property ownership.',
+  },
+  {
+    id: 'q-da-m2-20',
+    moduleId: 2,
+    lessonId: 'm2-l6',
+    type: 'direct',
+    topic: 'KJV Scripture Count',
+    prompt:
+      'According to Module 2 Lesson 6 (p. 90), exactly how many times does the word "peace" appear in the King James Version (KJV) of the Bible?',
+    acceptedAnswers: ['429'],
+    canonicalAnswer: '429',
+    explanation:
+      'Module 2 notes that the KJV uses "peace" 429 times, alongside "peaceably" 12 times and "peaceable" 8 times.',
+  },
+  {
+    id: 'q-da-m2-21',
+    moduleId: 2,
+    lessonId: 'm2-l7',
+    type: 'direct',
+    topic: 'Hindu Philosophical Texts',
+    prompt:
+      'Alongside the four Vedas (shruti), what class of Hindu philosophical scriptures literally derives its Sanskrit name from "to sit near" (a teacher)?',
+    acceptedAnswers: ['upanishads', 'upanishad'],
+    canonicalAnswer: 'Upanishads',
+    explanation:
+      'The Upanishads ("to sit near") explore deep spiritual realization alongside the four sacred Vedas (Rig, Sama, Yajur, Atharva).',
+  },
+  {
+    id: 'q-da-m2-22',
+    moduleId: 2,
+    lessonId: 'm2-l7',
+    type: 'direct',
+    topic: 'Buddhist Craving Term',
+    prompt:
+      'In the Second Noble Truth of Buddhism (p. 98), what Sanskrit term denotes the greedy desire or selfish "craving" from which suffering (dukha) arises?',
+    acceptedAnswers: ['trishna', 'tanha'],
+    canonicalAnswer: 'Trishna',
+    explanation:
+      'Buddhism’s Second Noble Truth identifies trishna (craving/thirsting desire) as the root cause of dukha, extinguished in nirodha.',
+  },
+  // === EXPANSION BATCH: MODULE 3 (MCQs & Direct) ===
+  {
+    id: 'q-m3-28',
+    moduleId: 3,
+    lessonId: 'm3-l1',
+    type: 'mcq',
+    topic: 'Comparing Conflict Definitions',
+    prompt:
+      'In Gregg Walker’s table of seven definitions (Module 3 Lesson 1), how does Friedrich Glasl (1994) differ subtly from Charles Conrad (1991)?',
+    options: [
+      'Glasl requires at least one actor sensing incompatibility; Conrad stresses communication',
+      'Glasl restricts conflict strictly to wars; Conrad limits it to silent inner guilt',
+      'Glasl assumes mutual goodwill; Conrad treats every disagreement as physical assault',
+      'Glasl excludes groups and organizations; Conrad focuses solely on scarce wealth',
+    ],
+    correctIndex: 0,
+    explanation:
+      'Glasl (1994) specifies an interaction where AT LEAST ONE actor senses incompatibilities/impairment, whereas Conrad (1991) defines conflict as communicative interactions among interdependent people perceiving tense interests.',
+  },
+  {
+    id: 'q-m3-29',
+    moduleId: 3,
+    lessonId: 'm3-l4',
+    type: 'mcq',
+    topic: 'Stereotypes & Cultural Values',
+    prompt:
+      'According to Blum (2004) and Danish Centre insights in Lesson 4, what are three harms caused by stereotyping—and why do cultural value disputes escalate?',
+    options: [
+      'Lower tax yields, slow courts, and weak budgets; values settle through cash payouts',
+      'Higher crime rates, weak borders, and poor schooling; values vanish under state edicts',
+      'Blocking individuality, variety, and moral proximity; values feel tied to core identity',
+      'Loss of wages, missed elections, and labor strikes; values change overnight with debate',
+    ],
+    correctIndex: 2,
+    explanation:
+      'Stereotypes prevent seeing group members as individuals, blind us to intra-group variety, and cause moral distancing; cultural values spark defensiveness because challenges to them feel like attacks on our very selves.',
+  },
+  {
+    id: 'q-m3-30',
+    moduleId: 3,
+    lessonId: 'm3-l4',
+    type: 'mcq',
+    topic: 'Everyday Triggers & Inclusive Language',
+    prompt:
+      'Under Lesson 4’s everyday conflict triggers and UNESCO (1995) Tolerance Education guidelines, which pair correctly identifies destructive habits and recommended word shifts?',
+    options: [
+      'Silence and delegation; shifting from "human" to "man" and "heavy" to "fat"',
+      'Nagging and character assassination; saying "human" and "elderly" over "man/old"',
+      'Arbitration and patience; replacing "elderly" with "old" and "Blacks" with "Negroes"',
+      'Active listening and humor; emphasizing fixed stereotypes to simplify discussions',
+    ],
+    correctIndex: 1,
+    explanation:
+      'Lesson 4 flags nagging, meddling, and character assassination among destructive behaviors, while UNESCO (1995) advocates inclusive terms ("human" not "man", "elderly" not "old", "heavy" not "fat").',
+  },
+  {
+    id: 'q-m3-31',
+    moduleId: 3,
+    lessonId: 'm3-l5',
+    type: 'mcq',
+    topic: 'Applying the ABC Conflict Triangle',
+    prompt:
+      'When applying Galtung’s ABC Conflict Triangle (Schilling, 2012; Rychar & Mason, 2005), how must practitioners construct triangles and evaluate interventions?',
+    options: [
+      'Draw a single combined triangle for all groups and test solely legal budgets',
+      'Focus exclusively on Attitude fears while omitting economic land structures',
+      'Complete one triangle per major group and evaluate Behavior, Attitude, Context',
+      'Map visible riots only since hidden beliefs cannot change during fieldwork',
+    ],
+    correctIndex: 2,
+    explanation:
+      'Practitioners must complete ONE separate ABC triangle for EACH major conflict group, then answer three diagnostic questions checking Behavior impact, Attitude perception, and Context improvement.',
+  },
+  {
+    id: 'q-m3-32',
+    moduleId: 3,
+    lessonId: 'm3-l6',
+    type: 'mcq',
+    topic: 'Conflict Tree Layers & Priorities',
+    prompt:
+      'In Conflict Tree Analysis (Module 3 Lesson 6), why do peacebuilders distinguish "static" Roots from "moving" Branches and Leaves?',
+    options: [
+      'Roots require quick cash fixes; Branches require multi-decade structural law reform',
+      'Roots and Leaves represent identical short-term emotions with zero causal links',
+      'Trunk cards show outside donors while Leaves reveal each group’s sacred rituals',
+      'Roots demand long-term development; moving Branches need rapid timely diplomacy',
+    ],
+    correctIndex: 3,
+    explanation:
+      'Roots (structural/static factors) change slowly through long-term development cooperation—and if ignored, conflict resurfaces—whereas dynamic Branches/Leaves shift fast and call for nimble diplomacy ("quick money > big money").',
+  },
+  {
+    id: 'q-m3-33',
+    moduleId: 3,
+    lessonId: 'm3-l7',
+    type: 'mcq',
+    topic: 'Mindanao Paradox & 6-Point Agenda',
+    prompt:
+      'Which statement accurately reflects both Mindanao’s socio-economic paradox and President Duterte’s Six-Point Peace and Development Agenda (Module 3 Lesson 7)?',
+    options: [
+      'Mindanao supplies 100% of banana/rubber exports yet holds 13 of 20 poorest provinces',
+      'Mindanao provides 20% of tuna exports yet ranks wealthiest across all ARMM regions',
+      'The 6-Point Agenda focused solely on MNLF talks while suspending socio-economic aid',
+      'RA 11054 preceded the 2014 CAB and scrapped catch-up growth in conflict zones',
+    ],
+    correctIndex: 0,
+    explanation:
+      'Mindanao accounts for 100% of Philippine pineapple, rubber, and banana exports yet contains 13 of the 20 poorest provinces; Duterte’s 6-Point Agenda paired MILF/MNLF/NDF/CPLA talks with socio-economic catch-up and RA 11054.',
+  },
+  {
+    id: 'q-m3-34',
+    moduleId: 3,
+    lessonId: 'm3-l8',
+    type: 'mcq',
+    topic: 'Cultural Violence & Ethnic Cleansing Triad',
+    prompt:
+      'How does Johan Galtung classify the three sides of ethnic cleansing in Lesson 8—and what vital caution does he stress about "Cultural Violence"?',
+    options: [
+      'Starvation is direct violence; some societies possess innately violent cultures',
+      'Massacre is direct, starvation structural, indifference cultural; no culture is violent',
+      'Flags and speeches cause physical death directly without structural mediation',
+      'Approval of killing is structural violence while rape counts purely as cultural harm',
+    ],
+    correctIndex: 1,
+    explanation:
+      'Galtung classifies ethnic cleansing’s massacre as Direct, avoidable starvation/malnutrition as Structural, and treating killing as good or indifferent as Cultural—explicitly warning there are NO "violent cultures," only misused cultural aspects.',
+  },
+  {
+    id: 'q-m3-35',
+    moduleId: 3,
+    lessonId: 'm3-l9',
+    type: 'mcq',
+    topic: 'UNSC Res. 1566 & Radicalization',
+    prompt:
+      'According to Module 3 Lesson 9 (UNESCO, 2017; ADEA), which set lists the three cumulative UNSC Resolution 1566 (2004) criteria for Terrorism and a core research finding on vulnerability?',
+    options: [
+      'Belief, speech, and protest; poorly educated youths turn violent predictably',
+      'Dissent, travel, and encryption; low college grades directly trigger extremism',
+      'Intent, Purpose, and Specific Conduct; education level alone never predicts risk',
+      'Ideology, wealth, and age; a single uniform timeline marks every recruit',
+    ],
+    correctIndex: 2,
+    explanation:
+      'UNSC Res. 1566 defines terrorism by three cumulative criteria—Intent (harm civilians), Purpose (provoke terror/coerce governments), and Specific Conduct (treaty offences)—while studies confirm education level is not a reliable predictor.',
+  },
+  {
+    id: 'q-da-96',
+    moduleId: 3,
+    lessonId: 'm3-l4',
+    type: 'direct',
+    topic: 'Tolerance Diversity Analogy',
+    prompt:
+      'In Lesson 4’s Tolerance Education guidelines (UNESCO, 1995), what two-word culinary analogy celebrates how distinct cultures retain their unique flavor while enriching a diverse whole?',
+    acceptedAnswers: ['fruit salad'],
+    canonicalAnswer: 'Fruit salad',
+    explanation:
+      'Tolerance Education uses the "fruit salad" analogy: distinct fruits mix to make a delicious whole without erasing each fruit’s unique character.',
+  },
+  {
+    id: 'q-da-97',
+    moduleId: 3,
+    lessonId: 'm3-l4',
+    type: 'direct',
+    topic: 'Interpersonal Escalation Trigger',
+    prompt:
+      'Under Lesson 4’s eight everyday causes of conflict (p. 122), what two-word phrase under "Unacceptable Attitudes & Behaviours" describes malicious defamation aimed at ruining a person’s reputation?',
+    acceptedAnswers: ['character assassination'],
+    canonicalAnswer: 'Character assassination',
+    explanation:
+      'Item 8 lists defamation / "character assassination" alongside arrogance, meddling, lying, and nagging as direct behavioral sparks of conflict.',
+  },
+  {
+    id: 'q-da-98',
+    moduleId: 3,
+    lessonId: 'm3-l7',
+    type: 'direct',
+    topic: 'Mindanao Colonial Treaties',
+    prompt:
+      'In the Mindanao historical conflict table (p. 133), what 1636 treaty was concluded between Maguindanao Sultan Kudarat and Spain?',
+    acceptedAnswers: ['simuay treaty', 'simuay'],
+    canonicalAnswer: 'Simuay Treaty',
+    explanation:
+      'The 1636 Simuay Treaty between Sultan Kudarat of Maguindanao and Spain preceded the 1645 Sulu–Spanish Treaty.',
+  },
+  {
+    id: 'q-da-99',
+    moduleId: 3,
+    lessonId: 'm3-l7',
+    type: 'direct',
+    topic: 'Divided Autonomy Decree',
+    prompt:
+      'Following Marcos’s 1976 Tripoli Agreement and Proclamation 1628, what 1977 Presidential Decree (PD number) formally organized "Divided Autonomy" across Regions IX and XII?',
+    acceptedAnswers: ['pd 1618', '1618', 'presidential decree 1618', 'presidential decree no. 1618'],
+    canonicalAnswer: 'PD 1618',
+    explanation:
+      'Proclamation 1628 and PD 1618 (1977) established two separate autonomous regional governments in Regions IX and XII ("Divided Autonomy").',
+  },
+  {
+    id: 'q-da-100',
+    moduleId: 3,
+    lessonId: 'm3-l8',
+    type: 'direct',
+    topic: 'Structural Violence Synonym',
+    prompt:
+      'In Johan Galtung’s Triangle of Violence (Module 3 Lesson 8), what two-word phrase is explicitly given as a synonym for Indirect or Structural Violence?',
+    acceptedAnswers: ['social injustice'],
+    canonicalAnswer: 'Social injustice',
+    explanation:
+      'Galtung defines Structural Violence as the avoidable restriction of basic human needs—synonymous with social injustice.',
+  },
+  {
+    id: 'q-da-101',
+    moduleId: 3,
+    lessonId: 'm3-l9',
+    type: 'direct',
+    topic: 'Defining Feature of Terrorism',
+    prompt:
+      'According to Module 3 Lesson 9, what single core emotion (or its synonym "terror") is deliberately created and exploited as a means to an end to distinguish Terrorism from broader violent extremism?',
+    acceptedAnswers: ['fear', 'terror'],
+    canonicalAnswer: 'Fear (or Terror)',
+    explanation:
+      'Terrorism is distinguished by the intentional creation and exploitation of fear/terror among civilians to coerce governments or populations.',
+  },
+  // === EXPANSION BATCH: MODULE 4 (MCQs & Direct) ===
+  {
+    id: 'q-m4-18',
+    moduleId: 4,
+    lessonId: 'm4-l1',
+    type: 'mcq',
+    topic: 'Thomas-Kilmann Strategic Scenarios',
+    prompt:
+      'According to Module 4 Lesson 1’s "When to Use" matrix, which scenario calls specifically for Competition rather than Collaboration?',
+    options: [
+      'Merging insights from diverse viewpoints to build team-wide consensus',
+      'Enforcing vital unpopular cost cuts or acting swiftly in an emergency',
+      'Testing unspoken assumptions slowly while healing damaged feelings',
+      'Building future social credits by yielding when a point matters less',
+    ],
+    correctIndex: 1,
+    explanation:
+      'Competition is indicated when quick, decisive action is vital (emergencies) or when implementing essential yet unpopular measures (discipline, cost cutting), whereas Collaboration tests assumptions and merges insights.',
+  },
+  {
+    id: 'q-m4-19',
+    moduleId: 4,
+    lessonId: 'm4-l2',
+    type: 'mcq',
+    topic: 'Elements of Communication (McCormack)',
+    prompt:
+      'Among the nine essential elements of communication in Module 4 Lesson 2, which pairing correctly distinguishes Encoding from Decoding?',
+    options: [
+      'Encoding interprets silent posture; Decoding selects an external time',
+      'Encoding removes physical noise; Decoding checks institutional rank',
+      'Encoding translates ideas into symbols; Decoding interprets received signals',
+      'Encoding delivers harsh demands; Decoding avoids offering any feedback',
+    ],
+    correctIndex: 2,
+    explanation:
+      'Within the nine communication elements (Speaker, Message, Encoding, Channel/Medium, Decoding, Receiver, Feedback, Context, Barrier), Encoding turns thoughts into transmissible words/signs and Decoding interprets them.',
+  },
+  {
+    id: 'q-m4-20',
+    moduleId: 4,
+    lessonId: 'm4-l2',
+    type: 'mcq',
+    topic: 'Dialogue Failures & Qualities',
+    prompt:
+      'In Lesson 2’s Dialogue Mechanics table, which set lists ALL FOUR reasons dialogue sometimes fails—and what positive role does "Tension" play among the four qualities?',
+    options: [
+      'Pride, anger, bias, and hurry; tension acts as hostile leverage to win',
+      'Bad disposition, wrong timing, wrong partner, poor prep; tension seeks truth',
+      'Quiet silence, empathy, clarity, and wonder; tension ends formal meetings',
+      'Weak rank, missing budget, distance, and fear; tension blocks compromise',
+    ],
+    correctIndex: 1,
+    explanation:
+      'Dialogue fails due to (1) lack of right disposition, (2) wrong time, (3) wrong partner, or (4) lack of preparation; "Tension" in a good party means constructive yearning to seek the truth alongside Silence, Position, and Patience.',
+  },
+  {
+    id: 'q-m4-21',
+    moduleId: 4,
+    lessonId: 'm4-l2',
+    type: 'mcq',
+    topic: '7-Step Process of Peacebuilding Dialogue',
+    prompt:
+      'Which combination includes ONLY authentic practices from the seven-step "Process of Dialogue in Peacebuilding" on page 158?',
+    options: [
+      'Hold closed-door caucuses, keep a tactical reserve, and force ratification',
+      'Begin with legal blame, shield core biases, and demand rapid closure',
+      'Secure a vote count, limit speaking turns, and uphold fixed positions',
+      'Provide a safe place, prioritize the relationship, and hold no hidden agenda',
+    ],
+    correctIndex: 3,
+    explanation:
+      'The 7-step Process of Dialogue requires providing a safe place, agreeing on objectives, building communication capacity, prioritizing relationships, staying true to disposition, readiness to change, and having no hidden agenda.',
+  },
+  {
+    id: 'q-m4-22',
+    moduleId: 4,
+    lessonId: 'm4-l3',
+    type: 'mcq',
+    topic: 'Active Listening Cautions',
+    prompt:
+      'Which statement reflects two explicit practical cautions Module 4 Lesson 3 teaches about Active Listening?',
+    options: [
+      'Mechanical overuse can irritate speakers, and cross-cultural cues diverge',
+      'Restating words proves full agreement, and silence signals hostile refusal',
+      'Only formal counselors should paraphrase, and pauses require quick fills',
+      'Listeners stop sending body cues whenever they stay completely quiet',
+    ],
+    correctIndex: 0,
+    explanation:
+      'Lesson 3’s four cautions warn that overused mechanical active listening irritates speakers, divergent cross-cultural emotional cues complicate listening, silent listeners still signal nonverbally, and silence should not be feared.',
+  },
+  {
+    id: 'q-m4-23',
+    moduleId: 4,
+    lessonId: 'm4-l4',
+    type: 'mcq',
+    topic: 'Seven Merits of Mediation',
+    prompt:
+      'Which cluster lists four genuine advantages from the "Seven Merits of Mediation" highlighted in Module 4 Lesson 4?',
+    options: [
+      'Enforced silence, state verdicts, winner-take-all awards, and fast fines',
+      'Economical cost, rapid settlement, high compliance, and customized deals',
+      'Public shaming, rigid precedent, secret rulings, and binding jail terms',
+      'Zero preparation, one-sided control, fixed slicing, and external judges',
+    ],
+    correctIndex: 1,
+    explanation:
+      'The Seven Merits of Mediation are: economical decisions, rapid settlements, mutually satisfactory outcomes, high compliance, comprehensive customized agreements, greater control/predictability, and personal empowerment.',
+  },
+  {
+    id: 'q-m4-24',
+    moduleId: 4,
+    lessonId: 'm4-l5',
+    type: 'mcq',
+    topic: 'Taritib & Ijmah Middle Steps',
+    prompt:
+      'In Steps c through f of Traditional Mindanao Conflict Resolution (Taritib and Ijmah, pp. 167–168), which sequence bridges selecting the mediator and holding the public Kandori?',
+    options: [
+      'Pay Hiyas → Trace Salsilah → Convene military court → Sign truce',
+      'Choose process → Set counseling → Fix agreement points → Schedule truce',
+      'Summon LGUs → Host feast → Ban marriages → Impose court penalties',
+      'Draft peace accord → Elect Sultan → Divide land → End kinship visits',
+    ],
+    correctIndex: 1,
+    explanation:
+      'After Step a (Conflict Mapping) and Step b (Appointing Mediator), Steps c–f run: Determination of Process → Setting of Counselling Procedures → Setting of Agreements’ Points → Schedule of Settlement, leading to Step g (Kandori).',
+  },
+  {
+    id: 'q-m4-25',
+    moduleId: 4,
+    lessonId: 'm4-l5',
+    type: 'mcq',
+    topic: 'Salsilah 3-Step Method',
+    prompt:
+      'In what three-step sequence does Salsilah operate as a Mindanao conflict resolution tool (Module 4 Lesson 5)?',
+    options: [
+      'Collect Hiyas → Invite news media → Announce a public truce vote',
+      'File civil suit → Cross-examine elders → Enforce binding arbitration',
+      'Trace kin via respected relative → Gather/analyze facts → Propose settlement',
+      'Pause family ties → Partition clan territory → Draft written statutes',
+    ],
+    correctIndex: 2,
+    explanation:
+      'Salsilah runs in 3 steps: (1) identify respected common relatives to serve as mediator and trace shared ancestry; (2) gather facts and analyze the dispute; (3) formulate fair settlement propositions anchored in shared kinship.',
+  },
+  {
+    id: 'q-da-102',
+    moduleId: 4,
+    lessonId: 'm4-l1',
+    type: 'direct',
+    topic: 'Castro & Galace Figure 2 Outcome',
+    prompt:
+      'In Castro & Galace’s (2010) Figure 2 diagram (p. 151), what single outcome word appears directly beside Avoidance ("movements away")?',
+    acceptedAnswers: ['deadlock'],
+    canonicalAnswer: 'Deadlock',
+    explanation:
+      'Figure 2 associates Avoidance ("movements away") with Deadlock, contrasting with Win–Win Cooperation and Win–Lose Confrontation.',
+  },
+  {
+    id: 'q-da-103',
+    moduleId: 4,
+    lessonId: 'm4-l2',
+    type: 'direct',
+    topic: 'Three Steps to Dialogue',
+    prompt:
+      'After Step 1 ("Know Where You Stand") and Step 2 ("Meet the Other"), what is the exact title of Step 3 in the "Three (3) Steps to Dialogue" infographic on page 158?',
+    acceptedAnswers: ['see what we can do together'],
+    canonicalAnswer: 'See What We Can Do Together',
+    explanation:
+      'Step 3 ("See What We Can Do Together") moves dialogue partners from exploring interests into generating options, problem-solving, and joint action.',
+  },
+  {
+    id: 'q-da-104',
+    moduleId: 4,
+    lessonId: 'm4-l4',
+    type: 'direct',
+    topic: 'Mediation Intervention Phase',
+    prompt:
+      'In the Mediator’s Intervention Process diagram (p. 164), what hyphenated phase precedes the formal Mediation Table and encompasses Conciliation and Conflict Mapping?',
+    acceptedAnswers: ['pre-mediation', 'pre mediation', 'premediation'],
+    canonicalAnswer: 'Pre-Mediation',
+    explanation:
+      'The intervention process runs across three stages: Pre-Mediation (Conciliation & Conflict Mapping) → Mediation Table (7 steps) → Post-Mediation (Monitoring & Evaluation).',
+  },
+  {
+    id: 'q-da-105',
+    moduleId: 4,
+    lessonId: 'm4-l5',
+    type: 'direct',
+    topic: 'Islamic Scholars in Taritib',
+    prompt:
+      'Alongside traditional royal leaders (Panorogonan), what Arabic term denotes the body of Islamic religious scholars who resolve disputes by consensus under Taritib and Ijmah (p. 167)?',
+    acceptedAnswers: ['ulama', 'ulema'],
+    canonicalAnswer: 'Ulama',
+    explanation:
+      'Under Taritib and Ijmah, disputes are resolved consensually by a Group of Ulama (Islamic religious scholars) or Panorogonan (traditional leaders).',
+  },
+  // === EXPANSION BATCH: MODULE 5 (MCQs & Direct) ===
+  {
+    id: 'q-m5-11',
+    moduleId: 5,
+    lessonId: 'm5-l1',
+    type: 'mcq',
+    topic: 'Resolution vs. Transformation Table',
+    prompt:
+      'In Lederach’s side-by-side comparison table (Module 5 Lesson 1), which contrast distinguishes Conflict Transformation from Conflict Resolution?',
+    options: [
+      'Resolution heals old wounds; Transformation seeks a rapid truce',
+      'Resolution stops the pain fast; Transformation shifts views and builds right ties',
+      'Resolution reforms unjust systems; Transformation restores old status quo',
+      'Resolution empowers everyone; Transformation focuses only on one episode',
+    ],
+    correctIndex: 1,
+    explanation:
+      'Conflict Resolution focuses on containing the immediate episode, ending discomfort quickly, and restoring the status quo, whereas Transformation heals wounds, shifts perceptions, and builds "right relationships."',
+  },
+  {
+    id: 'q-m5-12',
+    moduleId: 5,
+    lessonId: 'm5-l1',
+    type: 'mcq',
+    topic: 'Lederach’s Hands, Legs & Feet',
+    prompt:
+      'In John Paul Lederach’s journey metaphor, what distinct ideas do the Hands and the Legs & Feet contribute to conflict transformation?',
+    options: [
+      'Hands represent conceptual framing; Legs represent silent contemplation',
+      'Hands symbolize personal anger; Legs avoid systemic social structures',
+      'Hands build constructive change platforms; Legs tackle two justice paradoxes',
+      'Hands pursue short ceasefires; Legs enforce uniform global laws alone',
+    ],
+    correctIndex: 2,
+    explanation:
+      'Hands denote "constructive change processes" (verb + adjective, designing platforms for change), while Legs & Feet address two paradoxes—reducing violence and increasing justice across direct interaction AND social structures.',
+  },
+  {
+    id: 'q-m5-13',
+    moduleId: 5,
+    lessonId: 'm5-l1',
+    type: 'mcq',
+    topic: 'Hugh Miall’s Expanded Triangle',
+    prompt:
+      'How does Hugh Miall (2004) map Galtung’s three original ABC elements—Contradiction, Attitude, and Behavior—onto wider conflict transformation dynamics?',
+    options: [
+      'Contradiction → Culture; Attitude → Borders; Behavior → Lawsuits',
+      'Contradiction → Context; Attitude → Memory; Behavior → Relation',
+      'Contradiction → Emotion; Attitude → Weapons; Behavior → Economics',
+      'Contradiction → Trauma; Attitude → Policy; Behavior → Sovereignty',
+    ],
+    correctIndex: 1,
+    explanation:
+      'Miall (2004) expands Galtung’s ABC triangle by linking Contradiction → Context (governance/global backdrop), Attitude → Memory (socially constructed grievances), and Behavior → Relation.',
+  },
+  {
+    id: 'q-m5-14',
+    moduleId: 5,
+    lessonId: 'm5-l1',
+    type: 'mcq',
+    topic: 'Miall’s Transformation Timescales',
+    prompt:
+      'According to Hugh Miall’s Table 1 and analysis in Module 5 Lesson 1, how do the five transformers differ in timescale and pattern?',
+    options: [
+      'Actor and Issue shifts span centuries; Context shifts overnight',
+      'All five levels require identical long-term generational treaties',
+      'Context and Structure shift slowly; Actor, Issue, and Personal shift rapidly',
+      'Personal gestures come last and never trigger turning points early',
+    ],
+    correctIndex: 2,
+    explanation:
+      'Context and Structure transformations take place over long timescales, whereas Actor, Issue, and Personal/Elite transformations occur more rapidly and sequentially, alternating between turning points and sticking points.',
+  },
+  {
+    id: 'q-m5-15',
+    moduleId: 5,
+    lessonId: 'm5-l2',
+    type: 'mcq',
+    topic: 'Physical vs. Spiritual Healing',
+    prompt:
+      'How does Module 5 Lesson 2 differentiate Physical Healing from Spiritual Healing in post-conflict recovery?',
+    options: [
+      'Physical Healing treats body exhaustion/harm; Spiritual Healing mends grief and spirit',
+      'Physical Healing relies on prayer alone; Spiritual Healing covers hospital surgery',
+      'Physical Healing seeks quick vengeance; Spiritual Healing ignores bodily fatigue',
+      'Both tracks address purely medical injuries through clinical diet and rest',
+    ],
+    correctIndex: 0,
+    explanation:
+      'Physical Healing restores the body from exhaustion, trauma tension, and physical injury, while Spiritual Healing addresses inner grief, bitterness, and broken trust through empathy, reflection, prayer, and moral renewal.',
+  },
+  {
+    id: 'q-m5-16',
+    moduleId: 5,
+    lessonId: 'm5-l2',
+    type: 'mcq',
+    topic: 'Mind Yourself vs. Mind Others',
+    prompt:
+      'Under Lesson 2’s twenty-item healing checklist, which pair accurately places practices inside "Mind Yourself" versus "Mind Others"?',
+    options: [
+      'Mind Yourself: watch joyful movies · Mind Others: offer quiet prayer',
+      'Mind Yourself: hire a therapist · Mind Others: undo toxic habits',
+      'Mind Yourself: spend quiet time · Mind Others: read inspirational books',
+      'Mind Yourself: thank God daily · Mind Others: reflect privately alone',
+    ],
+    correctIndex: 2,
+    explanation:
+      '"Mind Yourself" covers spending quiet time, reflecting, learning from mistakes, staying positive/healthy, and knowing needs; "Mind Others" covers sympathy, trusted talks, expert counseling, family support, inspirational books, and joyful movies.',
+  },
+  {
+    id: 'q-m5-17',
+    moduleId: 5,
+    lessonId: 'm5-l3',
+    type: 'mcq',
+    topic: 'Humility Expressions Sequence',
+    prompt:
+      'What exact four-step sequence of the "Expressions of Humility" moves disputants from brokenness toward genuine reconciliation (Module 5 Lesson 3)?',
+    options: [
+      'Demand apology → Debate fault → Forget injury → Draft new rules',
+      'Feel guilt silently → Avoid the partner → Pray privately → Wait',
+      'Admit fault → Blame structure → Offer gift → Silence lingering grief',
+      'Recognize hurt → Admit fault → Say "I am sorry" → Ask/grant forgiveness',
+    ],
+    correctIndex: 3,
+    explanation:
+      'The four sequential expressions of humility are: (1) Recognizing the hurt or brokenness → (2) Admitting your fault → (3) Sending the message "I am sorry" and "I regret" → (4) Asking for and granting forgiveness.',
+  },
+  {
+    id: 'q-m5-18',
+    moduleId: 5,
+    lessonId: 'm5-l3',
+    type: 'mcq',
+    topic: 'MSU MINSUPALA Peace Mission',
+    prompt:
+      'How does Module 5 Lesson 3 close FPE 101 regarding Mindanao State University (MSU) and peace educators across MINSUPALA?',
+    options: [
+      'MSU restricts peace study solely to graduate diplomats in urban centers',
+      'MSU transforms teachers first as living mediums of peace in MINSUPALA',
+      'Peace education ends once classroom students memorize treaty dates',
+      'Cultural songs replace structural transformation across southern provinces',
+    ],
+    correctIndex: 1,
+    explanation:
+      'Page 187 frames MSU’s mission in MINSUPALA (Mindanao, Sulu, Palawan) as transforming both students and FPE 101 teachers first into living mediums promoting a culture of peace where children sing, dance, and laugh together.',
+  },
+  {
+    id: 'q-da-106',
+    moduleId: 5,
+    lessonId: 'm5-l1',
+    type: 'direct',
+    topic: 'Lederach’s Journey Metaphor',
+    prompt:
+      'In John Paul Lederach’s journey metaphor (p. 173), which body part stands for "constructive change processes"—designing creative platforms where "constructive" acts as both verb and adjective?',
+    acceptedAnswers: ['hands'],
+    canonicalAnswer: 'Hands',
+    explanation:
+      'Hands symbolize hands-on practice building constructive platforms and change processes that shift destructive patterns.',
+  },
+  {
+    id: 'q-da-107',
+    moduleId: 5,
+    lessonId: 'm5-l1',
+    type: 'direct',
+    topic: 'Lederach’s Action Metaphor',
+    prompt:
+      'Which paired body parts in Lederach’s journey metaphor engage the two paradoxes of reducing violence and increasing justice across BOTH direct interaction and social structures?',
+    acceptedAnswers: ['legs and feet', 'legs & feet', 'feet and legs'],
+    canonicalAnswer: 'Legs and Feet',
+    explanation:
+      'Legs and Feet symbolize action on the ground—engaging both direct face-to-face relationships and wider social structures.',
+  },
+  {
+    id: 'q-da-108',
+    moduleId: 5,
+    lessonId: 'm5-l1',
+    type: 'direct',
+    topic: 'Miall’s Attitude Link',
+    prompt:
+      'In Hugh Miall’s (2004) expansion of Galtung’s ABC Conflict Triangle, Attitude (A) is explicitly paired with what six-letter word describing how groups socially construct past grievances?',
+    acceptedAnswers: ['memory', 'memories'],
+    canonicalAnswer: 'Memory',
+    explanation:
+      'Miall links Contradiction → Context, Attitude → Memory (socially constructed historical narratives), and Behavior → Relation.',
+  },
+  {
+    id: 'q-da-109',
+    moduleId: 5,
+    lessonId: 'm5-l2',
+    type: 'direct',
+    topic: 'Four Healing Strategies',
+    prompt:
+      'Under the four healing strategies in Module 5 Lesson 2, which two-word strategy includes spending quiet time, reflecting on what happened, and learning from your mistakes?',
+    acceptedAnswers: ['mind yourself'],
+    canonicalAnswer: 'Mind Yourself',
+    explanation:
+      '"Mind Yourself" centers on quiet reflection, self-care, learning from mistakes, and staying positive and mindful of personal needs.',
+  },
+  {
+    id: 'q-da-110',
+    moduleId: 5,
+    lessonId: 'm5-l2',
+    type: 'direct',
+    topic: 'Four Healing Strategies',
+    prompt:
+      'Under the four healing strategies in Module 5 Lesson 2, which three-word strategy specifically centers on constant prayer, asking mercy and forgiveness, and giving thanks?',
+    acceptedAnswers: ['talk to god'],
+    canonicalAnswer: 'Talk to God',
+    explanation:
+      '"Talk to God" covers offering constant prayer, asking mercy, forgiveness, and guidance, and cultivating gratitude to God.',
   },
 ];
 

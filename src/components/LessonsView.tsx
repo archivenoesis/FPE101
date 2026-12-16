@@ -311,8 +311,8 @@ export const LessonsView: React.FC<LessonsViewProps> = ({
         <div className="text-xs font-semibold text-slate-500 dark:text-slate-400">
           Filter by Module
         </div>
-        <div className="grid grid-cols-4 gap-1 p-1 rounded-lg bg-slate-100 dark:bg-slate-800">
-          {(['all', 3, 4, 5] as const).map((m) => (
+        <div className="grid grid-cols-3 gap-1 p-1 rounded-lg bg-slate-100 dark:bg-slate-800">
+          {(['all', 1, 2, 3, 4, 5] as const).map((m) => (
             <button
               key={String(m)}
               type="button"
