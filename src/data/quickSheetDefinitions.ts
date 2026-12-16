@@ -43,28 +43,116 @@ export const QUICK_SHEET_GROUPS: QuickSheetGroup[] = [
         id: 'm1-peace-ed-core',
         word: 'Peace Education ("Soul of Education" — Mukhopadhyay, 2005)',
         meaning:
-          'Holistic educational effort countering war in human minds; Miriam College (Castro & Galace, 2010) grounds it as both a Practical Alternative and an Ethical Imperative.',
+          'Holistic, participatory transformation countering wars that begin in human minds; grounded by Miriam College (Castro & Galace, 2010) as both a Practical Alternative and an Ethical Imperative.',
         shortMeaning: '"Soul of education"; Practical Alternative + Ethical Imperative.',
         subItems: [
           {
-            word: 'Betty Reardon (1988)',
-            meaning: 'Develops "planetary consciousness" so learners reshape social structures and thought patterns as global citizens.',
-            shortMeaning: 'Cultivates "planetary consciousness."',
-          },
-          {
-            word: 'Paulo Freire (2006)',
-            meaning: 'Education for "conscientisation"—critical awareness of oppression joined with liberating action.',
-            shortMeaning: 'Critical awareness ("conscientisation").',
-          },
-          {
-            word: 'Historical Milestones',
-            meaning: 'WWI NGOs/Int. Institute of Intellectual Cooperation → WWII Hiroshima/Holocaust → UN & UNESCO (1946) + Montessori → UN CRC (1989).',
+            word: 'Historical Milestones (Harris, 2008)',
+            meaning:
+              'WWI peace NGOs & International Institute of Intellectual Cooperation → WWII (Holocaust & Hiroshima) → UN & UNESCO (1946) + Maria Montessori (Rajaguru, 2016) → UN Convention on the Rights of the Child (CRC, 1989).',
             shortMeaning: 'WWI → WWII/UNESCO (1946) + Montessori → CRC (1989).',
           },
           {
-            word: '10 Branches of Peace Education',
-            meaning: 'Disarmament (IANSA/PhilANSA), Human Rights (UDHR/CEDAW/CRC), Global (Fersh), Conflict Resolution (Jones/Galace), Multicultural, Intl. Understanding, Interfaith (1893/Puett), Development (Harris), Gender-Fair (Moffat), Environmental (Galang).',
-            shortMeaning: 'Ten themes from Disarmament and Human Rights to Interfaith and Ecology.',
+            word: 'Practical Alternative & Ethical Imperative',
+            meaning:
+              'Echoing Albert Einstein ("Peace cannot be kept by force; it can only be achieved by understanding"), peace education works better than retaliatory militarism while honoring human dignity and future generations.',
+            shortMeaning: 'Works practically over violence and fulfills a moral duty.',
+          },
+        ],
+      },
+      {
+        id: 'm1-scholars',
+        word: 'Eight Foundational Scholars & Institutions',
+        meaning: 'Core academic and UN definitions framing peace education across personal, relational, and structural scales.',
+        shortMeaning: 'Eight core scholar and UN perspectives on peace education.',
+        subItems: [
+          {
+            word: 'R.D. Laing (1978)',
+            meaning: 'Responds to conflict and violence across scales from global and national to local and personal to build just, sustainable futures.',
+            shortMeaning: 'Global-to-personal conflict response for just futures.',
+          },
+          {
+            word: 'Fran Schmidt & Alice Friedman (1988)',
+            meaning: 'Empowers skills, attitudes, and knowledge to build/restore relationships and eliminate exploitation nonviolently.',
+            shortMeaning: 'Empowers skills to restore ties and end exploitation.',
+          },
+          {
+            word: 'Betty Reardon (1988)',
+            meaning: 'Develops "planetary consciousness" so learners act as global citizens transforming social structures and patterns of thought.',
+            shortMeaning: 'Cultivates "planetary consciousness" for global change.',
+          },
+          {
+            word: 'Paulo Freire (2006)',
+            meaning: 'Education for "conscientisation"—awakening critical consciousness of oppression joined with liberating action.',
+            shortMeaning: 'Critical awareness ("conscientisation") + liberating praxis.',
+          },
+          {
+            word: 'Cora Weiss & UNICEF',
+            meaning: 'Participatory learning teaching nonviolence, compassion, trust, fairness, and reverence for life to prevent overt and structural conflict.',
+            shortMeaning: 'Nonviolence, compassion, and prevention of overt/structural conflict.',
+          },
+          {
+            word: 'Castro & Galace (2010)',
+            meaning: 'Cultivates nonviolent conflict resolution, human rights respect, social justice, intercultural solidarity, and care for the Earth.',
+            shortMeaning: 'Nonviolence, human rights, social justice, solidarity, Earth care.',
+          },
+        ],
+      },
+      {
+        id: 'm1-ten-branches',
+        word: 'Ten Branches of Peace Education',
+        meaning: 'Specialized yet interconnected educational themes dismantling direct, structural, cultural, and ecological violence.',
+        shortMeaning: 'Ten interconnected peace themes from Disarmament to Ecology.',
+        subItems: [
+          {
+            word: '1. Disarmament Education (Reardon, 2002; Toh, 2004)',
+            meaning: 'Counters weapons proliferation via networks like IANSA globally and PhilANSA locally, redirecting military spending to human needs.',
+            shortMeaning: 'Curbs small arms (IANSA / PhilANSA) and militarism.',
+          },
+          {
+            word: '2. Human Rights Education (Flowers, 1998, 2000)',
+            meaning: 'Teaches universal human dignity under the UDHR, CEDAW, and CRC so learners reject discrimination.',
+            shortMeaning: 'Defends dignity under UDHR, CEDAW, and CRC.',
+          },
+          {
+            word: '3. Global Education (Fersh, 1990)',
+            meaning: 'Fosters cross-border awareness; Philippine Council organizes it around three themes: interdependence, change, and conflict resolution.',
+            shortMeaning: 'Interdependence, change, and conflict resolution.',
+          },
+          {
+            word: '4. Conflict Resolution Education (Jones, 2006; Galace, 2006)',
+            meaning: 'Pursued via INCREPE/GPPAC and Miriam College peer mediation toward safe environments, constructive classrooms, and responsible citizens.',
+            shortMeaning: 'Peer mediation for safe schools and constructive dialogue.',
+          },
+          {
+            word: '5. Multicultural Education (Ladson-Billings & Burnett, 1994)',
+            meaning: 'Values diverse cultural heritages and eliminates inequity across classrooms and communities.',
+            shortMeaning: 'Celebrates cultural diversity and classroom equity.',
+          },
+          {
+            word: '6. Education for International Understanding',
+            meaning: 'Anchored in UNESCO 1974 & 1995 and UN Year 2000 to nurture global solidarity, tolerance, and mutual respect among nations.',
+            shortMeaning: 'UNESCO solidarity and tolerance across nations.',
+          },
+          {
+            word: '7. Interfaith Education (Puett, 2005)',
+            meaning: 'Traces modern interreligious dialogue to the 1893 World’s Parliament of Religions in Chicago and post-9/11 reconciliation.',
+            shortMeaning: 'Heals religious prejudice (rooted in 1893 Chicago).',
+          },
+          {
+            word: '8. Development Education (Harris, 2003)',
+            meaning: 'Originated in 1960s critiques of unjust global economics, examining poverty, debt, and equitable human development.',
+            shortMeaning: 'Critiques unfair global economics, debt, and poverty.',
+          },
+          {
+            word: '9. Gender-Fair / Non-Sexist Education (Moffat, 2000)',
+            meaning: 'Challenges patriarchy, gender stereotypes, and gender-based violence across school and society.',
+            shortMeaning: 'Challenges patriarchy, stereotypes, and gender violence.',
+          },
+          {
+            word: '10. Environmental Education (Galang, 2001)',
+            meaning: 'Linked to Our Common Future (1987), connecting sustainable ecological stewardship directly to human survival and peace.',
+            shortMeaning: 'Sustainable stewardship tied to survival and peace.',
           },
         ],
       },
@@ -79,11 +167,54 @@ export const QUICK_SHEET_GROUPS: QuickSheetGroup[] = [
     subtitle: 'Latin pax, Hugo Grotius (1625), Hicks (1987), Galtung’s Positive Peace Theory, and p. 48 chart (pp. 46–48).',
     entries: [
       {
+        id: 'm1-pax-evolution',
+        word: 'Peace Etymology & Classical Evolution (Latin: pax)',
+        meaning: 'Historical shift from narrow treaty-based absence of combat toward modern holistic justice and human well-being.',
+        shortMeaning: 'Shift from narrow "absence of war" to holistic structural peace.',
+        subItems: [
+          {
+            word: 'Shorter Oxford Dictionary (3 Senses)',
+            meaning: '(1) Freedom from civil disorder, (2) treaty-based end of war between states, and (3) quiet inner tranquility.',
+            shortMeaning: 'Civic order, war treaties, and inner quiet.',
+          },
+          {
+            word: 'Hugo Grotius (1625)',
+            meaning: 'Classical legal definition equating peace minimally with the absence of war and organized violence (Dobrosielski, 1987; Thee, 1982).',
+            shortMeaning: 'Minimal view: peace equals absence of war.',
+          },
+          {
+            word: 'David Hicks (1987) — Late-1960s Turning Point',
+            meaning: 'Documents how late-1960s peace researchers rejected Grotius’s minimal view because countries without gunfire still harm millions via poverty, racism, and tyranny.',
+            shortMeaning: '1960s researchers exposed silent violence of poverty and tyranny.',
+          },
+        ],
+      },
+      {
         id: 'm1-neg-pos-peace',
-        word: 'Negative Peace vs. Positive Peace (p. 48)',
+        word: 'Negative Peace vs. Positive Peace (Galtung; Castro & Galace, p. 48)',
         meaning:
-          'Negative Peace ends Direct Violence (absent war/assault; Hugo Grotius, 1625); Positive Peace removes Structural, Socio-Cultural, and Ecological Violence through justice, equality, and human/ecological well-being (Galtung; Castro & Galace, 2010).',
-        shortMeaning: 'Absence of Direct Violence vs. removal of Structural, Socio-Cultural & Ecological Violence.',
+          'Galtung splits peace into stopping direct combat versus building cooperative justice; Castro & Galace’s p. 48 chart maps both onto four violence roots.',
+        shortMeaning: 'Halting Direct Violence vs. removing Structural, Socio-Cultural & Ecological Violence.',
+        subItems: [
+          {
+            word: 'Negative Peace (Direct Violence)',
+            meaning:
+              'Absence of war, physical assault, torture, or organized collective violence; includes ceasefire, deterrence, and border stability—yet can coexist with severe oppression.',
+            shortMeaning: 'Absence of war/direct violence; can still hide injustice.',
+          },
+          {
+            word: 'Positive Peace (Galtung’s Core Values)',
+            meaning:
+              'Synonym for cooperation, human integration, equality, freedom, justice, health, fair economic opportunity, and just non-exploitative relationships.',
+            shortMeaning: 'Cooperation, equality, justice, and human/ecological health.',
+          },
+          {
+            word: 'Three Roots Under Positive Peace (p. 48 Chart)',
+            meaning:
+              'Positive Peace actively dismantles: (1) Structural Violence (poverty, unequal access), (2) Socio-Cultural Violence (prejudice, discrimination), and (3) Ecological Violence (pollution, resource ruin).',
+            shortMeaning: 'Eliminates Structural, Socio-Cultural, and Ecological Violence.',
+          },
+        ],
       },
     ],
   },
@@ -97,10 +228,66 @@ export const QUICK_SHEET_GROUPS: QuickSheetGroup[] = [
     entries: [
       {
         id: 'm1-four-components',
-        word: 'Four Components of Peace & Kapwa (p. 51)',
-        meaning:
-          '(1) Harmony with God/Sacred Source, (2) Harmony with Self (Personal Peace: self-respect, love, hope), (3) Harmony with Others (Interpersonal & Intergroup Peace via Filipino kapwa—"there is no Other"), and (4) Harmony with Nature (sustainable, simple living).',
-        shortMeaning: 'God, Self, Others (kapwa), and Nature mapped from Personal to Earth & Beyond.',
+        word: 'Four Interrelated Components of Peace',
+        meaning: 'Peace thrives simultaneously across spiritual, personal, relational, and ecological spheres rather than in isolation.',
+        shortMeaning: 'Four linked harmonies: God, Self, Others (kapwa), and Nature.',
+        subItems: [
+          {
+            word: '1. Harmony with God (Sacred Source)',
+            meaning: 'Grounded in spiritual devotion—expressed in Filipino life through prayer, churches, mosques, and lifelong moral striving.',
+            shortMeaning: 'Spiritual devotion, prayer, and moral striving.',
+          },
+          {
+            word: '2. Harmony with the Self',
+            meaning: 'Physical vitality, emotional and mental stability, self-confidence, financial sufficiency, and a clear conscience.',
+            shortMeaning: 'Inner stability, self-respect, and clear conscience.',
+          },
+          {
+            word: '3. Harmony with Others (Kapwa)',
+            meaning:
+              'Filipino relational ethic of kapwa recognizing shared humanity so "there is no Other"—extending from families to Christian–Muslim–Lumad solidarity.',
+            shortMeaning: 'Shared humanity ("no Other") bridging communities.',
+          },
+          {
+            word: '4. Harmony with Nature',
+            meaning:
+              'Rejects pollution, illegal logging, destructive fishing, and irresponsible mining, knowing ecological harm ultimately boomerangs onto humans.',
+            shortMeaning: 'Ecological care avoiding harms that boomerang on society.',
+          },
+        ],
+      },
+      {
+        id: 'm1-concentric-levels',
+        word: 'Concentric Levels of Peace (Textbook Diagram, p. 51)',
+        meaning: 'Adapted from Castro & Galace (2010), five increasingly inclusive spheres radiating from personal center to the planet.',
+        shortMeaning: 'Five concentric spheres from Personal Peace to Earth & Beyond.',
+        subItems: [
+          {
+            word: '1. Personal Peace (Center)',
+            meaning: 'Harmony with the Self: self-respect and inner resources such as love and hope.',
+            shortMeaning: 'Self-respect, love, and hope at the core.',
+          },
+          {
+            word: '2. Interpersonal Peace',
+            meaning: 'Harmony with Others in close ties: respect, honest communication, and empathy.',
+            shortMeaning: 'Respect and empathy in close relationships.',
+          },
+          {
+            word: '3. Intergroup / Social Peace',
+            meaning: 'Harmony with Others across groups: justice, tolerance, and active ethnic/religious cooperation.',
+            shortMeaning: 'Justice and cooperation across ethnic/faith groups.',
+          },
+          {
+            word: '4. Global Peace',
+            meaning: 'Mutual respect among nations, equitable global structures, and dismantling weapons of mass destruction.',
+            shortMeaning: 'Equitable world structures and disarmament.',
+          },
+          {
+            word: '5. Earth and Beyond (Outermost)',
+            meaning: 'Harmony with Nature & Sacred Source: respect for the environment, sustainable living, and a simple lifestyle.',
+            shortMeaning: 'Environmental respect, sustainability, and simple living.',
+          },
+        ],
       },
     ],
   },
@@ -113,11 +300,49 @@ export const QUICK_SHEET_GROUPS: QuickSheetGroup[] = [
     subtitle: '1989 Yamoussoukro origin, UNESCO (1999), Cawagas & Toh Flower-Petal Model (2002), and Integral Model (pp. 53–55).',
     entries: [
       {
-        id: 'm1-culture-models',
-        word: 'Three Culture of Peace Models',
+        id: 'm1-culture-origin',
+        word: 'Culture of Peace (1989 Yamoussoukro Congress)',
         meaning:
-          'Coined at 1989 Yamoussoukro Congress. UNESCO (1999) lists 8 Action Areas (critiqued for omitting inner peace); Cawagas & Toh (2002, p. 55) surround "Educating for a culture of peace" with 6 petals including Inner Peace; UPEACE Integral Model centers the human person.',
-        shortMeaning: 'UNESCO (8 areas) vs. Flower-Petal (6 petals + inner peace) vs. UPEACE Integral.',
+          'A living everyday set of values, traditions, attitudes, and nonviolent behaviors—coined in Côte d’Ivoire and adapted across local cultures.',
+        shortMeaning: 'Living nonviolent culture coined at Yamoussoukro (1989).',
+        subItems: [
+          {
+            word: '1989 Yamoussoukro Origin',
+            meaning: 'Term formally coined at the International Congress on Peace in the Minds of Men in Yamoussoukro, Côte d’Ivoire.',
+            shortMeaning: 'Coined at the 1989 Congress in Côte d’Ivoire.',
+          },
+          {
+            word: 'Michael Wessels’ Caution',
+            meaning: 'Warns against locking a Culture of Peace into one rigid universal blueprint rather than respecting authentic local expressions.',
+            shortMeaning: 'Avoid rigid blueprints; honor diverse local cultures.',
+          },
+        ],
+      },
+      {
+        id: 'm1-culture-models',
+        word: 'Three Culture of Peace Models (pp. 54–55)',
+        meaning: 'Three prominent frameworks guiding international policy, holistic education, and personal moral agency.',
+        shortMeaning: 'UNESCO (8 areas) vs. Flower-Petal (6 petals) vs. UPEACE Integral.',
+        subItems: [
+          {
+            word: '1. UNESCO Model (1999 UNGA Declaration)',
+            meaning:
+              'Eight Action Areas (peace education, sustainable development, human rights, gender equality, democracy, tolerance, free information, security)—critiqued for omitting personal/inner peace.',
+            shortMeaning: '8 global Action Areas; omits personal/inner peace.',
+          },
+          {
+            word: '2. Flower-Petal Model (Cawagas & Toh, 2002 — Fig. 2)',
+            meaning:
+              'Center: "Educating for a culture of peace"; 6 equal petals: (1) Dismantling culture of war, (2) Human rights & responsibilities, (3) Justice & compassion, (4) Cultural solidarity, (5) Living with Earth, and (6) Cultivating inner peace.',
+            shortMeaning: '6 equal petals balancing structural justice and inner peace.',
+          },
+          {
+            word: '3. Integral Model (UPEACE)',
+            meaning:
+              'Visualized as a mandala placing the individual human person at the center across interrelated ethical, mental, emotional, and action dimensions.',
+            shortMeaning: 'Mandala centering personal agency across 4 life dimensions.',
+          },
+        ],
       },
     ],
   },
@@ -134,11 +359,95 @@ export const QUICK_SHEET_GROUPS: QuickSheetGroup[] = [
     subtitle: 'Salam/Silm, 4 meanings of Deen, 6 Articles of Iman (seed), and 5 Pillars (tree) (pp. 56–64).',
     entries: [
       {
-        id: 'm2-iman-pillars',
-        word: 'Iman (Seed) & Five Pillars of Islam (Tree)',
+        id: 'm2-islam-deen',
+        word: 'Islam (Salam & Silm) & Deen (Qur’an 3:19)',
         meaning:
-          'Islam (from Salam=peace, Silm=surrender) is a complete Deen (Qur’an 3:19). Inward Iman spans 6 Articles (Allah/Tawhid, 10 named Angels of light, 4 Kutub [Tawrah, Zabur, Injil, Qur’an revealed 23 yrs], 124,000/25 named Messengers ending with Khatam-an-Nabiyyin Muhammad, Qiyamah, non-fatalistic Al-Qadar) nourishing 5 Pillars (Shahadatayn, Salah, Zakah above Nisaab curing plutolatry, Sawm, Hajj).',
-        shortMeaning: '6 Articles of Faith (seed) + 5 Pillars (Shahadatayn, Salah, Zakah, Sawm, Hajj).',
+          'A universal faith derived from Salam (peace) and Silm (total submission to God), operating as a complete Deen and daily ‘Ibadah.',
+        shortMeaning: 'Peace + surrender to God forming a complete way of life (Deen).',
+        subItems: [
+          {
+            word: 'Four Meanings of Deen',
+            meaning: '(1) Supreme power/suzerainty and control, (2) obedience and submission, (3) compensation and atonement, and (4) a complete way of life and rule of conduct.',
+            shortMeaning: 'Suzerainty, obedience, atonement, complete way of life.',
+          },
+          {
+            word: '‘Ibadah (from ‘Abd)',
+            meaning: 'Derived from servant/submission; covers every lawful action done sincerely to seek Allah’s pleasure—not merely mosque rituals.',
+            shortMeaning: 'All lawful daily conduct done sincerely for Allah.',
+          },
+        ],
+      },
+      {
+        id: 'm2-six-iman',
+        word: 'Six Articles of Iman (Inward Seed)',
+        meaning: 'Unshakable faith (holding a Mu’min) serving as the vital seed from which outward Islamic practices grow like a tree.',
+        shortMeaning: 'Six core beliefs forming the inward seed of Islam.',
+        subItems: [
+          {
+            word: '1. Belief in Allah (Al Imanu Billah / Tawhid)',
+            meaning: 'Strict indivisible Oneness, All-Knowing, All-Just, and As-Salam (The Peace)—freeing humanity from superstition and despair.',
+            shortMeaning: 'Strict Oneness (Tawhid) freeing humans from fear.',
+          },
+          {
+            word: '2. Belief in All Angels (Malaa-ikah)',
+            meaning:
+              'Sinless beings created of light without gender, parents, sleep, or desire; 10 named: Jibreel, Mikaael, Israfeel, Izraeel, Ridhwaan, Maalik, Raqiib, Atheed, Munkar, Nakir.',
+            shortMeaning: '10 named sinless beings of light recording human deeds.',
+          },
+          {
+            word: '3. Belief in All Revealed Books (Kutub)',
+            meaning: 'Four major Kutub: Tawrah (Musa), Zabur (Dawud), Injil (‘Isa), and Qur’an (revealed over 23 years to Muhammad) guiding worship and human relations.',
+            shortMeaning: 'Tawrah, Zabur, Injil, and Qur’an (23-year revelation).',
+          },
+          {
+            word: '4. Belief in All Messengers (Rusul)',
+            meaning: '124,000 prophets sent across nations with 25 named in the Qur’an—ending with Muhammad, Khatam-an-Nabiyyin / Seal of the Prophets (33:40).',
+            shortMeaning: '124,000/25 named prophets ending with Khatam-an-Nabiyyin.',
+          },
+          {
+            word: '5. Belief in the Day of Judgment (Qiyamah)',
+            meaning: 'Every soul is resurrected and judged fairly toward Jannah (Paradise) or Nar (Hell), affirming moral accountability.',
+            shortMeaning: 'Final resurrection and fair judgment toward Jannah or Nar.',
+          },
+          {
+            word: '6. Belief in Divine Measurement (Al-Qadar)',
+            meaning: 'Good and evil occur within Allah’s timeless knowledge while preserving human moral freedom—explicitly rejecting lazy fatalism.',
+            shortMeaning: 'Divine knowledge paired with human moral responsibility.',
+          },
+        ],
+      },
+      {
+        id: 'm2-iman-pillars',
+        word: 'Five Pillars of Islam (Outward Tree — Arkaanul Islam)',
+        meaning: 'Five structured obligations transforming inward Iman into worship, social equality, and global brotherhood.',
+        shortMeaning: 'Five outward duties uniting devotion and social solidarity.',
+        subItems: [
+          {
+            word: '1. Shahadatayn (Two Testimonies)',
+            meaning: 'Bearing witness that none deserves worship except Allah (Personal Name vs. generic ilah) and Muhammad is His Messenger.',
+            shortMeaning: 'Testifying to Allah’s sole worship and Muhammad’s mission.',
+          },
+          {
+            word: '2. Salah (Five Daily Prayers / Du’a)',
+            meaning: 'Standing shoulder-to-shoulder in congregation dissolves barriers of wealth, ruler and subject, and race.',
+            shortMeaning: 'Daily prayer erasing class, status, and racial barriers.',
+          },
+          {
+            word: '3. Zakah (Poor Due / Purification)',
+            meaning: 'Annual duty on wealth above minimum Nisaab threshold curing selfishness and plutolatry (worship of money).',
+            shortMeaning: 'Purifies wealth above Nisaab; cures plutolatry.',
+          },
+          {
+            word: '4. Sawm (Fasting in Ramadhan)',
+            meaning: 'Dawn-to-sunset abstinence strengthening self-restraint, spirituality, and shared empathy with the hungry.',
+            shortMeaning: 'Ramadhan fast building self-control and empathy.',
+          },
+          {
+            word: '5. Hajj (Pilgrimage to Mecca)',
+            meaning: 'Required once in a lifetime for the physically/financially able; forbids bloodshed and builds global fraternity.',
+            shortMeaning: 'Peaceful global pilgrimage for the able.',
+          },
+        ],
       },
     ],
   },
@@ -152,10 +461,51 @@ export const QUICK_SHEET_GROUPS: QuickSheetGroup[] = [
     entries: [
       {
         id: 'm2-peace-sources',
-        word: 'Four Islamic Sources of Peace & 7 Commands',
-        meaning:
-          '(1) Allah as As-Salam (59:23), (2) Qur’an via Jibreel guiding to Dar as-Salam (6:127; 97:1-5), (3) Muhammad as mercy to ‘Alamin (21:107), (4) Every Muslim greeting with Assalamu alaykum (24:27; 4:86; 25:63) & fulfilling 7 duties (sick, funerals, sneezer, weak, oppressed, salam, oaths).',
-        shortMeaning: 'Allah (As-Salam), Qur’an, Prophet (‘Alamin), and Muslims spreading salam.',
+        word: 'Four Islamic Sources of Peace (pp. 66–69)',
+        meaning: 'Peace is Islam’s nature and emblem, anchored from Allah’s Divine Name down to every believer’s daily greeting.',
+        shortMeaning: 'Allah (As-Salam), Qur’an, Prophet (‘Alamin), and every Muslim.',
+        subItems: [
+          {
+            word: '1. Allah as As-Salam (Qur’an 59:23)',
+            meaning: '"The Source of Peace"; affirmed after every daily prayer ("Oh! Allah! You are the Peace. From You comes the Peace...").',
+            shortMeaning: 'Divine Name "The Peace" invoked after daily prayer.',
+          },
+          {
+            word: '2. Qur’an as Message of Peace (Dar as-Salam)',
+            meaning:
+              'Transmitted via Jibreel guiding along "ways of peace" (5:16) to Paradise Dar as-Salam (6:127); rejects original sin (17:9) and calls the Night of Revelation "Peace" (97:1-5).',
+            shortMeaning: 'Guides humanity to Dar as-Salam (Home of Peace).',
+          },
+          {
+            word: '3. Prophet Muhammad as Mercy to ‘Alamin (21:107)',
+            meaning: 'Universal mercy to all worlds and creatures (33:21; 68:4); taught via Abu Hurairah: "Spread peace among you."',
+            shortMeaning: 'Universal mercy to all creation; urged spreading peace.',
+          },
+          {
+            word: '4. Every Muslim as Advocate of Peace',
+            meaning:
+              'Closes every prayer left and right with "Assalamu alaykum"; enters politely (24:27), returns greetings equally or better (4:86), and answers ignorance with "Peace!" (25:63).',
+            shortMeaning: 'Blesses neighbors in prayer and answers insult with "Peace!"',
+          },
+        ],
+      },
+      {
+        id: 'm2-prophetic-commands',
+        word: 'Prophetic Hadith & Seven Social Duties',
+        meaning: 'Active Islamic peacemaking combines caring for vulnerable neighbors with spreading Salam broadly.',
+        shortMeaning: 'Feeding people, greeting strangers, and seven community duties.',
+        subItems: [
+          {
+            word: 'Abdullah ibn Amr Hadith',
+            meaning: 'Asked what makes Islam best, the Prophet replied: "To feed people, and to say salam to those you know and those you do not know."',
+            shortMeaning: 'Feed people and extend salam to acquaintances and strangers.',
+          },
+          {
+            word: 'Seven Prophetic Duties (Bukhari & Muslim)',
+            meaning: '(1) Visit the sick, (2) attend funerals, (3) bless one who sneezes, (4) help the weak, (5) support/defend the oppressed, (6) spread Salam, and (7) help fulfill rightful oaths.',
+            shortMeaning: 'Sick, funerals, sneezer, weak, oppressed, Salam, oaths.',
+          },
+        ],
       },
     ],
   },
@@ -169,10 +519,49 @@ export const QUICK_SHEET_GROUPS: QuickSheetGroup[] = [
     entries: [
       {
         id: 'm2-khalifa',
-        word: 'Khalifa (Vicegerent), Tawhid & Abi Sa’eed’s 3-Step Duty',
-        meaning:
-          'Humankind is Allah’s accountable trustee (2:30; 53:38-41) forbidden from ecological mischief (fasad: dynamite fishing, felling 50-yr trees, Al-Musrifun waste). Witnessing harm: correct by (1) Hand, (2) Tongue, or (3) Heart (weakest Iman).',
-        shortMeaning: 'Accountable Earth steward banning ecological fasad; act by Hand → Tongue → Heart.',
+        word: 'Khalifa (Vicegerent), Tawhid & Personal Accountability',
+        meaning: 'Humanity holds creation as an entrusted moral stewardship under Allah with strict individual judgment.',
+        shortMeaning: 'Accountable Earth trusteeship under Tawhid.',
+        subItems: [
+          {
+            word: 'Khalifa (Qur’an 2:30)',
+            meaning: 'Earth’s vicegerent and caretaker—treating a "green and pleasant" world kindly since all creatures are God’s dependents.',
+            shortMeaning: 'Delegated trustee caring for God’s creation.',
+          },
+          {
+            word: 'Tawhid vs. Shirk',
+            meaning: 'Governing economics, farming, and civic life under God’s Oneness (Tawhid) rather than Shirk (associating partners with Allah).',
+            shortMeaning: 'Life governed by God’s Oneness vs. Shirk.',
+          },
+          {
+            word: 'Individual Accountability (Qur’an 53:38-41)',
+            meaning: '"No bearer of burdens shall bear the burden of another"; every small and great action is recorded (54:53; 43:44).',
+            shortMeaning: 'No soul bears another’s sin; all deeds recorded.',
+          },
+        ],
+      },
+      {
+        id: 'm2-fasad',
+        word: 'Ecological Fasad, Waste & Abi Sa’eed’s 3-Step Duty',
+        meaning: 'Qur’anic ecology bans environmental ruin and trains believers to oppose harm actively.',
+        shortMeaning: 'Rejects ecological mischief (fasad); act by Hand → Tongue → Heart.',
+        subItems: [
+          {
+            word: 'Ecological Fasad (Qur’an 7:56; 30:41)',
+            meaning: 'Bans mischief on land and sea—felling 50-year trees in 5 minutes, dynamite fishing, taking fingerlings, and breaking O₂/CO₂ symbiosis.',
+            shortMeaning: 'Forbids deforestation, reef blasting, and ecosystem ruin.',
+          },
+          {
+            word: 'Al-Musrifun (6:141) & Waste Segregation',
+            meaning: 'Rejects wasteful extravagance; sorts non-biodegradables for recycling and composts biodegradables for food gardens.',
+            shortMeaning: 'Anti-waste moderation paired with daily waste sorting.',
+          },
+          {
+            word: 'Abi Sa’eed Al-Khudree’s 3-Step Duty',
+            meaning: 'Change harm (1) by Hand (action), if unable (2) by Tongue (speaking out), and if unable (3) hate it in Heart (weakest degree of Iman).',
+            shortMeaning: 'Action (Hand) → Speech (Tongue) → Heart (weakest Iman).',
+          },
+        ],
       },
     ],
   },
@@ -186,10 +575,51 @@ export const QUICK_SHEET_GROUPS: QuickSheetGroup[] = [
     entries: [
       {
         id: 'm2-haq-rights',
-        word: 'Haq & Protections for Women and Children',
-        meaning:
-          'Haq unites rights & responsibilities (Salman & Abu Darda’ Hadith). Women hold equal spiritual rank (4:1; shared Eden 2:36-37), full property rights, contextual inheritance (4:11), and anti-infanticide protection (81:8-9). Children receive Azan (right ear) & Iqamah (left ear), Day 7 Aqiqa, ban on abortion (17:31), and upbringing/education.',
-        shortMeaning: 'Unified Haq balancing self, family, non-Muslims, women’s equity & children’s rights.',
+        word: 'Haq (Unified Rights & Duties) & Three Ethical Circles',
+        meaning: 'Arabic joins personal rights and reciprocal obligations in Haq (tied to Al Haq, The Truth), guiding duties to self, family, and neighbors.',
+        shortMeaning: 'Unified rights and duties across self, family, and multi-faith society.',
+        subItems: [
+          {
+            word: 'Salman & Abu Darda’ Hadith (Bukhari 9:161)',
+            meaning: '"Your Lord has a right on you, your soul and body have a right on you, and your family has a right on you; give everyone their due" (cf. 4:36; 17:23-24).',
+            shortMeaning: 'Balance reciprocal dues to God, body/soul, and family.',
+          },
+          {
+            word: 'Needs vs. Wants (Duty to Self)',
+            meaning: 'Prioritize essential Needs (food, shelter, employment—whose absence degrades honor) over secondary Wants (luxury mansions or cars).',
+            shortMeaning: 'Separate essential Needs from secondary Wants.',
+          },
+          {
+            word: 'Three Bonds with Fellow Humans',
+            meaning: 'Equal Haq toward Muslims and non-Muslims grounded in: (a) blood/tribe/nation, (b) faith brotherhood, and (c) shared socio-economic and civic goals.',
+            shortMeaning: 'Blood/nation, religious brotherhood, and shared civic goals.',
+          },
+        ],
+      },
+      {
+        id: 'm2-women-children',
+        word: 'Protections for Women (Badawi, 1995) & Children (pp. 80–85)',
+        meaning: 'Comprehensive Qur’anic and Prophetic safeguards honoring women’s dignity and nurturing children from birth.',
+        shortMeaning: 'Women’s spiritual/economic/social equity and newborn care.',
+        subItems: [
+          {
+            word: 'Women’s Spiritual Equity',
+            meaning: 'Created from one soul (4:1); equal dignity (17:70); mutual Eden responsibility—Eve NOT blamed alone (2:36-37); piety alone sets rank (49:13).',
+            shortMeaning: 'Equal soul, shared Eden guilt, piety sets rank.',
+          },
+          {
+            word: 'Women’s Economic & Social Rights',
+            meaning:
+              'Full property ownership, bridal gift (mahr), contextual inheritance (4:11), ban on female infanticide (81:8-9), consent (4:19), and status as Shaqa’iq ("twin halves of men").',
+            shortMeaning: 'Independent assets, mahr, contextual inheritance, Shaqa’iq.',
+          },
+          {
+            word: 'Children’s Birth Rites & Upbringing',
+            meaning:
+              'Azan in RIGHT ear and Iqamah in LEFT ear at birth; Day 7 pleasant name, shaved head & Aqiqa; abortion prohibited (17:31; 6:140); education as best parental gift.',
+            shortMeaning: 'Azan (right) & Iqamah (left), Day 7 Aqiqa, abortion ban, education.',
+          },
+        ],
       },
     ],
   },
@@ -202,11 +632,41 @@ export const QUICK_SHEET_GROUPS: QuickSheetGroup[] = [
     subtitle: 'Moral striving (29:6), 5 Ulama forms, Ibn Qayyim’s 4 tools, and Greater vs. Lesser Jihad (pp. 86–89).',
     entries: [
       {
+        id: 'm2-jihad-forms',
+        word: 'True Meaning of Jihad, Five Forms & Four Tools',
+        meaning: 'From jahada ("to strive/toil" in righteousness, Qur’an 29:6)—NOT "holy war" (harb muqaddasah)—with strict bans on religious coercion (2:256).',
+        shortMeaning: 'Moral striving without forced conversion; five forms and four tools.',
+        subItems: [
+          {
+            word: 'Five Forms of Jihad (Classical Ulama)',
+            meaning: '(1) Conquering Nafs (lower desires), (2) resisting Satan, (3) striving by the tongue, (4) defending against aggression, and (5) confronting hypocrisy/mischief.',
+            shortMeaning: 'Nafs, Satan, Tongue, Aggression, and Hypocrisy.',
+          },
+          {
+            word: 'Ibn Qayyim’s Four Instruments',
+            meaning: 'Four means through which believers strive for justice and righteousness: (1) Heart, (2) Tongue, (3) Wealth/Money, and (4) Hand.',
+            shortMeaning: 'Heart, Tongue, Wealth/Money, and Hand.',
+          },
+        ],
+      },
+      {
         id: 'm2-jihad-chart',
-        word: 'Greater (Inner) Jihad vs. Lesser (Defensive Qital)',
-        meaning:
-          'Jihad means striving, NOT "holy war" (2:256 forbids compulsion). Classical Ulama cite 5 forms (Nafs, Devil, Tongue, Aggression, Hypocrisy); Ibn Qayyim names Heart, Tongue, Money, Hand. Diampuan distinguishes lifelong Jihad An-Nafs from strictly defensive Qital (22:39-41) protecting civilians, monks, and crops.',
-        shortMeaning: 'Moral self-mastery (Greater) vs. strictly regulated defensive Qital (Lesser).',
+        word: 'Greater vs. Lesser Jihad (Diampuan, p. 89)',
+        meaning: 'Potre Dirampaten Diampuan’s explicit distinction between daily inner moral transformation and strictly limited defensive combat.',
+        shortMeaning: 'Lifelong Jihad An-Nafs (Greater) vs. regulated Qital (Lesser).',
+        subItems: [
+          {
+            word: 'Greater / Inner Jihad (Jihad An-Nafs)',
+            meaning: 'Continuous lifelong battle against personal ego, greed, anger, and pride inside one’s own heart; praised by Hadrat Ali as highest faith.',
+            shortMeaning: 'Continuous inner struggle against ego and temptation.',
+          },
+          {
+            word: 'Lesser / Defensive Struggle (Jihad al-Qital)',
+            meaning:
+              'Exceptional last-resort defense declared by legitimate authority (22:39-41); strictly bans harming civilians, women, children, monks, livestock, or crops.',
+            shortMeaning: 'Last-resort legitimate defense protecting non-combatants and nature.',
+          },
+        ],
       },
     ],
   },
@@ -220,10 +680,67 @@ export const QUICK_SHEET_GROUPS: QuickSheetGroup[] = [
     entries: [
       {
         id: 'm2-shalom-intro',
-        word: 'Biblical Shalom, Jesus’ 3 Approaches & 9 Traits',
-        meaning:
-          'Hebrew Shalom means wholeness, health, and healing (Isa 2:4; Hos 2:18; Luke 2:14; KJV "peace" 429x). Castro & Galace (2008) detail Jesus’ 3 approaches: (1) reject violence (Matt 26:51-52), (2) love/reconciliation over retaliation (Matt 5:43-44; Rom 12:17-21), (3) transforming initiatives (Matt 5:39-41)—grounded in Justice (Ps 85:10), Love (1 Cor 13:4-5; Warren), Human Worth (Gen 1:27-28), Matt 5:9, Col 3:8/15, and 9 peacemaker traits.',
-        shortMeaning: 'Shalom (wholeness), 3 Gospel peace approaches, Justice/Love/Worth, and 9 traits.',
+        word: 'Biblical Shalom & Prophetic Disarmament (pp. 89–90)',
+        meaning: 'Centers on restoring peace between humanity and God (~2.2B followers), heralded at Christ’s birth (Luke 2:14) and grounded in holistic Shalom.',
+        shortMeaning: 'Holistic Shalom wholeness, peace proclamation (Luke 2:14), and disarmament.',
+        subItems: [
+          {
+            word: 'Shalom & KJV Scripture Counts',
+            meaning: 'Hebrew wholeness, completeness, well-being, health, and healing; KJV uses "peace" 429 times, "peaceably" 12 times, and "peaceable" 8 times.',
+            shortMeaning: 'Wholeness and healing; KJV "peace" 429×, "peaceably" 12×, "peaceable" 8×.',
+          },
+          {
+            word: 'Isaiah 2:4 & Hosea 2:18',
+            meaning: 'Envision universal disarmament: beating swords into plowshares, spears into pruning hooks, and removing bow and sword so people lie down safely.',
+            shortMeaning: 'Swords into plowshares and universal disarmament.',
+          },
+        ],
+      },
+      {
+        id: 'm2-jesus-approaches',
+        word: 'Jesus’ Three Approaches to Peace (Castro & Galace, 2008)',
+        meaning: 'Three active Gospel peacemaking practices synthesizing Christ’s nonviolent ministry.',
+        shortMeaning: 'Reject violence, return love over payback, take transforming initiatives.',
+        subItems: [
+          {
+            word: '1. Rejection of Violence (Matt 26:51-52)',
+            meaning: 'Jesus rebuked armed defense in Gethsemane: "all who take the sword die by the sword."',
+            shortMeaning: 'Rebukes sword retaliation in Gethsemane.',
+          },
+          {
+            word: '2. Love & Reconciliation Over Retaliation',
+            meaning: 'Commanded loving one another (John 13:34) and loving enemies (Matt 5:43-44); Paul adds "Never repay injury with injury" (Rom 12:17-21).',
+            shortMeaning: 'Love enemies and never repay injury with injury.',
+          },
+          {
+            word: '3. Transforming Initiatives (Matt 5:39-41)',
+            meaning: 'Creative active peacemaking—turning the other cheek and going the extra second mile to disarm hostility without passive cowardice.',
+            shortMeaning: 'Active, surprising peacemaking (second mile / other cheek).',
+          },
+        ],
+      },
+      {
+        id: 'm2-christian-pillars',
+        word: 'Peace Pillars, Beatitudes & Nine Peacemaker Traits (pp. 91–92)',
+        meaning: 'Christian peace rests on Justice, selfless Love, and Human Worth expressed in daily peacemaker character.',
+        shortMeaning: 'Justice, Love, Human Worth, Beatitudes, and 9 peacemaker traits.',
+        subItems: [
+          {
+            word: 'Three Moral Pillars (p. 91)',
+            meaning: '(1) Justice (Ps 85:10 "kiss/embrace"; Isa 32:17), (2) Love (Rick Warren/Mendoza 2009; 1 Cor 13:4-5), and (3) Human Worth (Gen 1:27-28 God’s image).',
+            shortMeaning: 'Justice (Ps 85:10), Love (1 Cor 13), Human Worth (Gen 1:27).',
+          },
+          {
+            word: 'Matthew 5:9 & Colossians 3:8, 15',
+            meaning: '"Blessed are the peacemakers for they shall be called children of God"; put off anger, wrath, and malice (Col 3:8) and let God’s peace rule hearts (3:15).',
+            shortMeaning: 'Beatitude blessing and putting off anger so peace rules.',
+          },
+          {
+            word: 'Nine Traits of Peacemakers (p. 92)',
+            meaning: '(1) Moral purity, (2) gentleness, (3) impartial/sincere, (4) peaceable, (5) humility, (6) extra mile, (7) growing in Gospel, (8) others first, and (9) wise words.',
+            shortMeaning: 'Purity, gentleness, impartiality, humility, extra mile, wise words.',
+          },
+        ],
       },
     ],
   },
@@ -236,11 +753,55 @@ export const QUICK_SHEET_GROUPS: QuickSheetGroup[] = [
     subtitle: 'Universals, Confucianism (jen/chung-yung), Taoism (wu-wei/Yin-Yang), Buddhism, Hinduism & Jainism (pp. 93–103).',
     entries: [
       {
+        id: 'm2-universals',
+        word: 'Shared "Universals" Across World Traditions',
+        meaning: 'Two overarching moral foundations recognized across humanity’s diverse religions alongside respect for rights, justice, and charity.',
+        shortMeaning: 'Golden Rule reciprocity and non-maleficence ("Do no harm").',
+        subItems: [
+          {
+            word: 'Golden Rule & Non-Maleficence',
+            meaning: '(1) Golden Rule ("Do not do unto others what you do not want others to do unto you") and (2) non-maleficence ("Do no harm").',
+            shortMeaning: 'Ethical reciprocity and universal "Do no harm."',
+          },
+        ],
+      },
+      {
         id: 'm2-world-religions',
-        word: 'Universals & Five Major Religious Peace Traditions',
-        meaning:
-          'All major faiths share two Universals: the Golden Rule and non-maleficence ("Do no harm"). Confucianism: jen, chun-tzu, li, chung-yung (Tzu-hsu) vs. Mo Tzu’s universal agape. Taoism: Lao Tzu, Tao, Te (water/softness), Yin–Yang, wu-wei. Buddhism: trilaksana (anitya, dukha, anatman), Four Noble Truths, Eightfold Path, Nirvana. Hinduism: shruti Vedas, Upanishads, dharma (Rama-rajya), karma. Jainism: Mahavira (nastika), jiva, Three Jewels, Five Vows led by radical ahimsa (sallekhana, Gandhi root).',
-        shortMeaning: 'Golden Rule + Do No Harm uniting Confucian, Taoist, Buddhist, Hindu & Jain ethics.',
+        word: 'Five Asian Religious & Philosophical Peace Traditions (pp. 93–103)',
+        meaning: 'Comparative peace concepts from East and South Asian spiritual traditions cultivating inner stillness and non-harm.',
+        shortMeaning: 'Confucian, Taoist, Buddhist, Hindu, and Jain pathways to peace.',
+        subItems: [
+          {
+            word: 'Confucianism (Confucius & Tzu-hsu)',
+            meaning:
+              'Centers on jen (love/human-heartedness: "I am because you are"), Chun-tzu (virtuous leaders), li (propriety), and Doctrine of the Mean (chung-yung); contrasted with Mo Tzu’s universal agape.',
+            shortMeaning: 'Jen, Chun-tzu, li, chung-yung vs. Mo Tzu’s universal agape.',
+          },
+          {
+            word: 'Taoism (Lao Tzu — Warring States)',
+            meaning:
+              'Spontaneous alignment with Tao and Te (humility/water/infant); Book of Changes Yin–Yang balance; wu-wei ("non-action"—"governs best who governs least").',
+            shortMeaning: 'Tao, water metaphor, Yin–Yang balance, and wu-wei.',
+          },
+          {
+            word: 'Buddhism (Siddhartha Gautama)',
+            meaning:
+              'Three Marks (trilaksana: anitya, dukha, anatman); Four Noble Truths ending craving (trishna) to attain nirodha/nirvana via the Eightfold Path breaking pratityasamutpada.',
+            shortMeaning: 'Trilaksana, Four Noble Truths (trishna → nirodha), Eightfold Path.',
+          },
+          {
+            word: 'Hinduism (Vedas & Upanishads)',
+            meaning:
+              'Four sacred Vedas (Rig, Sama, Yajur, Atharva — shruti ["heard"]) + Upanishads ("to sit near"); dharma (righteous order, Gandhi’s Rama-rajya) and karma ("love begets love").',
+            shortMeaning: 'Shruti Vedas, Upanishads, dharma (Rama-rajya), and karma.',
+          },
+          {
+            word: 'Jainism (Mahavira — Nastika)',
+            meaning:
+              'Sacred jiva souls liberated via Three Jewels and 14 stages; Five Vows led by radical ahimsa (nonharming), satya, asteya, brahmacarya, and aparigraha (sallekhana; inspired Gandhi).',
+            shortMeaning: 'Three Jewels, 14 steps, Five Vows led by radical ahimsa.',
+          },
+        ],
       },
     ],
   },
@@ -253,11 +814,46 @@ export const QUICK_SHEET_GROUPS: QuickSheetGroup[] = [
     subtitle: 'Appleby (2000) substantive vs. functional, Gellner, and the 3-way Islam/Christianity/Lumad matrix (pp. 104–106).',
     entries: [
       {
+        id: 'm2-religious-roles',
+        word: 'Substantive vs. Functional Faith & Ritual Loyalty (pp. 104–105)',
+        meaning: 'Comparative frameworks explaining why sacred traditions converge ethically despite distinct doctrines.',
+        shortMeaning: 'Appleby’s substantive/functional distinction and Gellner’s ritual bond.',
+        subItems: [
+          {
+            word: 'R. Scott Appleby (2000)',
+            meaning: '"The Ambivalence of the Sacred": pairs substantive theology (sacred beliefs/deities) with functional roles (ethical conduct and community peace).',
+            shortMeaning: 'Distinguishes substantive theology from functional ethics.',
+          },
+          {
+            word: 'Ernest Gellner',
+            meaning: 'Highlights how shared ritual practices foster deep loyalty, belonging, and social trust across communities.',
+            shortMeaning: 'Ritual reinforces social loyalty and cohesion.',
+          },
+        ],
+      },
+      {
         id: 'm2-interfaith-matrix',
-        word: 'Appleby, Gellner & Islam–Christianity–Lumad Convergence',
-        meaning:
-          'Appleby (2000) pairs substantive doctrine with functional ethics; Gellner highlights shared ritual/loyalty. Islam ties justice/security from conscience → home → community → government → world peace. Christianity cites Luke 2:14, Matt 5:9 (Kingdom Constitution), John 14:27, John 20:21, and Rom 14:17. Lumads/IPs revere land as God’s sacred gift and practice restorative forgiveness ("If you break something, you repair it"; sentence only after knowing the cause).',
-        shortMeaning: 'Functional ethics & convergence of Islamic nested peace, Gospel texts, and Lumad repair.',
+        word: 'Three-Way Peace Matrix: Islam, Christianity & Lumads (pp. 105–106)',
+        meaning: 'Converging peace ethics across Mindanao’s tri-people spiritual traditions.',
+        shortMeaning: 'Islamic nested peace, 5 Gospel verses, and Lumad restorative repair.',
+        subItems: [
+          {
+            word: 'Islam’s Five-Tier Nested Chain',
+            meaning: 'Justice and security radiate outward sequentially: (1) Conscience → (2) Home → (3) Community → (4) Government → (5) World peace.',
+            shortMeaning: 'Conscience → Home → Community → Government → World.',
+          },
+          {
+            word: 'Christianity’s Five Core Verses',
+            meaning: '(a) Luke 2:14, (b) Matt 5:9 (Kingdom Constitution), (c) John 14:27 (peace gift), (d) John 20:21, and (e) Rom 14:17 (righteousness, peace, joy).',
+            shortMeaning: 'Luke 2:14, Matt 5:9, John 14:27, John 20:21, Rom 14:17.',
+          },
+          {
+            word: 'Indigenous Peoples (IPs / Lumads)',
+            meaning:
+              'Revere ancestral land as God’s sacred gift; practice restorative forgiveness ("If you break something, you repair it... Merely asking forgiveness is not enough"; never sentence before knowing the cause).',
+            shortMeaning: 'Sacred land stewardship and material/relational restorative repair.',
+          },
+        ],
       },
     ],
   },
@@ -270,11 +866,65 @@ export const QUICK_SHEET_GROUPS: QuickSheetGroup[] = [
     subtitle: 'Nine Common Universal Values (Castro & Galace, 2010) and Five Ancient Greek Loves (pp. 107–108).',
     entries: [
       {
+        id: 'm2-greek-loves',
+        word: 'Five Ancient Greek Forms of Love (OED, p. 107)',
+        meaning: 'Oxford English Dictionary distinctions cited under Love showing five complementary dimensions of care and hospitality.',
+        shortMeaning: 'Five Greek loves: Storge, Philia, Eros, Xenia, and Agape.',
+        subItems: [
+          {
+            word: '1. Storge',
+            meaning: 'Natural familial affection and care among kin.',
+            shortMeaning: 'Familial and kin affection.',
+          },
+          {
+            word: '2. Philia',
+            meaning: 'Warm friendly and brotherly bond built on mutual goodwill.',
+            shortMeaning: 'Warm friendly and brotherly bond.',
+          },
+          {
+            word: '3. Eros',
+            meaning: 'Romantic, passionate love and desire.',
+            shortMeaning: 'Romantic and passionate love.',
+          },
+          {
+            word: '4. Xenia',
+            meaning: 'Guest-friendship and dignified hospitality offered to visitors or strangers.',
+            shortMeaning: 'Guest-friendship and dignified hospitality.',
+          },
+          {
+            word: '5. Agape',
+            meaning: 'Selfless, unconditional Divine love embracing all humanity.',
+            shortMeaning: 'Unconditional, selfless Divine love.',
+          },
+        ],
+      },
+      {
         id: 'm2-universal-values',
-        word: '9 Universal Values & 5 Greek Loves (OED)',
-        meaning:
-          '(1) Love — OED cites 5 Greek forms: Storge (familial), Philia (friendly), Eros (romantic), Xenia (guest hospitality), Agape (Divine); (2) Compassion; (3) Openness/Tolerance; (4) Harmony; (5) Gratitude (readiness to return kindness); (6) Interdependence; (7) Empathy; (8) Caring & Sharing; (9) Spirituality.',
-        shortMeaning: 'Love (Storge/Philia/Eros/Xenia/Agape), Compassion, Openness, Harmony, Gratitude, Interdependence, Empathy, Sharing, Spirituality.',
+        word: 'Nine Common Universal Values (Castro & Galace, 2010 — pp. 107–108)',
+        meaning: 'Nine shared moral commitments across world spiritual traditions sustaining human dignity and everyday peace.',
+        shortMeaning: 'Nine shared peace values uniting diverse faiths.',
+        subItems: [
+          {
+            word: '1. Love & 2. Compassion',
+            meaning: 'Deep selfless care across the 5 Greek forms, paired with active tenderness toward those suffering, excluded, or marginalized.',
+            shortMeaning: 'Selfless care + active tenderness for the suffering.',
+          },
+          {
+            word: '3. Openness / Tolerance & 4. Harmony',
+            meaning: 'Respecting rich diversity with a welcoming critical mind, paired with right relationships across God, Self, Others, and Earth.',
+            shortMeaning: 'Appreciating diversity + 4-realm right relationships.',
+          },
+          {
+            word: '5. Gratitude & 6. Interdependence',
+            meaning: 'Thankfulness coupled with readiness to return kindness, alongside working cooperatively across shared human bonds.',
+            shortMeaning: 'Returning kindness + cooperative shared bonds.',
+          },
+          {
+            word: '7. Empathy, 8. Caring & Sharing & 9. Spirituality',
+            meaning: 'Stepping into another’s shoes, sharing time/food/shelter with those in need, and faithful devotion to sacred conscience and traditions.',
+            shortMeaning: 'Walking in others’ shoes, generous sharing, faithful conscience.',
+          },
+        ],
       },
     ],
   },
