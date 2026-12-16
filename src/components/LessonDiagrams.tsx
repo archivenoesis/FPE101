@@ -933,7 +933,7 @@ export const LessonDiagram: React.FC<LessonDiagramProps> = ({ diagramId }) => {
 
     case 'islam-pillars-iman':
       return (
-        <svg viewBox="0 0 760 285" className="w-full h-auto" role="img" aria-label="Islam as Deen: Six Articles of Iman and Five Pillars of Islam">
+        <svg viewBox="0 0 760 300" className="w-full h-auto" role="img" aria-label="Islam as Deen: Six Articles of Iman and Five Pillars of Islam">
           <text x="380" y="22" textAnchor="middle" className="fill-slate-900 dark:fill-slate-100 text-[13.5px] font-semibold">
             ISLAM AS A DEEN: IMAN (THE SEED) &amp; FIVE PILLARS (THE TREE)
           </text>
@@ -945,23 +945,24 @@ export const LessonDiagram: React.FC<LessonDiagramProps> = ({ diagramId }) => {
           </text>
 
           {/* Left Box: 6 Articles of Iman */}
-          <rect x="20" y="86" width="350" height="184" rx="10" className="fill-amber-50/70 dark:fill-amber-950/35 stroke-amber-500" strokeWidth="1.5" />
+          <rect x="20" y="86" width="350" height="198" rx="10" className="fill-amber-50/70 dark:fill-amber-950/35 stroke-amber-500" strokeWidth="1.5" />
           <text x="195" y="110" textAnchor="middle" className="fill-amber-900 dark:fill-amber-200 text-[12.5px] font-bold">Six Articles of Iman (Faith / Seed)</text>
-          <text x="38" y="135" className="fill-slate-800 dark:fill-slate-200 text-[11px]">1. Allah (Al Imanu Billah — Tawhid, As-Salam)</text>
-          <text x="38" y="157" className="fill-slate-800 dark:fill-slate-200 text-[11px]">2. Angels (Created of light · 10 named angels)</text>
-          <text x="38" y="179" className="fill-slate-800 dark:fill-slate-200 text-[11px]">3. Revealed Books (Tawrah, Zabur, Injil, Qur’an)</text>
-          <text x="38" y="201" className="fill-slate-800 dark:fill-slate-200 text-[11px]">4. Messengers (124,000 · 25 named · Seal: Muhammad)</text>
-          <text x="38" y="223" className="fill-slate-800 dark:fill-slate-200 text-[11px]">5. Day of Judgment (Qiyamah · Jannah &amp; Nar)</text>
-          <text x="38" y="245" className="fill-slate-800 dark:fill-slate-200 text-[11px]">6. Divine Decree (Al-Qadar — Non-fatalistic freedom)</text>
+          <text x="38" y="136" className="fill-slate-800 dark:fill-slate-200 text-[11px]">1. Allah (Tawhid · As-Salam · 99 Names)</text>
+          <text x="38" y="160" className="fill-slate-800 dark:fill-slate-200 text-[11px]">2. Angels (Light · 10 named: Jibreel, Mikaael…)</text>
+          <text x="38" y="184" className="fill-slate-800 dark:fill-slate-200 text-[11px]">3. Revealed Books (Tawrah, Zabur, Injil, Qur’an)</text>
+          <text x="38" y="208" className="fill-slate-800 dark:fill-slate-200 text-[11px]">4. Messengers (124k · 25 named · 5 Ulul Azmi)</text>
+          <text x="38" y="232" className="fill-slate-800 dark:fill-slate-200 text-[11px]">5. Day of Judgment (Qiyamah · Mizan · Jannah/Nar)</text>
+          <text x="38" y="256" className="fill-slate-800 dark:fill-slate-200 text-[11px]">6. Divine Decree (Al-Qadar — Non-fatalistic choice)</text>
 
           {/* Right Box: 5 Pillars of Islam */}
-          <rect x="390" y="86" width="350" height="184" rx="10" className="fill-slate-100 dark:fill-slate-800 stroke-slate-300 dark:stroke-slate-700" strokeWidth="1.5" />
+          <rect x="390" y="86" width="350" height="198" rx="10" className="fill-slate-100 dark:fill-slate-800 stroke-slate-300 dark:stroke-slate-700" strokeWidth="1.5" />
           <text x="565" y="110" textAnchor="middle" className="fill-slate-900 dark:fill-slate-100 text-[12.5px] font-bold">Five Pillars of Islam (Arkaanul Islam / Tree)</text>
-          <text x="408" y="138" className="fill-slate-800 dark:fill-slate-200 text-[11px]">1. Shahadatayn — Testimony of Oneness &amp; Prophethood</text>
-          <text x="408" y="164" className="fill-slate-800 dark:fill-slate-200 text-[11px]">2. Salah (5× Daily) — Erases class &amp; race barriers</text>
-          <text x="408" y="190" className="fill-slate-800 dark:fill-slate-200 text-[11px]">3. Zakah (Nisaab) — Purifies wealth &amp; cures plutolatry</text>
-          <text x="408" y="216" className="fill-slate-800 dark:fill-slate-200 text-[11px]">4. Sawm (Ramadhan) — Self-discipline &amp; empathy</text>
-          <text x="408" y="242" className="fill-slate-800 dark:fill-slate-200 text-[11px]">5. Hajj (Mecca) — Global fraternity &amp; non-bloodshed</text>
+          <text x="408" y="136" className="fill-slate-800 dark:fill-slate-200 text-[11px]">1. Shahadatayn — Oneness of Allah &amp; Prophethood</text>
+          <text x="408" y="160" className="fill-slate-800 dark:fill-slate-200 text-[11px]">2. Salah (17 Raka’at · Wudu · Qiblah · Jumu’ah):</text>
+          <text x="422" y="177" className="fill-teal-800 dark:fill-teal-300 text-[10.5px] font-semibold">Fajr (2) · Dhuhr (4) · Asr (4) · Maghrib (3) · Isha (4)</text>
+          <text x="408" y="202" className="fill-slate-800 dark:fill-slate-200 text-[11px]">3. Zakah (2.5% above Nisaab) — 8 recipients (9:60)</text>
+          <text x="408" y="226" className="fill-slate-800 dark:fill-slate-200 text-[11px]">4. Sawm (Ramadhan · Laylatul Qadr · Eid al-Fitr)</text>
+          <text x="408" y="250" className="fill-slate-800 dark:fill-slate-200 text-[11px]">5. Hajj (Ihram · Tawaf · Arafat · Eid al-Adha)</text>
         </svg>
       );
 

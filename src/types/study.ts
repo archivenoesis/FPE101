@@ -96,6 +96,8 @@ export interface QuizQuestion {
   acceptedAnswers?: string[];
   canonicalAnswer?: string;
   explanation: string;
+  isPastExam?: boolean;
+  pastExamSource?: string;
 }
 
 

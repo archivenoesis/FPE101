@@ -8,17 +8,18 @@ export const MODULE_2_LESSONS: Lesson[] = [
     lessonNumber: 1,
     title: 'The Fundamental Teachings of Islam',
     sourcePages: 'Pages 56–64',
-    readMinutes: 14,
+    readMinutes: 18,
     objectives: [
       'Define Islam as a complete Deen rooted in Salam (peace) and Silm (surrender).',
-      'Describe the Six Articles of Iman (Faith) and their role as the seed of the Five Pillars of Islam.',
-      'Explain how the Five Pillars (Shahadatayn, Salah, Zakah, Sawm, Hajj) dismantle social barriers and promote fraternal peace.',
+      'Describe the Six Articles of Iman (Faith), including the duties of the ten named angels and five Ulul Azmi prophets.',
+      'Identify the Five Daily Prayers in Salah (Fajr, Dhuhr, Asr, Maghrib, Isha) alongside Wudu, Qiblah, and Jumu’ah.',
+      'Explain how all Five Pillars (Shahadatayn, Salah, Zakah, Sawm, Hajj) dismantle social barriers and promote fraternal peace.',
     ],
     summaryLead:
-      'Islam derives from the Arabic roots Salam (peace) and Silm (submission to God) and operates as a complete Deen (way of life): internal Iman (faith in six core truths) serves as the vital seed from which the Five Pillars of Islam grow into outward worship and social solidarity.',
+      'Islam derives from the Arabic roots Salam (peace) and Silm (submission to God) and operates as a complete Deen (way of life): internal Iman (faith in six core truths) serves as the vital seed from which the Five Pillars of Islam—centered around the five daily Salah prayers (Fajr, Dhuhr, Asr, Maghrib, Isha), Zakah, Sawm, and Hajj—grow into outward worship and social solidarity.',
     diagramId: 'islam-pillars-iman',
     diagramCaption:
-      'Foundational Islamic framework: Iman as the inward seed (Six Articles) nourishing the tree of Islam (Five Pillars).',
+      'Foundational Islamic framework: Iman as the inward seed (Six Articles) nourishing the tree of Islam (Five Pillars & Five Daily Prayers).',
     sections: [
       {
         heading: 'Islam as a Deen, Rooted in Peace (Salam) and Submission (Silm)',
@@ -33,32 +34,32 @@ export const MODULE_2_LESSONS: Lesson[] = [
           'Iman literally means "to know," "to believe," and "to be convinced beyond the least shadow of doubt." A believer holding unshakable faith is called a Mu’min. Scholars compare Iman to Islam as a seed is to a tree: without the inward root of Iman, outward rituals lose life and meaning. Every Muslim embraces Six Articles of Faith:',
         ],
         table: {
-          title: 'Six Articles of Iman (Faith)',
+          title: 'Six Articles of Iman (Faith) & Core Details',
           headers: ['Article of Iman', 'Key Doctrines & Peace Significance'],
           rows: [
             [
               '1. Belief in Allah (Al Imanu Billah)',
-              'Strict Oneness (Tawhid)—indivisible, neither begets nor is begotten, All-Knowing, All-Just, Merciful, and As-Salam (The Peace). Frees humans from superstition, fear, and despair.',
+              'Strict Oneness (Tawhid: Oneness of Lordship, Worship, and Names/Attributes)—indivisible, neither begets nor is begotten (Surah Al-Ikhlas 112). Known by 99 Beautiful Names (Al-Asma al-Husna), including Ar-Rahman (Most Merciful), Al-‘Adl (The Just), Al-Haq (The Truth), and As-Salam (The Peace). Frees humans from superstition, fear, and despair.',
             ],
             [
               '2. Belief in All His Angels (Al Imanu bi Malaa-ikatihi)',
-              'Sinless beings created of light with life, speech, and reason; free of gender, parents, spouses, carnal desire, or sleep; obey God faithfully and record every human deed. Ten named angels: Jibreel, Mikaael, Israfeel, Izraeel, Ridhwaan, Maalik, Raqiib, Atheed, Munkar, and Nakir.',
+              'Sinless beings created of light (Nur) with life, speech, and reason; free of gender, parents, spouses, carnal desire, or sleep; obey God faithfully. Specific duties of the 10 named angels: Jibreel (delivers divine revelation/Qur’an), Mikaael (manages rain & sustenance), Israfeel (blows the Trumpet on the Last Day), Izraeel / Malak al-Mawt (collects souls at death), Ridhwaan (guardian of Paradise), Maalik (guardian of Hellfire), Raqiib & Atheed (Kiraman Katibin recording right/good and left/bad deeds), and Munkar & Nakir (questioning in the grave).',
             ],
             [
               '3. Belief in All His Books (Al Imanu bi Kutubihi)',
-              'Four major Revealed Books (Kutub): Tawrah (Torah to Musa), Zabur (Psalms to Dawud), Injil (Gospel to ‘Isa), and the Qur’an (revealed piecemeal over 23 years to Muhammad)—preserved unaltered to guide worship (ibadah) and human relations (mu’amalah).',
+              'Four major Revealed Books (Kutub): Tawrah (Torah to Musa), Zabur (Psalms to Dawud), Injil (Gospel to ‘Isa), and the Qur’an—revealed piecemeal over 23 years (13 years in Makkah stressing Tawhid & ethics; 10 years in Madinah building community law) to Prophet Muhammad and preserved unaltered to guide worship (ibadah) and human relations (mu’amalah).',
             ],
             [
               '4. Belief in All His Messengers (Al Imanu bi Rusulihi)',
-              'Tradition cites 124,000 prophets sent to all peoples, with 25 named in the Qur’an (from Adam through Muhammad, Khatam-an-Nabiyyin / Seal of the Prophets, Surah Al-Ahzab 33:40). Muslims are forbidden from speaking ill of holy figures of other faiths.',
+              'Tradition cites 124,000 prophets sent to all peoples, with 25 named in the Qur’an—led by the five Messengers of Steadfast Resolve (Ulul Azmi): Nuh (Noah), Ibrahim (Abraham), Musa (Moses), ‘Isa (Jesus), and Muhammad (Khatam-an-Nabiyyin / Seal of the Prophets, Surah Al-Ahzab 33:40). Muslims are forbidden from speaking ill of holy figures of other faiths.',
             ],
             [
               '5. Belief in the Day of Judgment (Al Imanu bil Yawmil Akhir)',
-              'At Qiyamah (Last Day), every soul is resurrected and judged fairly toward Jannah (Paradise) or Nar (Hell), reminding believers that worldly losses and injustices are temporary.',
+              'Following Barzakh (the intermediate state after death) and Qiyamah (Resurrection), deeds are weighed on the Mizan (Justice Scale) toward Jannah (Paradise) or Nar/Jahannam (Hell)—reminding believers that worldly injustices will be rectified fairly.',
             ],
             [
               '6. Belief in Divine Measurement (Al-Qadar)',
-              'Good and evil occur within Allah’s timeless knowledge and power, yet humans retain moral freedom and personal responsibility—rejecting lazy fatalism.',
+              'Good and evil occur within Allah’s timeless knowledge and preserved decree (Lawh al-Mahfuz), yet humans retain genuine moral choice (Ikhtiyar) and personal accountability—rejecting lazy fatalism.',
             ],
           ],
         },
@@ -69,35 +70,78 @@ export const MODULE_2_LESSONS: Lesson[] = [
           'The concept of ‘Ibadah (from ‘Abd, meaning servant/submission) covers every lawful action undertaken sincerely to seek Allah’s pleasure—not merely mosque rituals. Standing atop Iman, five core pillars structure daily devotion and community equality:',
         ],
         bullets: [
-          '1. Shahadatayn (Two Testimonies): Bearing witness that none deserves worship except Allah (Personal Name of God, distinct from generic ilah) and that Muhammad is His Messenger.',
-          '2. Salah (Five Daily Prayers): Literally du’a (supplication); standing shoulder-to-shoulder in congregation and Friday prayers dissolves barriers of wealth, ruler and subject, and race.',
-          '3. Zakah (Obligatory Poor Due): Literally "purification"; an annual duty on wealth above the minimum threshold (Nisaab) that cures selfishness and plutolatry (worship of money) while building solidarity between rich and needy.',
-          '4. Sawm / Siyam (Fasting in Ramadhan): Abstaining from dawn to sunset strengthens self-restraint, faith, and shared empathy as wealthy and poor experience hunger alike.',
-          '5. Hajj (Pilgrimage to Mecca): Required once in a lifetime for those physically and financially able (after providing for dependents); forbids bloodshed and gathers global Muslims into peaceful fraternity.',
+          '1. Shahadatayn (Two Testimonies): Bearing witness to "La ilaha illallah" (none deserves worship except Allah—Personal Name of God distinct from generic ilah, liberating humanity from idols of wealth or tyranny) and "Muhammadur Rasulullah" (Muhammad is His Messenger and moral exemplar).',
+          '2. Salah (Five Daily Prayers): Literally du’a (supplication); preceded by Wudu (ritual ablution) and facing the Qiblah (direction of the Ka’bah in Makkah) upon hearing the Adhan (call to prayer) and Iqamah. Standing shoulder-to-shoulder in congregation and Friday Jumu’ah dissolves barriers of wealth, ruler and subject, and race.',
+          '3. Zakah (Obligatory Poor Due): Literally "purification"; an annual levy—typically 2.5% (1/40th) on surplus savings, gold, silver, and trade goods held for one lunar year (Hawl) above the minimum Nisaab threshold—that cures selfishness and plutolatry (worship of money). Qur’an 9:60 specifies 8 recipient groups (the poor/Fuqara, needy/Masakin, collectors, hearts to be reconciled, freeing captives, debtors, Allah’s cause, and stranded travelers), distinct from voluntary Sadaqah and Ramadhan’s Zakat al-Fitr.',
+          '4. Sawm / Siyam (Fasting in Ramadhan): Dawn-to-sunset abstinence from food, drink, and marital intimacy throughout the 9th lunar month (from Suhoor pre-dawn meal to Iftar sunset breaking), honoring the first Qur’anic revelation on Laylatul Qadr (Night of Power, Qur’an 97:1-5) and closing with Eid al-Fitr. The sick, elderly, travelers, and pregnant/nursing mothers are exempted and make up days or feed the poor (Fidyah).',
+          '5. Hajj (Pilgrimage to Makkah): Required once in a lifetime in Dhul-Hijjah (12th lunar month) for those physically and financially able after providing for dependents. Pilgrims enter Ihram (two simple white garments banning quarreling, hunting, and bloodshed), perform Tawaf (7 counter-clockwise circuits around the Ka’bah), walk between Safa and Marwah (Sa’i), gather in equality at the Plain of Arafat (Wuquf on 9th Dhul-Hijjah), and celebrate Eid al-Adha—forging global human fraternity.',
         ],
+      },
+      {
+        heading: 'Closer Look: The Five Daily Prayers in Salah (As-Salawat al-Khams)',
+        paragraphs: [
+          'Salah anchors a Muslim’s entire waking day in five recurring moments of peace, gratitude, and egalitarian community—totaling 17 obligatory units (Fard Raka’at) across dawn, midday, afternoon, sunset, and night. Before praying in a Masjid ("place of prostration") or clean space, worshippers perform Wudu (washing hands, mouth, nose, face, forearms, head, and feet), face the Qiblah toward Makkah, align straight rows behind an Imam, perform Sujood (prostration symbolizing complete humility), and close every prayer turning right and left with "Assalamu alaykum wa rahmatullah" (peace and mercy of Allah be upon you).',
+        ],
+        table: {
+          title: 'The Five Obligatory Daily Prayers in Salah (17 Fard Raka’at)',
+          headers: ['Prayer Name', 'Time Window', 'Obligatory Units (Raka’at) & Special Notes'],
+          rows: [
+            [
+              '1. Fajr (Dawn Prayer)',
+              'From true dawn (first morning light) until just before sunrise',
+              '2 Fard Raka’at · Begins the day in stillness and remembrance of peace before worldly labor.',
+            ],
+            [
+              '2. Dhuhr / Zuhr (Midday / Noon)',
+              'After the sun passes its zenith (noon) until mid-afternoon',
+              '4 Fard Raka’at · On Fridays, replaced in congregation by Jumu’ah (2 Raka’at + Khutbah sermon uniting the neighborhood).',
+            ],
+            [
+              '3. Asr (Afternoon Prayer)',
+              'Mid-to-late afternoon until just before sunset',
+              '4 Fard Raka’at · Pauses busy commerce and daily pressure to recalibrate moral focus.',
+            ],
+            [
+              '4. Maghrib (Sunset Prayer)',
+              'Immediately after sunset until twilight disappears',
+              '3 Fard Raka’at · Marks the close of daytime (and the moment of breaking fast / Iftar during Ramadhan).',
+            ],
+            [
+              '5. Isha (Night Prayer)',
+              'From disappearance of twilight through night before dawn',
+              '4 Fard Raka’at · Closes the day in calm inner reconciliation before sleep.',
+            ],
+          ],
+        },
       },
     ],
     concreteExamples: [
-      'Respecting Other Scriptures & Prophets: Qur’anic honor for Musa (Tawrah), Dawud (Zabur), and ‘Isa (Injil) bars Muslims from insulting prophets or sacred founders honored by neighbors.',
-      'Anti-Racism in Congregational Salah: In daily mosque rows and Hajj garments, rich executives and laborers stand foot-to-foot with no reserved VIP hierarchy.',
+      'Respecting Other Scriptures & Prophets: Qur’anic honor for Musa (Tawrah), Dawud (Zabur), and ‘Isa (Injil)—alongside the 5 Ulul Azmi—bars Muslims from insulting prophets or sacred founders honored by neighbors.',
+      'Anti-Racism in Congregational Salah & Ihram: Whether standing in five daily rows (Fajr through Isha) or wearing identical white Ihram garments at Arafat, rich executives and laborers stand foot-to-foot with no VIP hierarchy.',
+      'Zakah Redistribution in Practice: Giving 2.5% of idle annual savings above Nisaab across Qur’an 9:60’s eight categories eases debt distress and narrows poverty gaps peacefully.',
     ],
     examTraps: [
-      'Do NOT say Al-Qadar (6th Article of Iman) makes Muslims fatalistic—the module stresses it upholds both divine knowledge and human moral responsibility.',
-      'Be careful with the numbers: 124,000 total traditional prophets, 25 prophets named in the Qur’an, 10 named angels, 4 revealed Kutub, and 23 years of Qur’anic revelation.',
-      'Distinguish Zakah (literally "purification" above Nisaab, curing plutolatry) from Salah (literally "du’a").',
+      'Memorize the 5 prayers in chronological order with exact Fard Raka’at: Fajr (2), Dhuhr (4), Asr (4), Maghrib (3), Isha (4) = 17 daily obligatory Raka’at.',
+      'Do NOT confuse Friday Jumu’ah (2 Raka’at + Khutbah replacing Dhuhr) with Eid prayers or daily Zuhr; do NOT confuse Eid al-Fitr (end of Ramadhan Sawm) with Eid al-Adha (during Hajj).',
+      'Do NOT say Al-Qadar (6th Article of Iman) makes Muslims fatalistic—it distinguishes Allah’s foreknowledge (Lawh al-Mahfuz) from human moral choice (Ikhtiyar).',
+      'Be exact on named angels’ roles: Jibreel (revelation), Mikaael (rain/sustenance), Israfeel (trumpet), Izraeel (death), Raqiib & Atheed (deeds), Munkar & Nakir (grave), Ridhwaan (Paradise) & Maalik (Hellfire).',
+      'Distinguish Zakah (obligatory 2.5% above Nisaab curing plutolatry) from Sadaqah (voluntary charity) and Salah (literally "du’a").',
     ],
     examFocus: [
+      '5 Daily Prayers in Salah (Fajr 2, Dhuhr 4, Asr 4, Maghrib 3, Isha 4 = 17 Raka’at) + Wudu, Qiblah, Adhan, Jumu’ah, Sujood.',
       '4 meanings of Deen (Qur’an 3:19) + roots Salam (peace) and Silm (submission).',
-      '10 named angels, 4 Kutub (Tawrah, Zabur, Injil, Qur’an), and Khatam-an-Nabiyyin (33:40).',
-      '5 Pillars of Islam and how each promotes equality, cures plutolatry, or fosters international brotherhood.',
+      '10 named angels & duties, 4 Kutub (Tawrah, Zabur, Injil, Qur’an — 23 yrs), 5 Ulul Azmi prophets, and Khatam-an-Nabiyyin (33:40).',
+      '5 Pillars details: Shahadatayn, Salah, Zakah (2.5% / Nisaab / 8 recipients 9:60), Sawm (Laylatul Qadr / Eid al-Fitr), Hajj (Ihram / Tawaf / Arafat / Eid al-Adha).',
     ],
     keyTakeaways: [
       'Islam means both peace (Salam) and surrender to God (Silm), anchored in inward Iman (seed) and outward practice (Five Pillars).',
-      'Islamic worship (‘ibadah) integrates spiritual devotion with social equality, charity, self-restraint, and global human brotherhood.',
+      'The five daily prayers (Fajr, Dhuhr, Asr, Maghrib, Isha) cultivate continual mindfulness, equality, and peace blessings throughout every 24-hour cycle.',
+      'Islamic worship (‘ibadah) integrates spiritual devotion with wealth purification (Zakah), empathy (Sawm), and global brotherhood (Hajj).',
     ],
     references: [
       'Abdalati, H. (n.d.). Islam in Focus.',
       'Ismail, R. F. (1974); Mawdudi, A. A. (1989). Towards Understanding Islam.',
+      'The Holy Qur’an (2:183-185, 3:19, 9:60, 33:40, 97:1-5, 112:1-4).',
     ],
   },
   {
@@ -164,6 +208,12 @@ export const MODULE_2_LESSONS: Lesson[] = [
           '7. Help people fulfill their rightful oaths and promises.',
         ],
       },
+      {
+        heading: 'Civic Pluralism: Constitution of Madinah & Ihsan (Excellence)',
+        paragraphs: [
+          'When Prophet Muhammad established the multi-faith community in Madinah, he drafted the historic Constitution of Madinah (Sahifat al-Madinah, 622 CE)—binding Muslims, Jewish tribes, and allied clans into a single civic Ummah with mutual defense, shared legal justice, and explicit religious freedom ("to the Jews their religion and to the Muslims theirs"). Alongside Islam (outward practice) and Iman (inward faith), the Prophet taught a third summit called Ihsan ("to worship Allah as though you see Him"), cultivating humility, honesty, and neighborly kindness in every interaction.',
+        ],
+      },
     ],
     concreteExamples: [
       'Post-Prayer Peace Blessing: Five times daily, Muslims turn to neighbors on both right and left wishing peace, mercy, and blessings upon all around them.',
@@ -228,7 +278,8 @@ export const MODULE_2_LESSONS: Lesson[] = [
           'The Qur’an condemns such ecological destruction as "mischief" (fasad): "Do no mischief on the earth, after it has been set in order" (Qur’an 7:56) and "Mischief has appeared on land and sea because of what human hands have earned" (Qur’an 30:41; see also 2:11-12). In society, environmental ruin fuels poverty, resource rebellions, and civil conflict.',
         ],
         bullets: [
-          'Reject Extravagance (Al-Musrifun): Qur’an 6:141 and 7:56 command using natural gifts moderately without waste.',
+          'Reject Extravagance (Al-Musrifun): Qur’an 6:141 and 7:56 command using natural gifts moderately without waste (and Hadith cautions against wasting water even beside a flowing river).',
+          'Tree Planting as Ongoing Charity (Sadaqah Jariyah): Prophet Muhammad taught that if the Final Hour arrives while one holds a palm shoot, "let him plant it" (Musnad Ahmad), and that any tree or crop nourishing birds, humans, or animals earns ongoing spiritual reward (Sahih Bukhari).',
           'Solid Waste Segregation: Sort non-biodegradables (bottles, tins, plastics, metals) to recycle or sell at junk stores, and compost biodegradables (leaves, paper, food scraps) for backyard food gardens.',
           'Abi Sa’eed Al-Khudree’s 3-Level Duty: When witnessing harm or injustice, change it first by hand (action), if unable then by tongue (speaking out), and if unable then hate it in the heart—which is the weakest level of Iman.',
         ],
@@ -292,7 +343,7 @@ export const MODULE_2_LESSONS: Lesson[] = [
         bullets: [
           '1. Towards One’s Self: Develop reason (distinguishing humans from animals), social skill, and dynamic spiritual growth; wisely separate essential Needs (food, shelter, employment—whose absence degrades honor) from secondary Wants (luxury cars or mansions).',
           '2. Towards Family: Husband and wife protect each other’s dignity "like a garment," balancing physical and emotional support; children owe parents love alongside diligent study and moral growth (Qur’an 66:6).',
-          '3. Towards Fellow Humans: Uphold equal social, political, and economic justice (Haq) toward Muslims and non-Muslims alike, grounded in three human bonds—(a) shared blood, tribe, or nation, (b) religious brotherhood/sisterhood, and (c) common socio-economic and civic goals. Bukhari teaches honoring neighbors and speaking good or keeping silent.',
+          '3. Towards Fellow Humans, Civic Justice (‘Adl) & Shura: Uphold equal social, political, and economic justice (Haq) toward Muslims and non-Muslims alike—standing firm for impartial justice (‘Adl) even against oneself or kin (Qur’an 4:135) and practicing mutual consultation (Shura, Qur’an 42:38). Grounded in three human bonds (blood/nation, faith brotherhood, shared civic goals) and the Prophet’s Farewell Sermon declaring no superiority of Arab over non-Arab or white over black except in piety (Taqwa).',
         ],
       },
       {
@@ -396,7 +447,7 @@ export const MODULE_2_LESSONS: Lesson[] = [
             [
               'Ethical Restrictions',
               'Requires sincerity, self-discipline, humility, and beneficial service.',
-              'Strictly forbids harming non-combatants, women, children, monks/clergy, livestock, trees, or crops; mandates humane care of prisoners.',
+              'Strictly forbids harming non-combatants, women, children, the elderly, monks/clergy, livestock, fruit trees, or crops; mandates humane care of prisoners (Abu Bakr’s 10 Rules). Note also the Treaty of Hudaybiyyah (628 CE), where Prophet Muhammad accepted unfavorable diplomatic compromises to secure a 10-year truce and peaceful coexistence.',
             ],
           ],
         },

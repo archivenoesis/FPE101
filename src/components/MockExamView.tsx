@@ -1,5 +1,5 @@
 import React, { useEffect, useMemo, useState } from 'react';
-import { Clock, Flag, Play, RotateCcw } from 'lucide-react';
+import { Award, Clock, Flag, Play, RotateCcw } from 'lucide-react';
 import { QUIZ_QUESTIONS } from '../data/quizzes';
 import { MockExamResult, ModuleId, QuizQuestion } from '../types/study';
 
@@ -253,8 +253,16 @@ export const MockExamView: React.FC<MockExamViewProps> = ({
         {/* Question Card */}
         <section className="lg:col-span-8 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-4 sm:p-8 space-y-5 sm:space-y-6">
           <div className="flex flex-wrap items-center justify-between gap-3 pb-4 border-b border-slate-200 dark:border-slate-800">
-            <div className="text-xs font-mono-tabular text-slate-500 dark:text-slate-400">
-              Question {currentIndex + 1} of {examQuestions.length} · Module {q.moduleId} · {q.topic}
+            <div className="flex flex-wrap items-center gap-2 text-xs font-mono-tabular text-slate-500 dark:text-slate-400">
+              <span>
+                Question {currentIndex + 1} of {examQuestions.length} · Module {q.moduleId} · {q.topic}
+              </span>
+              {q.isPastExam && (
+                <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-md text-[11px] font-sans font-semibold bg-indigo-50 dark:bg-indigo-950/60 text-indigo-700 dark:text-indigo-300 border border-indigo-200 dark:border-indigo-800">
+                  <Award className="w-3 h-3 shrink-0" />
+                  <span>Past Exam</span>
+                </span>
+              )}
             </div>
             <div
               className={`flex items-center gap-1.5 text-sm font-mono-tabular font-semibold ${
@@ -451,10 +459,20 @@ export const MockExamView: React.FC<MockExamViewProps> = ({
                   : 'border-rose-300 dark:border-rose-800 bg-rose-50/30 dark:bg-rose-950/15'
               }`}
             >
-              <div className="flex items-center justify-between text-xs font-mono-tabular">
-                <span className="text-slate-500 dark:text-slate-400">
-                  Q{idx + 1} · Module {q.moduleId} · {q.topic}
-                </span>
+              <div className="flex flex-wrap items-center justify-between gap-2 text-xs font-mono-tabular">
+                <div className="flex flex-wrap items-center gap-2 text-slate-500 dark:text-slate-400">
+                  <span>
+                    Q{idx + 1} · Module {q.moduleId} · {q.topic}
+                  </span>
+                  {q.isPastExam && (
+                    <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-md text-[11px] font-sans font-semibold bg-indigo-50 dark:bg-indigo-950/60 text-indigo-700 dark:text-indigo-300 border border-indigo-200 dark:border-indigo-800">
+                      <Award className="w-3 h-3 shrink-0" />
+                      <span>
+                        Past Exam{q.pastExamSource ? ` · ${q.pastExamSource}` : ''}
+                      </span>
+                    </span>
+                  )}
+                </div>
                 <span
                   className={`font-semibold ${
                     isCorrect

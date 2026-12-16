@@ -1069,6 +1069,8 @@ export const QUIZ_QUESTIONS: QuizQuestion[] = [
     acceptedAnswers: ['conflictus'],
     canonicalAnswer: 'conflictus',
     explanation: 'Marsh et al. (2015) trace "conflict" to the Latin word conflictus, meaning collision or clash.',
+    isPastExam: true,
+    pastExamSource: 'Midterm Part III #1',
   },
   {
     id: 'q-da-2',
@@ -1102,6 +1104,8 @@ export const QUIZ_QUESTIONS: QuizQuestion[] = [
     acceptedAnswers: ['marginalization'],
     canonicalAnswer: 'Marginalization',
     explanation: 'Marginalization is the process of excluding or relegating a group to the margins of society, refusing even to use their labor.',
+    isPastExam: true,
+    pastExamSource: 'Midterm Part III #13',
   },
   {
     id: 'q-da-5',
@@ -2848,6 +2852,8 @@ export const QUIZ_QUESTIONS: QuizQuestion[] = [
     canonicalAnswer: 'Jen',
     explanation:
       'Confucius (551–479 B.C.) grounded his philosophy in jen—humaneness and benevolence, echoed in "I am because you are."',
+    isPastExam: true,
+    pastExamSource: 'Midterm Part III #10 & Mod 2 Quiz 1D',
   },
   {
     id: 'q-da-m2-6',
@@ -2874,6 +2880,8 @@ export const QUIZ_QUESTIONS: QuizQuestion[] = [
     canonicalAnswer: 'Wu-wei',
     explanation:
       'Wu-wei signifies unforced, spontaneous alignment with Nature rather than coercive intervention.',
+    isPastExam: true,
+    pastExamSource: 'Midterm Part IV #6',
   },
   {
     id: 'q-da-m2-8',
@@ -2887,6 +2895,8 @@ export const QUIZ_QUESTIONS: QuizQuestion[] = [
     canonicalAnswer: 'Ahimsa',
     explanation:
       'Ahimsa (nonharming) stands first among Jainism’s Five Vows alongside satya, asteya, brahmacarya, and aparigraha.',
+    isPastExam: true,
+    pastExamSource: 'Midterm Part IV #9',
   },
   {
     id: 'q-da-m2-9',
@@ -4152,6 +4162,1037 @@ export const QUIZ_QUESTIONS: QuizQuestion[] = [
     canonicalAnswer: 'Talk to God',
     explanation:
       '"Talk to God" covers offering constant prayer, asking mercy, forgiveness, and guidance, and cultivating gratitude to God.',
+  },
+
+  // =========================================================================
+  // PAST EXAM VERIFIED BANK (MIDTERM EXAM B4-4 & MODULE 2 QUIZ)
+  // =========================================================================
+  {
+    id: 'q-past-mid-1',
+    moduleId: 1,
+    lessonId: 'm1-l2',
+    type: 'mcq',
+    topic: 'Negative Peace vs. Structural Violence',
+    prompt:
+      'A local municipal council passes a law banning open physical fighting and imposing curfews. However, minority ethnic groups in the area remain denied access to public healthcare and clean drinking water. How would peace education concepts analyze this scenario?',
+    options: [
+      'The municipality has achieved Positive Peace since physical violence has ceased.',
+      'The municipality has reached Structural Harmony through effective legal enforcement.',
+      'The municipality exhibits Negative Peace while structural violence persists.',
+      'The municipality exhibits Ecological Violence disguised as intergroup conflict.',
+    ],
+    correctIndex: 2,
+    explanation:
+      'Stopping overt fighting creates only Negative Peace (absence of direct violence); denying healthcare and clean water to minorities demonstrates ongoing structural violence (injustice).',
+    isPastExam: true,
+    pastExamSource: 'Midterm Part I #1',
+  },
+  {
+    id: 'q-past-mid-2',
+    moduleId: 1,
+    lessonId: 'm1-l1',
+    type: 'mcq',
+    topic: 'UNESCO Constitution Premise',
+    prompt:
+      'Following WWII, UNESCO proclaimed: "Since wars begin in the minds of men, it is in the minds of men that the defenses of peace must be constructed." Which peace education concept best reflects this premise?',
+    options: [
+      'Peace is primarily an external geopolitical treaty signed by sovereign nations.',
+      'Peace is transformative and requires reshaping cognitive and ethical mindsets.',
+      'Peace relies solely on disarming military nuclear weapons and small arms.',
+      'Peace is achieved exclusively through institutional legal enforcement programs.',
+    ],
+    correctIndex: 1,
+    explanation:
+      'UNESCO’s preamble underscores that lasting peace must transform inner values, attitudes, prejudices, and ethical mindsets rather than relying solely on external treaties or arms cuts.',
+    isPastExam: true,
+    pastExamSource: 'Midterm Part I #2',
+  },
+  {
+    id: 'q-past-mid-3',
+    moduleId: 3,
+    lessonId: 'm3-l2',
+    type: 'mcq',
+    topic: 'Constructive Conflict ("Creation With")',
+    prompt:
+      'Teacher Maria notices two students arguing over leadership in a class project. Instead of imposing a decision, she guides them to articulate their goals, listen actively, and co-create a joint workflow. Which conflict orientation is Teacher Maria demonstrating?',
+    options: [
+      '"Power Over" practiced through authoritative classroom compliance',
+      '"Creation With" practiced through constructive conflict resolution',
+      'Intrapersonal conflict avoidance through silent compromise',
+      'Nonviolent coercion practiced through administrative intervention',
+    ],
+    correctIndex: 1,
+    explanation:
+      'Christine (2016) defines constructive conflict as "Creation With"—respecting each person’s autonomy and listening actively to co-create shared solutions instead of imposing "Power Over."',
+    isPastExam: true,
+    pastExamSource: 'Midterm Part I #3',
+  },
+  {
+    id: 'q-past-mid-4',
+    moduleId: 3,
+    lessonId: 'm3-l8',
+    type: 'mcq',
+    topic: 'Violence & Young’s Oppression',
+    prompt:
+      'An indigenous community in Mindanao is forcibly displaced due to large-scale mining operations authorized by national legislation. According to Galtung’s and Iris Young’s frameworks, what forms of violence and oppression are most prominently at play?',
+    options: [
+      'Direct physical assault alongside Approach–Avoidance conflict',
+      'Socio-cultural prejudice alongside Cultural Imperialism',
+      'Structural and Ecological violence with Exploitation and Marginalization',
+      'Interpersonal bullying alongside Intragroup Coercion',
+    ],
+    correctIndex: 2,
+    explanation:
+      'Legally backed displacement for extractive profit damages land/water (Ecological Violence) through unjust law (Structural Violence), while stripping indigenous wealth (Exploitation) and pushing communities aside (Marginalization).',
+    isPastExam: true,
+    pastExamSource: 'Midterm Part I #4',
+  },
+  {
+    id: 'q-past-mid-5',
+    moduleId: 3,
+    lessonId: 'm3-l3',
+    type: 'mcq',
+    topic: 'Intrapersonal Dilemmas',
+    prompt:
+      'A student is offered two prestigious international scholarships, both requiring full-time commitment in different countries during the exact same semester. What type of intrapersonal conflict is the student experiencing?',
+    options: [
+      'Avoidance–Avoidance Conflict',
+      'Approach–Approach Conflict',
+      'Approach–Avoidance Conflict',
+      'Intergroup Loyalty Conflict',
+    ],
+    correctIndex: 1,
+    explanation:
+      'Verified key: Approach–Approach Conflict arises when one person must choose between two desirable (positive) options that cannot both be taken simultaneously (not Intergroup Conflict).',
+    isPastExam: true,
+    pastExamSource: 'Midterm Part I #5',
+  },
+  {
+    id: 'q-past-mid-6',
+    moduleId: 3,
+    lessonId: 'm3-l3',
+    type: 'mcq',
+    topic: 'Bases of Interpersonal Power',
+    prompt:
+      'A company executive offers a promotion and financial bonus to an employee who agrees to support an unethical policy. Which source of interpersonal power is the executive leveraging?',
+    options: [
+      'Legitimate Power',
+      'Referent Power',
+      'Reward Power',
+      'Expert Power',
+    ],
+    correctIndex: 2,
+    explanation:
+      'Hellriegel & Slocum (2010) define Reward Power as influencing others by offering desirable incentives such as pay raises, bonuses, or promotions.',
+    isPastExam: true,
+    pastExamSource: 'Midterm Part I #6',
+  },
+  {
+    id: 'q-past-mid-7',
+    moduleId: 3,
+    lessonId: 'm3-l3',
+    type: 'mcq',
+    topic: 'Approach–Avoidance Dilemma',
+    prompt:
+      'A student wants to run for student council president to gain leadership experience, but fears the overwhelming workload will ruin their academic standing. This scenario represents:',
+    options: [
+      'Approach–Approach Intrapersonal Conflict',
+      'Approach–Avoidance Intrapersonal Conflict',
+      'Intragroup Structural Conflict',
+      'Avoidance–Avoidance Intrapersonal Conflict',
+    ],
+    correctIndex: 1,
+    explanation:
+      'Approach–Avoidance Intrapersonal Conflict occurs when a single option (running for president) carries both an appealing reward (experience) and a threatening drawback (academic strain).',
+    isPastExam: true,
+    pastExamSource: 'Midterm Part I #7',
+  },
+  {
+    id: 'q-past-mid-8',
+    moduleId: 1,
+    lessonId: 'm1-l1',
+    type: 'mcq',
+    topic: 'Scopes of Peace Education',
+    prompt:
+      'A nation state disarms its military forces, closes nuclear weapon facilities, and institutes school programs on anti-bullying. Which two branches of Peace Education are directly being applied?',
+    options: [
+      'Gender-Fair Education and Interfaith Education',
+      'Disarmament Education and Conflict Resolution Education',
+      'Global Education and Development Education',
+      'Environmental Education and Human Rights Education',
+    ],
+    correctIndex: 1,
+    explanation:
+      'Reducing weapons and nuclear arsenals reflects Disarmament Education, while school anti-bullying and peer peacemaking reflect Conflict Resolution Education.',
+    isPastExam: true,
+    pastExamSource: 'Midterm Part I #8',
+  },
+  {
+    id: 'q-past-mid-9',
+    moduleId: 3,
+    lessonId: 'm3-l4',
+    type: 'mcq',
+    topic: 'Sharp’s Mechanisms of Change',
+    prompt:
+      'During a factory strike, workers peacefully sit down on the assembly floor, blocking production until management agrees to renegotiate wage structures. Which mechanism of nonviolent change occurs if management is forced to yield because operations cannot continue?',
+    options: [
+      'Conversion',
+      'Accommodation',
+      'Nonviolent Coercion',
+      'Disintegration',
+    ],
+    correctIndex: 2,
+    explanation:
+      'In Gene Sharp’s (2005) four mechanisms, Nonviolent Coercion compels rulers or managers to yield against their will because nonviolent action removes their operational power.',
+    isPastExam: true,
+    pastExamSource: 'Midterm Part I #9',
+  },
+  {
+    id: 'q-past-mid-10',
+    moduleId: 3,
+    lessonId: 'm3-l4',
+    type: 'mcq',
+    topic: 'Bias Escalation Sequence',
+    prompt:
+      'A job recruiter holds the personal belief that older workers are slow, feels uncomfortable around them, and automatically rejects applicants over age 50. What sequence of concepts is demonstrated here?',
+    options: [
+      'Prejudice – Stereotype – Oppression',
+      'Stereotype – Prejudice – Discrimination',
+      'Discrimination – Oppression – Stereotype',
+      'Cultural Imperialism – Exploitation – Powerlessness',
+    ],
+    correctIndex: 1,
+    explanation:
+      'Generalizing that older workers are slow is a Stereotype (cognitive belief); feeling uncomfortable is Prejudice (attitude); rejecting applicants is Discrimination (harmful action).',
+    isPastExam: true,
+    pastExamSource: 'Midterm Part I #10',
+  },
+  {
+    id: 'q-past-mid-11',
+    moduleId: 1,
+    lessonId: 'm1-l1',
+    type: 'mcq',
+    topic: 'Interfaith Peace Education',
+    prompt:
+      'A peace advocate organizes an interfaith dialogue between Christian and Muslim youth to address historical biases and religious hate crimes in a region. Which scope of peace education does this activity fulfill?',
+    options: [
+      'Development Education',
+      'Interfaith Education',
+      'Global Education',
+      'Disarmament Education',
+    ],
+    correctIndex: 1,
+    explanation:
+      'Interfaith Education (Puett, 2005) cultivates dialogue, mutual respect, and cooperation across religious communities to counter prejudice and sectarian violence.',
+    isPastExam: true,
+    pastExamSource: 'Midterm Part I #11',
+  },
+  {
+    id: 'q-past-mid-12',
+    moduleId: 3,
+    lessonId: 'm3-l3',
+    type: 'mcq',
+    topic: 'Avoidance–Avoidance Dilemma',
+    prompt:
+      'A community leader faces two options: pay an exorbitant illegal extortion fee to gang leaders or risk having his family business vandalized. What form of intrapersonal conflict does this represent?',
+    options: [
+      'Approach–Approach Conflict',
+      'Approach–Avoidance Conflict',
+      'Avoidance–Avoidance Conflict',
+      'Referent–Coercive Conflict',
+    ],
+    correctIndex: 2,
+    explanation:
+      'Verified key: Choosing between two negative, unwanted threats (paying extortion vs. business destruction) is an Avoidance–Avoidance intrapersonal conflict ("Referent–Coercive" is not an intrapersonal type).',
+    isPastExam: true,
+    pastExamSource: 'Midterm Part I #12',
+  },
+  {
+    id: 'q-past-mid-13',
+    moduleId: 3,
+    lessonId: 'm3-l3',
+    type: 'mcq',
+    topic: 'Expert Power vs. Legitimate Power',
+    prompt:
+      'In a class project, a student who is a master programmer guides the team on software design, and the group defers to her judgment. What power dynamic is operating?',
+    options: [
+      'Legitimate Power',
+      'Expert Power',
+      'Coercive Power',
+      'Referent Power',
+    ],
+    correctIndex: 1,
+    explanation:
+      'Verified key: Deference to specialized skill and technical competence (master programmer) illustrates Expert Power, whereas Legitimate Power comes from holding a formal office or appointed title.',
+    isPastExam: true,
+    pastExamSource: 'Midterm Part I #13',
+  },
+  {
+    id: 'q-past-mid-14',
+    moduleId: 1,
+    lessonId: 'm1-l4',
+    type: 'mcq',
+    topic: 'Flower-Petal Model Branches',
+    prompt:
+      'A practitioner following the Flower-Petal Model of Peace Education designs a module on "Dismantling the Culture of War." Which unit activity best aligns with this branch?',
+    options: [
+      'Studying daily mindfulness and personal stress management routines.',
+      'Analyzing global arms trading, military budgets, and nonviolent strategies.',
+      'Planting trees to curb soil erosion and local environmental degradation.',
+      'Celebrating folk music, regional heritage, and culinary diversity.',
+    ],
+    correctIndex: 1,
+    explanation:
+      'The "Dismantling the Culture of War" petal (Cawagas & Toh, 2002) focuses directly on disarmament, military spending, nuclear/small arms reduction, and nonviolent alternatives to war.',
+    isPastExam: true,
+    pastExamSource: 'Midterm Part I #14',
+  },
+  {
+    id: 'q-past-mid-15',
+    moduleId: 3,
+    lessonId: 'm3-l1',
+    type: 'mcq',
+    topic: 'Perceptual & Emotional Dimensions',
+    prompt:
+      'A mediator notices that two negotiating groups agree on the facts, but one group feels deeply humiliated by how the other group communicated. Which perspective on conflict best explains this barrier?',
+    options: [
+      'Conflict is strictly an objective dispute over tangible physical resources.',
+      'Conflict involves perceptions, communication interactions, and feelings.',
+      'Conflict is an inevitable outcome of personal approach–avoidance loops.',
+      'Conflict cannot be resolved peacefully once direct violence is threatened.',
+    ],
+    correctIndex: 1,
+    explanation:
+      'Wall (1985), Conrad (1991), and Glasl (1994) highlight that conflict is shaped not just by material facts, but by differing perceptions, communication patterns, and wounded feelings.',
+    isPastExam: true,
+    pastExamSource: 'Midterm Part I #15',
+  },
+  {
+    id: 'q-past-mid-16',
+    moduleId: 3,
+    lessonId: 'm3-l4',
+    type: 'mcq',
+    topic: 'Young’s Face of Oppression',
+    prompt:
+      'A society forces minority cultures to abandon their native languages and adopt the dominant culture’s language in all schools and public offices. According to Iris Marion Young, this face of oppression is:',
+    options: [
+      'Exploitation',
+      'Powerlessness',
+      'Cultural Imperialism',
+      'Marginalization',
+    ],
+    correctIndex: 2,
+    explanation:
+      'Cultural Imperialism establishes the ruling class’s language, norms, and beliefs as the universal standard while erasing minority cultural identities.',
+    isPastExam: true,
+    pastExamSource: 'Midterm Part I #16',
+  },
+  {
+    id: 'q-past-mid-17',
+    moduleId: 2,
+    lessonId: 'm2-l5',
+    type: 'mcq',
+    topic: 'Levels of Jihad in Islam',
+    prompt:
+      'In Islamic peace theology, a Muslim engages in daily self-discipline, reducing personal anger, and avoiding corrupt gains. What level of Jihad is being practiced?',
+    options: [
+      'External Jihad against armed aggression',
+      'Structural Jihad of state governance',
+      'Inner Jihad (Jihad against the self)',
+      'Defensive Jihad of the physical sword',
+    ],
+    correctIndex: 2,
+    explanation:
+      'Subduing ego, anger, and greed within one’s own soul is Greater / Inner Jihad (Jihad An-Nafs), ranked higher than external defensive struggle.',
+    isPastExam: true,
+    pastExamSource: 'Midterm Part I #17',
+  },
+  {
+    id: 'q-past-mid-18',
+    moduleId: 2,
+    lessonId: 'm2-l6',
+    type: 'mcq',
+    topic: 'Shalom & Economic Justice',
+    prompt:
+      'A Christian peace scholar argues that true peace cannot exist if poor farmers are cheated out of their fair wage, even if no fighting occurs. Which concept of peace does this view mirror?',
+    options: [
+      'Negative Peace via Ceasefire',
+      'Hebrew concept of Shalom',
+      'Intrapersonal Avoidance',
+      'Coercive Harmonization',
+    ],
+    correctIndex: 1,
+    explanation:
+      'Verified key: Hebrew Shalom denotes holistic wholeness, well-being, health, and justice ("Justice and peace kiss," Ps 85:10)—meaning fair wages and dignity, not merely silent ceasefire or coercion.',
+    isPastExam: true,
+    pastExamSource: 'Midterm Part I #18',
+  },
+  {
+    id: 'q-past-mid-19',
+    moduleId: 2,
+    lessonId: 'm2-l7',
+    type: 'mcq',
+    topic: 'Taoist Governance',
+    prompt:
+      'A Taoist philosopher advises a ruler to reduce heavy taxes, avoid aggressive warfare, and allow citizens to live simply without forced state control. Which core Taoist concept guides this advice?',
+    options: [
+      'Jen (Benevolence)',
+      'Dharma (Moral Duty)',
+      'Wu-wei (Not forcing)',
+      'Ahimsa (Non-harming)',
+    ],
+    correctIndex: 2,
+    explanation:
+      'Lao Tzu’s principle of Wu-wei ("non-action" / unforced harmony with the Tao) inspires gentle governance: "The leader governs best who governs least."',
+    isPastExam: true,
+    pastExamSource: 'Midterm Part I #19',
+  },
+  {
+    id: 'q-past-mid-20',
+    moduleId: 2,
+    lessonId: 'm2-l7',
+    type: 'mcq',
+    topic: 'Jain Radical Non-Harming',
+    prompt:
+      'A practitioner of Jainism wears a cloth over their mouth and sweeps the ground before walking to avoid accidentally harming microscopic organisms or insects. Which primary virtue is being strictly observed?',
+    options: [
+      'Satya',
+      'Ahimsa',
+      'Asteya',
+      'Aparigraha',
+    ],
+    correctIndex: 1,
+    explanation:
+      'Ahimsa (absolute non-harming to every living jiva/soul) is Jainism’s supreme vow, motivating extreme daily precautions to avoid injuring even tiny insects.',
+    isPastExam: true,
+    pastExamSource: 'Midterm Part I #20',
+  },
+  {
+    id: 'q-past-mid-enum-1',
+    moduleId: 1,
+    lessonId: 'm1-l3',
+    type: 'mcq',
+    topic: 'Midterm Enumeration: 4 Components of Peace',
+    prompt:
+      'In Part II Enumeration of the Midterm Exam, which exact list names the FOUR Components of Peace taught in Module 1 Lesson 3?',
+    options: [
+      'Harmony with God, Self, Others (Kapwa), and Nature',
+      'Personal Faith, Civic Love, Legal Justice, and Humility',
+      'Negative Peace, Truce, Disarmament, and State Security',
+      'Spiritual Purity, Wealth, Dialogue, and National Pride',
+    ],
+    correctIndex: 0,
+    explanation:
+      'Verified key: Module 1 Lesson 3 establishes four interrelated components—Harmony with God (Sacred Source), Self, Others (Kapwa), and Nature (not abstract traits like "humility").',
+    isPastExam: true,
+    pastExamSource: 'Midterm Part II #21',
+  },
+  {
+    id: 'q-past-mid-enum-2',
+    moduleId: 3,
+    lessonId: 'm3-l2',
+    type: 'mcq',
+    topic: 'Midterm Enumeration: Benefits of Conflict',
+    prompt:
+      'In Sherrie Campbell’s framework (Midterm Exam Items 49–50), which pair identifies two authentic personal/relational benefits of constructive conflict?',
+    options: [
+      'Winning moral superiority and forcing silent obedience',
+      'Eliminating every disagreement and hiding unmet personal needs',
+      'Silencing unpopular views and avoiding all candid boundaries',
+      'Verbalizing needs and learning to listen and differentiate',
+    ],
+    correctIndex: 3,
+    explanation:
+      'Campbell’s 10 benefits of conflict include opening eyes to new ideas, verbalizing needs, teaching flexibility and listening, revealing patterns, practicing communication, setting limits, and differentiating ourselves.',
+    isPastExam: true,
+    pastExamSource: 'Midterm Part II #49–50',
+  },
+  {
+    id: 'q-past-mid-id-2',
+    moduleId: 1,
+    lessonId: 'm1-l2',
+    type: 'direct',
+    topic: 'Absence of Direct Violence',
+    prompt:
+      'Identify the state of peace defined strictly as the absence of direct, physical violence or war.',
+    acceptedAnswers: ['negative peace'],
+    canonicalAnswer: 'Negative Peace',
+    explanation:
+      'Verified key: Absence of direct physical violence or war is Negative Peace (not Positive Peace, which additionally removes structural and cultural injustice).',
+    isPastExam: true,
+    pastExamSource: 'Midterm Part III #2',
+  },
+  {
+    id: 'q-past-mid-id-3',
+    moduleId: 3,
+    lessonId: 'm3-l8',
+    type: 'direct',
+    topic: 'Systemic Social Harm',
+    prompt:
+      'Identify the harm built directly into social systems, laws, or institutions resulting in poverty, exclusion, and inequality.',
+    acceptedAnswers: ['structural violence', 'indirect violence', 'indirect/structural violence'],
+    canonicalAnswer: 'Structural violence',
+    explanation:
+      'Verified key: Built-in institutional harm restricting human needs is Structural (Indirect) Violence, synonymous with social injustice.',
+    isPastExam: true,
+    pastExamSource: 'Midterm Part III #3',
+  },
+  {
+    id: 'q-past-mid-id-4',
+    moduleId: 1,
+    lessonId: 'm1-l1',
+    type: 'direct',
+    topic: 'Post-1989 Children’s Rights Era',
+    prompt:
+      'Identify the historical milestone/era in peace education (post-1989) that emphasizes children’s rights to peace, protection, dignity, and nonviolence.',
+    acceptedAnswers: [
+      'un crc',
+      'crc',
+      '1989 un crc',
+      'convention on the rights of the child',
+      'un convention on the rights of the child',
+      'childrens rights era',
+      'children rights era',
+    ],
+    canonicalAnswer: '1989 UN CRC (Convention on the Rights of the Child)',
+    explanation:
+      'Ian Harris (2008) marks the post-1989 adoption of the UN Convention on the Rights of the Child (CRC) as anchoring child-centered rights to peace and protection.',
+    isPastExam: true,
+    pastExamSource: 'Midterm Part III #4',
+  },
+  {
+    id: 'q-past-mid-id-5',
+    moduleId: 1,
+    lessonId: 'm1-l1',
+    type: 'direct',
+    topic: 'Child-Centered Peace Educator',
+    prompt:
+      'Name the pioneering Italian physician and educator who developed child-centered learning environments conducive to peace.',
+    acceptedAnswers: ['maria montessori', 'montessori'],
+    canonicalAnswer: 'Maria Montessori',
+    explanation:
+      'Italian physician and educator Maria Montessori championed child-centered classrooms fostering inner respect, peace, and human solidarity.',
+    isPastExam: true,
+    pastExamSource: 'Midterm Part III #5',
+  },
+  {
+    id: 'q-past-mid-id-6',
+    moduleId: 3,
+    lessonId: 'm3-l3',
+    type: 'direct',
+    topic: 'Conflict Within One Person',
+    prompt:
+      'Identify the specific level of conflict occurring within a single individual.',
+    acceptedAnswers: ['intrapersonal conflict', 'intrapersonal'],
+    canonicalAnswer: 'Intrapersonal conflict',
+    explanation:
+      'Intrapersonal conflict occurs internally within an individual (Approach–Approach, Avoidance–Avoidance, Approach–Avoidance).',
+    isPastExam: true,
+    pastExamSource: 'Midterm Part III #6',
+  },
+  {
+    id: 'q-past-mid-id-7',
+    moduleId: 3,
+    lessonId: 'm3-l3',
+    type: 'direct',
+    topic: 'Positional Authority Power',
+    prompt:
+      'Identify the type of interpersonal power that relies on an individual’s official role, title, or formal authority.',
+    acceptedAnswers: ['legitimate power', 'legitimate'],
+    canonicalAnswer: 'Legitimate power',
+    explanation:
+      'Legitimate power stems from formal organizational rank, office, or institutional authority held by a leader.',
+    isPastExam: true,
+    pastExamSource: 'Midterm Part III #7',
+  },
+  {
+    id: 'q-past-mid-id-8',
+    moduleId: 2,
+    lessonId: 'm2-l1',
+    type: 'direct',
+    topic: 'Islam as Way of Life',
+    prompt:
+      'Identify the overarching Islamic Arabic term for "a complete way of life," guiding belief, conduct, and daily actions.',
+    acceptedAnswers: ['deen', 'din'],
+    canonicalAnswer: 'Deen',
+    explanation:
+      'Qur’an 3:19 describes Islam as a complete Deen—encompassing suzerainty, obedience, atonement, and a full rule of life.',
+    isPastExam: true,
+    pastExamSource: 'Midterm Part III #8 & Part IV #1',
+  },
+  {
+    id: 'q-past-mid-id-9',
+    moduleId: 2,
+    lessonId: 'm2-l6',
+    type: 'direct',
+    topic: 'Biblical Wholeness Term',
+    prompt:
+      'Identify the Hebrew term for peace denoting completeness, wholeness, health, justice, and right relationship.',
+    acceptedAnswers: ['shalom'],
+    canonicalAnswer: 'Shalom',
+    explanation:
+      'Hebrew Shalom expresses holistic well-being, health, healing, and just relationships rather than mere cessation of combat.',
+    isPastExam: true,
+    pastExamSource: 'Midterm Part III #9, IV #3 & Mod 2 Quiz 11D',
+  },
+  {
+    id: 'q-past-mid-id-11',
+    moduleId: 2,
+    lessonId: 'm2-l7',
+    type: 'direct',
+    topic: 'Buddhist Path Ending Suffering',
+    prompt:
+      'Identify the Buddhist framework consisting of eight ethical and mental practices designed to eliminate craving and end suffering.',
+    acceptedAnswers: ['eightfold path', 'the eightfold path', 'noble eightfold path', 'ashtangika marga', 'ashtangika-marga'],
+    canonicalAnswer: 'Eightfold Path',
+    explanation:
+      'The Fourth Noble Truth prescribes the Eightfold Path (ashtangika-marga: Right Views through Right Concentration) to uproot craving.',
+    isPastExam: true,
+    pastExamSource: 'Midterm Part III #11',
+  },
+  {
+    id: 'q-past-mid-id-12',
+    moduleId: 2,
+    lessonId: 'm2-l7',
+    type: 'direct',
+    topic: 'Hindu Moral & Cosmic Duty',
+    prompt:
+      'Identify the Hindu concept meaning moral duty, righteousness, and living in alignment with cosmic order.',
+    acceptedAnswers: ['dharma'],
+    canonicalAnswer: 'Dharma',
+    explanation:
+      'Verified key: Moral duty and cosmic righteousness in Hinduism is Dharma (not Ahimsa, which is Jain non-harming).',
+    isPastExam: true,
+    pastExamSource: 'Midterm Part III #12, IV #7 & Mod 2 Quiz 10A',
+  },
+  {
+    id: 'q-past-mid-id-14',
+    moduleId: 1,
+    lessonId: 'm1-l4',
+    type: 'direct',
+    topic: 'Six-Petal Peace Model',
+    prompt:
+      'Name the peace education model shaped like a plant whose branches include "Living in Harmony with the Earth" and "Cultivating Inner Peace."',
+    acceptedAnswers: ['flower-petal model', 'flower petal model', 'flower model', 'flower model of peace education', 'the flower model of peace education'],
+    canonicalAnswer: 'Flower-Petal Model (Cawagas & Toh)',
+    explanation:
+      'Virginia Cawagas & Swee-Hin Toh (2002) designed the six-petal Flower-Petal Model uniting inner peace, Earth care, justice, human rights, solidarity, and disarmament.',
+    isPastExam: true,
+    pastExamSource: 'Midterm Part III #14',
+  },
+  {
+    id: 'q-past-mid-id-15',
+    moduleId: 3,
+    lessonId: 'm3-l4',
+    type: 'direct',
+    topic: 'Nonviolent Heart-and-Mind Change',
+    prompt:
+      'Identify the nonviolent strategy mechanism where an opposing party completely changes its heart and mind, coming to agree morally with the activist’s viewpoint.',
+    acceptedAnswers: ['conversion'],
+    canonicalAnswer: 'Conversion',
+    explanation:
+      'Verified key: Sincere moral and emotional agreement by the opponent is Conversion (not Coercion, where the opponent yields unwillingly under pressure).',
+    isPastExam: true,
+    pastExamSource: 'Midterm Part III #15',
+  },
+  {
+    id: 'q-past-mid-m-2',
+    moduleId: 2,
+    lessonId: 'm2-l1',
+    type: 'direct',
+    topic: 'Inward Faith Root',
+    prompt:
+      'From the Midterm Matching section: What four-letter Islamic term denotes "firm faith as the root/seed of practice"?',
+    acceptedAnswers: ['iman', 'imaan'],
+    canonicalAnswer: 'Iman',
+    explanation:
+      'Iman (firm conviction in the Six Articles of Faith) functions as the inward seed nourishing the outward tree of Islam.',
+    isPastExam: true,
+    pastExamSource: 'Midterm Part IV #2',
+  },
+  {
+    id: 'q-past-mid-m-5',
+    moduleId: 2,
+    lessonId: 'm2-l7',
+    type: 'direct',
+    topic: 'Confucian Balance',
+    prompt:
+      'From the Midterm Matching section: What Confucian concept represents "balance away from extremes" (Chung-yung)?',
+    acceptedAnswers: ['the mean', 'mean', 'doctrine of the mean', 'chung-yung', 'chung yung'],
+    canonicalAnswer: 'The Mean (Chung-yung)',
+    explanation:
+      'Verified key: The Doctrine of the Mean (chung-yung, attributed to Tzu-hsu) guides equilibrium and harmony away from extremes.',
+    isPastExam: true,
+    pastExamSource: 'Midterm Part IV #5',
+  },
+  {
+    id: 'q-past-mid-m-8',
+    moduleId: 2,
+    lessonId: 'm2-l7',
+    type: 'direct',
+    topic: 'Consequence of Actions',
+    prompt:
+      'From the Midterm Matching & Mod 2 Quiz (7D): What five-letter Sanskrit term means the "results of one’s actions" carrying inevitable moral consequences?',
+    acceptedAnswers: ['karma'],
+    canonicalAnswer: 'Karma',
+    explanation:
+      'Verified key: Karma teaches moral cause and effect across lifetimes ("violence begets violence; love begets love").',
+    isPastExam: true,
+    pastExamSource: 'Midterm Part IV #8 & Mod 2 Quiz 7D',
+  },
+  {
+    id: 'q-past-mid-m-10',
+    moduleId: 2,
+    lessonId: 'm2-l7',
+    type: 'direct',
+    topic: 'Jain Non-Attachment Vow',
+    prompt:
+      'From the Midterm Matching section: Which Jain Primary Vow means "simple living without clinging to things" (non-grasping)?',
+    acceptedAnswers: ['aparigraha'],
+    canonicalAnswer: 'Aparigraha',
+    explanation:
+      'Verified key: Aparigraha (non-grasping / non-attachment) prevents greed and possessiveness alongside Ahimsa, Satya, Asteya, and Brahmacarya.',
+    isPastExam: true,
+    pastExamSource: 'Midterm Part IV #10',
+  },
+  {
+    id: 'q-past-m2q-3a',
+    moduleId: 2,
+    lessonId: 'm2-l7',
+    type: 'direct',
+    topic: 'Taoist Positive Cosmic Force',
+    prompt:
+      'From Module 2 Quiz Crossword (3 Across): What four-letter Taoist term represents the active, bright, firm positive cosmic force complementing Yin?',
+    acceptedAnswers: ['yang'],
+    canonicalAnswer: 'Yang',
+    explanation:
+      'In the Book of Changes cited by Taoism, Yang (active, light, assertive) balances Yin (receptive, dark, calm) in harmony with Tao.',
+    isPastExam: true,
+    pastExamSource: 'Mod 2 Quiz 3 Across',
+  },
+  {
+    id: 'q-past-m2q-3d',
+    moduleId: 2,
+    lessonId: 'm2-l7',
+    type: 'direct',
+    topic: 'Taoist Receptive Cosmic Force',
+    prompt:
+      'From Module 2 Quiz Crossword (3 Down): What three-letter Taoist term represents the receptive, yielding negative cosmic force complementing Yang?',
+    acceptedAnswers: ['yin'],
+    canonicalAnswer: 'Yin',
+    explanation:
+      'Yin (calm, yielding, dark, receptive) works together with Yang as complementary forces rather than hostile opposites.',
+    isPastExam: true,
+    pastExamSource: 'Mod 2 Quiz 3 Down',
+  },
+  {
+    id: 'q-past-m2q-5a',
+    moduleId: 2,
+    lessonId: 'm2-l1',
+    type: 'direct',
+    topic: 'Book Revealed to Musa',
+    prompt:
+      'From Module 2 Quiz Crossword (5 Across): What six-letter Arabic name denotes the revealed Book given to Prophet Musa Alayhi al-Salaam (Moses)?',
+    acceptedAnswers: ['tawrah', 'torah'],
+    canonicalAnswer: 'Tawrah',
+    explanation:
+      'Tawrah (Torah) is the first of the four major Kutub (Revealed Books) in Islamic belief, revealed to Prophet Musa.',
+    isPastExam: true,
+    pastExamSource: 'Mod 2 Quiz 5 Across',
+  },
+  {
+    id: 'q-past-m2q-8a',
+    moduleId: 2,
+    lessonId: 'm2-l7',
+    type: 'direct',
+    topic: 'Taoist Virtue',
+    prompt:
+      'From Module 2 Quiz Crossword (8 Across): In the teachings of Lao Tzu, what two-letter word means "virtue" (humility, gentleness, water-like softness)?',
+    acceptedAnswers: ['te'],
+    canonicalAnswer: 'Te',
+    explanation:
+      'In Taoism, Te denotes spontaneous moral virtue expressed through humility, sympathy, and quiet water-like softness.',
+    isPastExam: true,
+    pastExamSource: 'Mod 2 Quiz 8 Across',
+  },
+  {
+    id: 'q-past-m2q-13a',
+    moduleId: 2,
+    lessonId: 'm2-l7',
+    type: 'direct',
+    topic: 'Indian Epic of Rama',
+    prompt:
+      'From Module 2 Quiz Crossword (13 Across): What eight-letter title names the most famous Indian epic recounting Rama overcoming adharma?',
+    acceptedAnswers: ['ramayana'],
+    canonicalAnswer: 'Ramayana',
+    explanation:
+      'The Ramayana portrays Rama defeating adharma to uphold dharma, inspiring Mahatma Gandhi’s vision of Rama-rajya.',
+    isPastExam: true,
+    pastExamSource: 'Mod 2 Quiz 13 Across',
+  },
+  {
+    id: 'q-past-m2q-14a',
+    moduleId: 2,
+    lessonId: 'm2-l7',
+    type: 'direct',
+    topic: 'Taoist Way or Path',
+    prompt:
+      'From Module 2 Quiz Crossword (14 Across): In the teachings of Lao Tzu, what three-letter word means "the Way or Path" of Nature?',
+    acceptedAnswers: ['tao', 'dao'],
+    canonicalAnswer: 'Tao',
+    explanation:
+      'The Tao ("the Way") is ultimate reality and the spontaneous natural order with which human leadership ought to harmonize.',
+    isPastExam: true,
+    pastExamSource: 'Mod 2 Quiz 14 Across',
+  },
+  {
+    id: 'q-past-m2q-2d',
+    moduleId: 2,
+    lessonId: 'm2-l1',
+    type: 'direct',
+    topic: 'Final Islamic Revelation',
+    prompt:
+      'From Module 2 Quiz Crossword (2 Down): Name the final Revealed Book given to Prophet Muhammad Sallallahu Alaihi Wasallam over 23 years.',
+    acceptedAnswers: ['quran', "qur'an", 'qur’an', 'koran'],
+    canonicalAnswer: 'Qur’an',
+    explanation:
+      'The Qur’an was transmitted via Angel Jibreel over 23 years to Prophet Muhammad as the final, preserved Kutub.',
+    isPastExam: true,
+    pastExamSource: 'Mod 2 Quiz 2 Down',
+  },
+  {
+    id: 'q-past-m2q-4d',
+    moduleId: 2,
+    lessonId: 'm2-l7',
+    type: 'direct',
+    topic: 'Cycle of Rebirth',
+    prompt:
+      'From Module 2 Quiz Crossword (4 Down): What seven-letter Sanskrit term means the endless cycle of life, rebirth, and suffering?',
+    acceptedAnswers: ['samsara'],
+    canonicalAnswer: 'Samsara',
+    explanation:
+      'Samsara is the repeating cycle of birth, death, and suffering from which Buddhism seeks liberation in Nirvana.',
+    isPastExam: true,
+    pastExamSource: 'Mod 2 Quiz 4 Down',
+  },
+  {
+    id: 'q-past-m2q-6d',
+    moduleId: 2,
+    lessonId: 'm2-l7',
+    type: 'direct',
+    topic: 'Earliest Hindu Scriptures',
+    prompt:
+      'From Module 2 Quiz Crossword (6 Down): What collective title names the earliest religious literature in India (Rig, Sama, Yajur, and Atharva)?',
+    acceptedAnswers: ['veda', 'vedas'],
+    canonicalAnswer: 'Veda / Vedas',
+    explanation:
+      'The four Vedas (Samhitas) represent India’s earliest sacred shruti literature.',
+    isPastExam: true,
+    pastExamSource: 'Mod 2 Quiz 6 Down',
+  },
+  {
+    id: 'q-past-m2q-9d',
+    moduleId: 2,
+    lessonId: 'm2-l1',
+    type: 'direct',
+    topic: 'Book Revealed to ‘Isa',
+    prompt:
+      'From Module 2 Quiz Crossword (9 Down): What five-letter Arabic name denotes the revealed Book given to Prophet ‘Isa Alayhi al-Salaam (Jesus)?',
+    acceptedAnswers: ['injil', 'ingeel'],
+    canonicalAnswer: 'Injil',
+    explanation:
+      'Injil (Gospel) is the third major Kutub revealed to Prophet ‘Isa in Islamic faith.',
+    isPastExam: true,
+    pastExamSource: 'Mod 2 Quiz 9 Down',
+  },
+  {
+    id: 'q-past-m2q-12d',
+    moduleId: 2,
+    lessonId: 'm2-l1',
+    type: 'direct',
+    topic: 'Book Revealed to Dawud',
+    prompt:
+      'From Module 2 Quiz Crossword (12 Down): What five-letter Arabic name denotes the revealed Book given to Prophet Dawud Alayhi al-Salaam (David)?',
+    acceptedAnswers: ['zabur', 'zaboor'],
+    canonicalAnswer: 'Zabur',
+    explanation:
+      'Verified key: Although "Psalms" is the English translation, the Islamic Arabic name required in the crossword (5 letters, intersecting Ramayana) is Zabur.',
+    isPastExam: true,
+    pastExamSource: 'Mod 2 Quiz 12 Down',
+  },
+  {
+    id: 'q-past-m2q-bonus',
+    moduleId: 2,
+    lessonId: 'm2-l7',
+    type: 'direct',
+    topic: 'Historical Founder of Buddhism',
+    prompt:
+      'From Module 2 Quiz Bonus (3 pts): What is the real historical personal name of the Buddha (560–480 B.C., born into the Shakya warrior clan)?',
+    acceptedAnswers: ['siddhartha gautama', 'siddhartha', 'gautama siddhartha'],
+    canonicalAnswer: 'Siddhartha Gautama',
+    explanation:
+      'Verified key: "Buddha" is a title meaning "Awakened One"; his real personal name was Siddhartha Gautama.',
+    isPastExam: true,
+    pastExamSource: 'Mod 2 Quiz Bonus',
+  },
+
+  // =========================================================================
+  // EXPANSION BATCH: ISLAM DETAILS (5 DAILY SALAH PRAYERS, ANGELS, PILLARS & PEACE)
+  // =========================================================================
+  {
+    id: 'q-m2-31',
+    moduleId: 2,
+    lessonId: 'm2-l1',
+    type: 'mcq',
+    topic: 'Five Daily Prayers in Salah',
+    prompt:
+      'Which sequence correctly lists the FIVE obligatory daily prayers in Salah (As-Salawat al-Khams) in chronological order from dawn to night along with their total daily Fard Raka’at?',
+    options: [
+      'Fajr, Dhuhr, Asr, Maghrib, Isha — 17 obligatory Raka’at daily',
+      'Suhoor, Fajr, Jumu’ah, Iftar, Tahajjud — 12 obligatory Raka’at daily',
+      'Fajr, Asr, Dhuhr, Isha, Maghrib — 20 obligatory Raka’at daily',
+      'Wudu, Dhuhr, Asr, Maghrib, Tarawih — 15 obligatory Raka’at daily',
+    ],
+    correctIndex: 0,
+    explanation:
+      'The five daily prayers flow chronologically: Fajr (dawn, 2 Raka’at), Dhuhr (noon, 4), Asr (late afternoon, 4), Maghrib (sunset, 3), and Isha (night, 4), totaling 17 obligatory daily units.',
+  },
+  {
+    id: 'q-m2-32',
+    moduleId: 2,
+    lessonId: 'm2-l1',
+    type: 'mcq',
+    topic: 'Salah Worship Prerequisites & Jumu’ah',
+    prompt:
+      'How do Wudu, Qiblah, and Friday Jumu’ah function within Islamic Salah practice?',
+    options: [
+      'Wudu faces Makkah; Qiblah is weekly alms; Jumu’ah replaces Fajr prayer',
+      'Wudu is sunrise fasting; Qiblah is sermon text; Jumu’ah cancels Asr',
+      'Wudu washes before Iftar; Qiblah ends Hajj; Jumu’ah follows Eid al-Adha',
+      'Wudu purifies physically; Qiblah faces Ka’bah; Jumu’ah replaces Friday Dhuhr',
+    ],
+    correctIndex: 3,
+    explanation:
+      'Muslims perform Wudu (ritual washing) before praying toward the Qiblah (direction of the Ka’bah in Makkah), and on Fridays gather for congregational Jumu’ah (2 Raka’at + Khutbah) in place of Dhuhr.',
+  },
+  {
+    id: 'q-m2-33',
+    moduleId: 2,
+    lessonId: 'm2-l1',
+    type: 'mcq',
+    topic: 'Duties of Named Angels',
+    prompt:
+      'Under the second Article of Iman, which pairing accurately matches four named angels with their specific responsibilities?',
+    options: [
+      'Jibreel: revelation · Mikaael: rain · Israfeel: trumpet · Izraeel: death',
+      'Jibreel: Hellfire · Mikaael: graves · Israfeel: rain · Izraeel: Paradise',
+      'Raqiib: trumpet · Maalik: revelation · Ridhwaan: death · Nakir: sustenance',
+      'Mikaael: Paradise · Jibreel: graves · Atheed: trumpet · Maalik: revelation',
+    ],
+    correctIndex: 0,
+    explanation:
+      'Jibreel delivers divine revelation, Mikaael oversees rain and sustenance, Israfeel blows the Trumpet for Qiyamah, and Izraeel (Malak al-Mawt) collects souls at death; Raqiib/Atheed record deeds, Munkar/Nakir question in the grave, and Ridhwaan/Maalik guard Jannah/Nar.',
+  },
+  {
+    id: 'q-m2-34',
+    moduleId: 2,
+    lessonId: 'm2-l1',
+    type: 'mcq',
+    topic: 'Zakah Rate, Sawm & Hajj Rites',
+    prompt:
+      'Which statement accurately connects specific practices across Zakah, Sawm (Ramadhan), and Hajj?',
+    options: [
+      'Zakah taxes 10% weekly; Sawm closes on Eid al-Adha; Hajj occurs in Ramadhan',
+      'Zakah pays 5% monthly; Sawm starts at Iftar; Hajj orbits seven mosques',
+      'Zakah exempts trade wealth; Sawm skips Laylatul Qadr; Hajj bans Ihram clothes',
+      'Zakah levies 2.5% yearly; Sawm ends in Eid al-Fitr; Hajj gathers at Arafat',
+    ],
+    correctIndex: 3,
+    explanation:
+      'Zakah levies 2.5% annually above Nisaab across 8 Qur’anic categories (9:60); Ramadhan fasting honors Laylatul Qadr and concludes with Eid al-Fitr; and Hajj (Dhul-Hijjah) features Ihram garments, 7 Tawaf circuits, Arafat vigil, and Eid al-Adha.',
+  },
+  {
+    id: 'q-m2-35',
+    moduleId: 2,
+    lessonId: 'm2-l2',
+    type: 'mcq',
+    topic: 'Madinah Charter & Hudaybiyyah',
+    prompt:
+      'How do the Constitution of Madinah (622 CE) and Treaty of Hudaybiyyah (628 CE) exemplify prophetic Islamic peacebuilding?',
+    options: [
+      'Both documents imposed forced conversion on minority tribes before truces',
+      'Both rejected non-Muslim residents from public courts and civic safety',
+      'Both prioritized temporary military surprise attacks over written law',
+      'Madinah guaranteed multi-faith rights; Hudaybiyyah chose a 10-year truce',
+    ],
+    correctIndex: 3,
+    explanation:
+      'Sahifat al-Madinah (622 CE) established pluralistic civic justice and religious freedom for Jews and Muslims alike, while the 628 CE Treaty of Hudaybiyyah accepted diplomatic concessions to secure a 10-year peace truce.',
+  },
+  {
+    id: 'q-da-m2-23',
+    moduleId: 2,
+    lessonId: 'm2-l1',
+    type: 'direct',
+    topic: 'Dawn Prayer in Salah',
+    prompt:
+      'Among the five daily prayers in Salah, which four-letter prayer consists of 2 obligatory Raka’at performed from true dawn until just before sunrise?',
+    acceptedAnswers: ['fajr'],
+    canonicalAnswer: 'Fajr',
+    explanation:
+      'Fajr (2 Raka’at at dawn) opens the five daily Salah prayers (followed by Dhuhr, Asr, Maghrib, and Isha).',
+  },
+  {
+    id: 'q-da-m2-24',
+    moduleId: 2,
+    lessonId: 'm2-l1',
+    type: 'direct',
+    topic: 'Sunset Prayer in Salah',
+    prompt:
+      'Which 3-Raka’at daily prayer in Salah is offered immediately after sunset—also marking the daily moment of breaking the Ramadhan fast (Iftar)?',
+    acceptedAnswers: ['maghrib'],
+    canonicalAnswer: 'Maghrib',
+    explanation:
+      'Maghrib (3 obligatory Raka’at) is performed right after sunset and signals the evening Iftar during Ramadhan.',
+  },
+  {
+    id: 'q-da-m2-25',
+    moduleId: 2,
+    lessonId: 'm2-l1',
+    type: 'direct',
+    topic: 'Prayer Ablution',
+    prompt:
+      'What four-letter Arabic term names the ritual washing (ablution) of hands, face, arms, head, and feet performed before Salah?',
+    acceptedAnswers: ['wudu', 'wudhu'],
+    canonicalAnswer: 'Wudu',
+    explanation:
+      'Wudu symbolizes outward and inward purification before standing calmly before Allah in Salah.',
+  },
+  {
+    id: 'q-da-m2-26',
+    moduleId: 2,
+    lessonId: 'm2-l1',
+    type: 'direct',
+    topic: 'Unified Prayer Direction',
+    prompt:
+      'What six-letter Arabic term denotes the single shared direction toward the Ka’bah in Makkah that Muslims worldwide face during Salah?',
+    acceptedAnswers: ['qiblah', 'qibla'],
+    canonicalAnswer: 'Qiblah',
+    explanation:
+      'Facing the Qiblah toward the Ka’bah unifies worshippers across every continent in physical and spiritual focus.',
+  },
+  {
+    id: 'q-da-m2-27',
+    moduleId: 2,
+    lessonId: 'm2-l1',
+    type: 'direct',
+    topic: 'Night of Power',
+    prompt:
+      'Mentioned in Surah Al-Qadr (Qur’an 97:1-5) as "Peace until the rising of the dawn," what two-word Arabic phrase names the sacred Ramadhan night when Qur’anic revelation began?',
+    acceptedAnswers: ['laylatul qadr', 'laylat al-qadr', 'laylat al qadr', 'night of power'],
+    canonicalAnswer: 'Laylatul Qadr',
+    explanation:
+      'Laylatul Qadr ("Night of Power/Decree," Qur’an 97:1-5) celebrates the beginning of Qur’anic revelation during the last nights of Ramadhan.',
   },
 ];
 

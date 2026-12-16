@@ -379,6 +379,126 @@ export const ESSAY_PROMPTS: EssayPrompt[] = [
     modelAnswer:
       'Across humanity’s spiritual heritage, peace rests on overarching ethical "Universals": the Golden Rule and non-maleficence ("Do no harm"). In Christianity, Hebrew Shalom signifies wholeness and healing (Isaiah 2:4), lived through Jesus’ three approaches identified by Castro & Galace (2008): rejecting violence (Matthew 26:51-52), practicing love and reconciliation over retaliation (Matthew 5:43-44), and taking surprising transforming initiatives (Matthew 5:39-41). Major Eastern philosophies deepen this inward discipline—Confucian jen (humaneness) and chung-yung (harmony), Taoist wu-wei (effortless harmony like water), Buddhist liberation from craving through the Eightfold Path, Hindu dharma and karma, and Jainism’s radical vow of ahimsa (nonharming) that inspired Mahatma Gandhi.\n\nFollowing R. Scott Appleby’s (2000) distinction between substantive doctrine and functional ethics, peacebuilders discover powerful convergence across Islam, Christianity, and Indigenous Peoples (Lumads): Islamic peace progresses from inner conscience to world justice; Christian scriptures establish righteousness and joy (Romans 14:17); and Lumads revere land as God’s gift shared with spirits while demanding tangible restorative repair ("If you break something, you repair it"). United by the Nine Common Universal Values—including Compassion, Openness, Gratitude, Interdependence, Empathy, and Love across its five Greek expressions (storge, philia, eros, xenia, and agape)—diverse faith communities can overcome prejudice and build lasting social harmony.',
   },
+  {
+    id: 'essay-m2-past-1',
+    moduleId: 2,
+    title: 'Past Quiz (Mod 2 Part II): Hinduism vs. Jainism',
+    prompt:
+      'Identify and explain the core differences between Hinduism and Jainism regarding Vedic scripture, the concept of God/soul, and the practice of Dharma and Ahimsa.',
+    targetWords: 170,
+    rubric: [
+      {
+        id: 'r1',
+        label: 'Contrasts Vedic Authority (Astika vs. Nastika)',
+        maxPoints: 5,
+        description: 'Notes Hinduism accepts the shruti Vedas & Upanishads, while Jainism is nastika (rejects Vedic authority).',
+      },
+      {
+        id: 'r2',
+        label: 'Contrasts Core Focus (Dharma vs. Radical Ahimsa)',
+        maxPoints: 5,
+        description: 'Explains Hindu cosmic/social duty (Dharma) & Karma vs. Jainism’s absolute non-harming (Ahimsa) toward every soul (jiva).',
+      },
+      {
+        id: 'r3',
+        label: 'Notes Three Jewels, Five Vows & Practice',
+        maxPoints: 5,
+        description: 'Mentions Mahavira, strict vegetarianism, sweeping/mouth cloth precautions, and sallekhana.',
+      },
+    ],
+    modelAnswer:
+      'Although both Hinduism and Jainism originated in ancient India and share concepts of karma, rebirth (samsara), and liberation, they differ sharply in scripture, metaphysics, and moral strictness. First, Hinduism honors the four Vedas (Rig, Sama, Yajur, Atharva) as revealed shruti authority alongside the Upanishads, whereas Jainism—championed by Mahavira—is classified as a nastika tradition because it rejects the divine authority of the Vedas and caste hierarchy.\n\nSecond, while Hinduism emphasizes fulfilling dharma (social and cosmic duty, illustrated in the Ramayana) alongside devotional union with supreme divinity, Jainism views every living soul (jiva)—even microscopic insects—as sacred and uncreated without relying on a supreme creator deity. Consequently, Jainism elevates ahimsa (absolute non-harming in thought, word, and action) as its supreme vow, practiced through strict vegetarianism, wearing mouth cloths or sweeping paths to protect tiny organisms, and aparigraha (non-attachment).',
+  },
+  {
+    id: 'essay-m2-past-2',
+    moduleId: 2,
+    title: 'Past Quiz (Mod 2 Part II): Western vs. Eastern Concept of Peace',
+    prompt:
+      'Identify the key differences between the classical Western concept of peace and Eastern philosophical concepts of peace.',
+    targetWords: 170,
+    rubric: [
+      {
+        id: 'r1',
+        label: 'Defines Classical Western View (Pax / Grotius)',
+        maxPoints: 5,
+        description: 'Highlights external legal treaties, political order, and absence of war (Negative Peace) prior to structural critique.',
+      },
+      {
+        id: 'r2',
+        label: 'Explains Eastern Inner & Cosmic Harmony',
+        maxPoints: 5,
+        description: 'Synthesizes Taoist wu-wei/Yin-Yang, Confucian jen/Mean, Buddhist release from craving, and Hindu/Jain dharma & ahimsa.',
+      },
+      {
+        id: 'r3',
+        label: 'Synthesizes Complementarity',
+        maxPoints: 5,
+        description: 'Shows how external justice/rights and internal self-mastery complement Positive Peace.',
+      },
+    ],
+    modelAnswer:
+      'Historically, the classical Western view—traced from Roman pax and Hugo Grotius (1625)—conceived peace primarily externally and politically as the absence of declared war secured through treaties, laws, and institutional stability (what Galtung later critiqued as Negative Peace). Even as modern Western peace studies expanded into Positive Peace and human rights, institutional justice and external social structures remained central.\n\nBy contrast, Eastern spiritual traditions root outer social peace deeply in inner transformation, relational virtue, and cosmic harmony. Confucianism builds social order through jen (humaneness) and moral equilibrium (chung-yung) rather than harsh state force; Taoism urges leaders to practice wu-wei (effortless harmony with nature); Buddhism extinguishes selfish craving (trishna) via the Eightfold Path; and Hinduism and Jainism ground peace in dharma and radical non-harming (ahimsa). Together, Western structural justice and Eastern inner harmony create whole, sustainable peace.',
+  },
+  {
+    id: 'essay-m2-past-3',
+    moduleId: 2,
+    title: 'Past Quiz (Mod 2 Part II): Why Greater Jihad Ranks Above Lesser Jihad',
+    prompt:
+      'Why is Greater Jihad (Jihad An-Nafs) considered more important than Lesser Jihad (Jihad al-Qital) in Islam?',
+    targetWords: 170,
+    rubric: [
+      {
+        id: 'r1',
+        label: 'Defines Greater Jihad Accurately',
+        maxPoints: 5,
+        description: 'Identifies continuous lifelong moral struggle against ego, greed, anger, and temptation (heart, tongue, wealth, hand).',
+      },
+      {
+        id: 'r2',
+        label: 'Contrasts With Lesser Defensive Qital',
+        maxPoints: 5,
+        description: 'Shows Qital is an exceptional last-resort defense protecting civilians, monks, and crops—never "holy war."',
+      },
+      {
+        id: 'r3',
+        label: 'Explains Moral Priority',
+        maxPoints: 5,
+        description: 'Demonstrates that without mastering the inner ego first, outward fighting easily turns corrupt or oppressive.',
+      },
+    ],
+    modelAnswer:
+      'In Islamic peace theology, Jihad literally means moral "striving" in God’s way (Qur’an 29:6)—never "holy war"—and Potre Dirampaten Diampuan’s framework distinguishes Greater Jihad from Lesser Jihad to show why inner transformation takes precedence. Greater Jihad (Jihad An-Nafs) is the continuous, lifelong struggle every believer wages against inner ego, greed, anger, pride, and hypocrisy using Ibn Qayyim’s four instruments: heart, tongue, wealth, and hand.\n\nLesser Jihad (Jihad al-Qital), by contrast, is strictly a last-resort defensive measure authorized only against overt tyranny or aggression (Qur’an 22:39-41), bound by strict bans against religious compulsion (2:256) and harming civilians, monks, or crops. Greater Jihad ranks higher because inner self-mastery must come first: a person who has not conquered hatred or greed inside their own heart cannot wield power justly, whereas purified individuals build lasting peace in family and society.',
+  },
+  {
+    id: 'essay-m2-past-4',
+    moduleId: 2,
+    title: 'Past Quiz (Mod 2 Part II): One-Word Essence of World Religions',
+    prompt:
+      'It is said that the teachings of the greatest religions can be reduced to one word. What is it, and why?',
+    targetWords: 160,
+    rubric: [
+      {
+        id: 'r1',
+        label: 'Names a Core Universal Term (Love / Peace / Compassion)',
+        maxPoints: 5,
+        description: 'Identifies Love (or Peace/Compassion/Non-harming) clearly as the unifying thread.',
+      },
+      {
+        id: 'r2',
+        label: 'Connects Multiple Traditions',
+        maxPoints: 5,
+        description: 'Cites Islam (Salam/mercy), Christianity (Agape/Shalom), Confucianism (Jen), Buddhism (compassion), and Jainism (Ahimsa).',
+      },
+      {
+        id: 'r3',
+        label: 'Ties to the Golden Rule & Non-Maleficence',
+        maxPoints: 5,
+        description: 'Explains how that single word sums up the Golden Rule ("Do no harm") across faiths.',
+      },
+    ],
+    modelAnswer:
+      'Across humanity’s great spiritual traditions, the unifying word is LOVE (closely intertwined with PEACE and COMPASSION). As Module 2 highlights via Rick Warren’s insight ("Life is all about love") and Castro & Galace’s Nine Universal Values, every major religion converges on two shared Universals: the Golden Rule and non-maleficence ("Do no harm").\n\nIn Christianity, Jesus sums up the law in loving God and loving neighbors—even enemies (Agape) toward Shalom. In Islam, faith begins in Salam (peace) and calls believers to feed neighbors and answer provocation with "Peace!" Confucianism centers on jen (active benevolence), Buddhism dismantles selfish craving with compassion, Taoism mirrors the gentle care of water, and Jainism vows radical ahimsa (love that refuses to harm any living soul). Reduced to Love, religion stops dividing humanity and empowers people to honor each other’s dignity.',
+  },
 ];
 
 export const GLOSSARY_TERMS: GlossaryTerm[] = [
@@ -1119,6 +1239,54 @@ export const GLOSSARY_TERMS: GlossaryTerm[] = [
     lessonId: 'm2-l9',
     category: 'Universal Ethics',
     definition: 'Love (Storge, Philia, Eros, Xenia, Agape), Compassion, Openness/Tolerance, Harmony, Gratitude, Interdependence, Empathy, Caring & Sharing, and Spirituality (Castro & Galace, 2010; OED).',
+  },
+  {
+    id: 'g-92',
+    term: 'Five Daily Prayers in Salah (Fajr, Dhuhr, Asr, Maghrib, Isha)',
+    moduleId: 2,
+    lessonId: 'm2-l1',
+    category: 'Islamic Worship',
+    definition: 'Five obligatory daily prayers totaling 17 Fard Raka’at: Fajr (dawn, 2), Dhuhr (noon, 4—replaced Fridays by Jumu’ah), Asr (afternoon, 4), Maghrib (sunset, 3), and Isha (night, 4).',
+  },
+  {
+    id: 'g-93',
+    term: 'Wudu, Qiblah, Masjid & Sujood',
+    moduleId: 2,
+    lessonId: 'm2-l1',
+    category: 'Islamic Worship',
+    definition: 'Wudu is ritual ablution prior to Salah; Qiblah is the unified prayer direction toward the Ka’bah in Makkah; Masjid means "place of prostration"; and Sujood is physical prostration expressing humility before Allah.',
+  },
+  {
+    id: 'g-94',
+    term: 'Zakah (2.5% & Eight Recipients, Qur’an 9:60)',
+    moduleId: 2,
+    lessonId: 'm2-l1',
+    category: 'Islamic Foundations',
+    definition: 'Annual 2.5% purification due on wealth held for a lunar year (Hawl) above Nisaab, distributed to 8 Qur’anic categories (poor, needy, collectors, hearts, captives, debtors, God’s cause, travelers), curing plutolatry.',
+  },
+  {
+    id: 'g-95',
+    term: 'Sawm, Laylatul Qadr & Hajj Rites (Ihram, Tawaf, Arafat)',
+    moduleId: 2,
+    lessonId: 'm2-l1',
+    category: 'Islamic Foundations',
+    definition: 'Ramadhan fasting (Suhoor to Iftar) honors Laylatul Qadr (97:1-5) and ends in Eid al-Fitr; Hajj in Dhul-Hijjah unites pilgrims in seamless white Ihram, 7 Ka’bah Tawaf circuits, Wuquf at Arafat, and Eid al-Adha.',
+  },
+  {
+    id: 'g-96',
+    term: 'Ulul Azmi & Named Angels’ Duties',
+    moduleId: 2,
+    lessonId: 'm2-l1',
+    category: 'Articles of Iman',
+    definition: 'Five Steadfast Messengers (Nuh, Ibrahim, Musa, ‘Isa, Muhammad); key angel roles include Jibreel (revelation), Mikaael (rain/sustenance), Israfeel (trumpet), Izraeel (death), Raqiib/Atheed (deeds), and Munkar/Nakir (grave).',
+  },
+  {
+    id: 'g-97',
+    term: 'Constitution of Madinah & Treaty of Hudaybiyyah',
+    moduleId: 2,
+    lessonId: 'm2-l2',
+    category: 'Islamic Peacemaking',
+    definition: '622 CE Madinah Charter guaranteeing multi-faith civic equality and religious freedom, paired with the 628 CE Treaty of Hudaybiyyah where Prophet Muhammad chose peaceful compromise for a 10-year truce.',
   },
 ];
 

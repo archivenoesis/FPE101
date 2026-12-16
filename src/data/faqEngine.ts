@@ -97,6 +97,16 @@ export const FPE_FAQS: FaqEntry[] = [
     examTip: 'Al-Qadar does NOT teach fatalism—humans retain free choice and moral responsibility.',
   },
   {
+    id: 'faq-m2-five-prayers-salah',
+    moduleId: 2,
+    lessonId: 'm2-l1',
+    question: 'What are the 5 daily prayers in Salah, their Raka’at, Wudu, Qiblah, and details of Zakah, Sawm, Hajj, and Angels?',
+    keywords: ['five prayers', '5 prayers', 'salah', 'fajr', 'dhuhr', 'zuhr', 'asr', 'maghrib', 'isha', 'wudu', 'qiblah', 'jumuah', 'rakaat', 'ulul azmi', 'jibreel', 'hudaybiyyah', 'madinah'],
+    answer:
+      'The **Five Daily Prayers in Salah** (totaling **17 obligatory Fard Raka’at**) anchor the day in peace after **Wudu** (ablution) facing the **Qiblah** (Ka’bah in Makkah):\n- **1. Fajr (Dawn):** 2 Raka’at before sunrise.\n- **2. Dhuhr / Zuhr (Noon):** 4 Raka’at after sun zenith (replaced on Fridays by congregational **Jumu’ah**: 2 Raka’at + *Khutbah*).\n- **3. Asr (Afternoon):** 4 Raka’at before sunset.\n- **4. Maghrib (Sunset):** 3 Raka’at just after sunset (time of *Iftar*).\n- **5. Isha (Night):** 4 Raka’at after twilight fades.\n- **Expanded Pillars & Iman:** **Zakah** is 2.5% above *Nisaab* across 8 categories (9:60); **Sawm** in Ramadhan runs *Suhoor*–*Iftar* honoring *Laylatul Qadr* (97:1-5) and ends in *Eid al-Fitr*; **Hajj** features *Ihram*, *Tawaf*, *Arafat*, and *Eid al-Adha*; **10 Angels** (Jibreel, Mikaael, Israfeel, Izraeel, Ridhwaan, Maalik, Raqiib/Atheed, Munkar/Nakir); **5 Ulul Azmi** (Nuh, Ibrahim, Musa, ‘Isa, Muhammad); plus the **Constitution of Madinah (622 CE)** and **Treaty of Hudaybiyyah (628 CE)**.',
+    examTip: 'Chronological 5 prayers & Raka’at: Fajr (2), Dhuhr (4), Asr (4), Maghrib (3), Isha (4) = 17 total.',
+  },
+  {
     id: 'faq-m2-islam-peace-sources',
     moduleId: 2,
     lessonId: 'm2-l2',
