@@ -603,12 +603,12 @@ export const MODULE_2_LESSONS: Lesson[] = [
       {
         heading: 'Hinduism & Jainism: Dharma, Karma, and Radical Ahimsa (pp. 99–103)',
         paragraphs: [
-          'Hinduism grounds cosmic and social peace in ancient scriptures called the Vedas (Rig, Sama, Yajur, and Atharva Samhitas)—honored as shruti ("that which was heard")—alongside philosophical Upanishads ("to sit near"). Amid four goals/concepts (samsara, artha, kama, and dharma), peace centers on dharma (righteous duty upholding cosmic order, dramatized by Rama defeating adharma in the Ramayana and idealized in Mahatma Gandhi’s vision of Rama-rajya) and karma, the ethical law of cause and effect across lifetimes: "violence begets violence; love begets love."',
-          'Jainism—classified as a nastika school because it rejected divine Vedic authority—was championed in the 6th century B.C. by Mahavira. Viewing each soul (jiva) as sacred and bound by karmic matter, liberation comes through 14 progressive stages and the "Three Jewels" (right knowledge, faith, and pure conduct). Five primary vows guide daily life: (1) ahimsa (nonharming—the supreme virtue prohibiting physical or intentional injury to any living creature), (2) satya (truthful, non-hurtful speech), (3) asteya (nonstealing), (4) brahmacarya (sexual purity), and (5) aparigraha (nongrasping/detachment). Practiced through strict vegetarianism (eschewing meat and eggs) and ritual fasting to death (sallekhana), Jain ahimsa directly shaped Gandhi’s nonviolent satyagraha movement.',
+          'Hinduism—an astika (orthodox) tradition accepting the authority of ancient scriptures called the Vedas (Rig, Sama, Yajur, and Atharva Samhitas)—honors those texts as shruti ("that which was heard") alongside philosophical Upanishads ("to sit near"). Amid four goals/concepts (samsara, artha, kama, and dharma), peace centers on dharma (moral and religious duty upholding cosmic and social order, dramatized by Rama defeating adharma in the Ramayana—the most famous epic in India—and idealized in Mahatma Gandhi’s vision of Rama-rajya) and karma, the ethical law of inescapable cause and effect across lifetimes: "violence begets violence; love begets love."',
+          'Jainism—classified as a nastika school because it rejects Vedic scriptural authority, caste hierarchy, and a supreme creator deity—was championed in the 6th century B.C. by Mahavira. Viewing every individual soul (jiva)—down to microscopic insects and plants—as sacred and bound by karmic matter, liberation comes through 14 progressive stages and the "Three Jewels" (right knowledge, faith, and pure conduct). Five primary vows guide daily life: (1) ahimsa (nonharming—the supreme virtue prohibiting physical or intentional injury to any living creature), (2) satya (truthful, non-hurtful speech), (3) asteya (nonstealing), (4) brahmacarya (sexual purity), and (5) aparigraha (nongrasping/detachment). Practiced through strict vegetarianism (eschewing meat and eggs), wearing a mouth cloth to avoid accidentally inhaling tiny organisms, gently sweeping the path before walking so unseen insects are not crushed, and ritual fasting to death (sallekhana), Jain ahimsa directly shaped Gandhi’s nonviolent satyagraha movement.',
         ],
         table: {
-          title: 'Five Major Traditions & Key Peace Concepts (pp. 93–103)',
-          headers: ['Tradition & Key Figure/Texts', 'Core Peace & Ethical Terms'],
+          title: 'Five Major Traditions, Hinduism vs. Jainism & Western vs. Eastern Peace',
+          headers: ['Tradition / Comparison', 'Core Peace & Ethical Terms'],
           rows: [
             [
               'Confucianism · Confucius & Tzu-hsu',
@@ -616,19 +616,19 @@ export const MODULE_2_LESSONS: Lesson[] = [
             ],
             [
               'Taoism · Lao Tzu (Laozi)',
-              'Tao (Way), Te (virtue of softness/water), Yin & Yang balance, Wu-wei (spontaneous non-forcing leadership).',
+              'Tao (Way/Path), Te (virtue of softness/water), Yin (negative/receptive) & Yang (positive/active) balance, Wu-wei (spontaneous non-forcing leadership).',
             ],
             [
               'Buddhism · Siddhartha Gautama',
-              'Trilaksana (anitya, dukha, anatman), Four Noble Truths, Eightfold Path (ashtangika-marga), Nirvana beyond samsara.',
+              'Trilaksana (anitya, dukha, anatman), Four Noble Truths, Eightfold Path (ashtangika-marga), Nirvana ending rebirth in samsara.',
             ],
             [
-              'Hinduism · Vedas (Shruti), Gita & Ramayana',
-              'Dharma (righteous duty), Rama-rajya (Gandhi’s ideal reign), Karma ("love begets love").',
+              'Hinduism (Astika) vs. Jainism (Nastika)',
+              'Hinduism honors the shruti Vedas & Upanishads, Ramayana (Rama-rajya), and social/cosmic dharma + karma. Jainism rejects the Vedas, sees every soul (jiva) as sacred, and centers liberation on Three Jewels + Five Vows led by radical ahimsa (vegetarianism, mouth cloth, path-sweeping, sallekhana), satya, asteya, brahmacarya, and aparigraha.',
             ],
             [
-              'Jainism · Mahavira (Nastika)',
-              'Jiva (soul), Three Jewels, Five Vows led by Ahimsa (nonharming), Satya, Asteya, Brahmacarya, Aparigraha, Sallekhana.',
+              'Western vs. Eastern Concepts of Peace',
+              'Classical Western peace (Roman pax; Hugo Grotius, 1625) framed peace primarily externally through treaties, laws, and absence of war (Negative Peace, later broadened to structural justice/human rights). Eastern traditions root social peace first in inner self-mastery, virtue, and cosmic harmony—jen & chung-yung, wu-wei, extinguishing craving (trishna), dharma, and radical ahimsa.',
             ],
           ],
         },
@@ -636,17 +636,17 @@ export const MODULE_2_LESSONS: Lesson[] = [
     ],
     concreteExamples: [
       'Taoist Water Leadership: Solving a polarized municipal dispute not through heavy coercion, but quiet diplomacy that finds lower-resistance common ground.',
-      'Jain Ahimsa to Gandhi: Mahavira’s strict vow against harming any life form became the philosophical root of Gandhi’s nonviolent independence struggle.',
+      'Jain Ahimsa in Daily Practice: Orthodox Jain ascetics wearing a cloth over their mouths and sweeping the ground before stepping so microscopic life and insects are spared—the same radical non-harming that inspired Gandhi.',
     ],
     examTraps: [
       'Confucius taught gradated affection anchored in jen, whereas rival Mo Tzu insisted on universal love (agape) without distinction.',
       'Wu-wei in Taoism does NOT mean laziness or doing nothing—it means harmonious, non-coercive action flowing with nature rather than selfish meddling.',
-      'Distinguish Buddhist Three Marks (anitya, dukha, anatman) from Jain Three Jewels (knowledge, faith, pure conduct) and Five Vows (led by ahimsa).',
+      'Keep Hinduism vs. Jainism crisp: Hinduism = astika (accepts shruti Vedas, centers on dharma & Ramayana), while Jainism = nastika (rejects Vedas, reveres every jiva via Three Jewels & Five Vows led by radical ahimsa).',
     ],
     examFocus: [
-      'Two "Universals": Golden Rule + Non-Maleficence ("Do no harm").',
-      'Confucian jen, chun-tzu, li, chung-yung (Tzu-hsu) vs. Mo Tzu; Taoist Yin/Yang, wu-wei, water metaphor.',
-      'Buddhist trilaksana, Four Noble Truths & Eightfold Path; Hindu shruti Vedas, dharma, karma; Jain ahimsa, jiva, sallekhana.',
+      'Two "Universals": Golden Rule + Non-Maleficence ("Do no harm"); classical Western external/treaty peace (pax/Grotius) vs. Eastern inner & cosmic peace.',
+      'Confucian jen, chun-tzu, li, chung-yung (Tzu-hsu) vs. Mo Tzu; Taoist Tao, Te, Yin/Yang, wu-wei.',
+      'Buddhist Siddhartha Gautama, samsara, trilaksana, Four Noble Truths & Eightfold Path; Hindu shruti Vedas, Ramayana, dharma, karma; Jain ahimsa (mouth cloth/sweeping), satya, asteya, brahmacarya, aparigraha, jiva, sallekhana.',
     ],
     keyTakeaways: [
       'Across Confucian, Taoist, Buddhist, Hindu, and Jain traditions, inner self-mastery and nonharming form universal foundations for outer peace.',

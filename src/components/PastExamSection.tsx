@@ -329,6 +329,7 @@ export const PastExamSection: React.FC<PastExamSectionProps> = ({
   };
 
   const handleMcqOptionClick = (q: QuizQuestion, idx: number) => {
+    if (quizAnswers[q.id]) return;
     const isCorrect = idx === q.correctIndex;
     const label = q.options ? q.options[idx] : String(idx);
     onRecordAnswer(q.id, isCorrect, label);
@@ -337,6 +338,7 @@ export const PastExamSection: React.FC<PastExamSectionProps> = ({
 
   const handleEnumSlotChange = (groupId: string, slotIdx: number, val: string, maxSlots: number) => {
     setSavedState((prev) => {
+      if (prev.enumChecked[groupId]) return prev;
       const current = [...(prev.enumInputs[groupId] || Array(maxSlots).fill(''))];
       while (current.length < maxSlots) current.push('');
       current[slotIdx] = val;
@@ -356,14 +358,12 @@ export const PastExamSection: React.FC<PastExamSectionProps> = ({
 
   const handleResetEnumGroup = (groupId: string) => {
     setSavedState((prev) => {
+      if (prev.enumChecked[groupId]) return prev;
       const nextInputs = { ...prev.enumInputs };
-      const nextChecked = { ...prev.enumChecked };
       delete nextInputs[groupId];
-      delete nextChecked[groupId];
       return {
         ...prev,
         enumInputs: nextInputs,
-        enumChecked: nextChecked,
       };
     });
     setRevealedEnumKeys((prev) => ({ ...prev, [groupId]: false }));
@@ -374,6 +374,7 @@ export const PastExamSection: React.FC<PastExamSectionProps> = ({
     acceptedAnswers: string[],
     rawInput: string
   ) => {
+    if (quizAnswers[questionId]) return;
     if (!rawInput.trim()) return;
     const norm = normalizeText(rawInput);
     const isCorrect = acceptedAnswers.some((ans) => {
@@ -385,13 +386,16 @@ export const PastExamSection: React.FC<PastExamSectionProps> = ({
   };
 
   const handleSelectMatching = (itemNumber: number, letter: string) => {
-    setSavedState((prev) => ({
-      ...prev,
-      matchingSelections: {
-        ...prev.matchingSelections,
-        [itemNumber]: letter,
-      },
-    }));
+    setSavedState((prev) => {
+      if (prev.matchingChecked) return prev;
+      return {
+        ...prev,
+        matchingSelections: {
+          ...prev.matchingSelections,
+          [itemNumber]: letter,
+        },
+      };
+    });
   };
 
   const handleFocusCell = (row: number, col: number, preferDirectionToggle = false) => {
@@ -750,13 +754,23 @@ export const PastExamSection: React.FC<PastExamSectionProps> = ({
                               <button
                                 key={optIdx}
                                 type="button"
+                                disabled={Boolean(saved)}
                                 onClick={() => handleMcqOptionClick(q, optIdx)}
-                                className={`min-h-[44px] text-left px-3.5 py-2.5 rounded-lg border text-sm transition-colors flex items-start gap-2.5 ${btnClass}`}
+                                className={`min-h-[44px] text-left px-3.5 py-2.5 rounded-lg border text-sm transition-colors flex items-start justify-between gap-2.5 ${
+                                  saved ? 'cursor-default' : ''
+                                } ${btnClass}`}
                               >
-                                <span className="font-mono-tabular text-xs font-semibold mt-0.5 shrink-0">
-                                  {String.fromCharCode(65 + optIdx)}.
+                                <span className="flex items-start gap-2.5">
+                                  <span className="font-mono-tabular text-xs font-semibold mt-0.5 shrink-0">
+                                    {String.fromCharCode(65 + optIdx)}.
+                                  </span>
+                                  <span className="leading-snug">{opt}</span>
                                 </span>
-                                <span className="leading-snug">{opt}</span>
+                                {isSelected && (
+                                  <span className="text-[11px] font-medium px-2 py-0.5 rounded bg-slate-900/10 dark:bg-white/10 shrink-0 mt-0.5">
+                                    Your pick
+                                  </span>
+                                )}
                               </button>
                             );
                           })}
@@ -771,22 +785,27 @@ export const PastExamSection: React.FC<PastExamSectionProps> = ({
                               : 'border-rose-300 dark:border-rose-800 bg-rose-50/70 dark:bg-rose-950/25 text-rose-950 dark:text-rose-100'
                           }`}
                         >
-                          <div className="flex items-center gap-1.5 font-semibold">
-                            {saved.isCorrect ? (
-                              <>
-                                <CheckCircle2 className="w-4 h-4 text-emerald-600 dark:text-emerald-400 shrink-0" />
-                                <span>Correct</span>
-                              </>
-                            ) : (
-                              <>
-                                <XCircle className="w-4 h-4 text-rose-600 dark:text-rose-400 shrink-0" />
-                                <span>
-                                  Incorrect · Correct Answer:{' '}
-                                  {String.fromCharCode(65 + (q.correctIndex ?? 0))}.{' '}
-                                  {q.options?.[q.correctIndex ?? 0]}
-                                </span>
-                              </>
-                            )}
+                          <div className="flex flex-wrap items-center justify-between gap-2">
+                            <div className="flex items-center gap-1.5 font-semibold">
+                              {saved.isCorrect ? (
+                                <>
+                                  <CheckCircle2 className="w-4 h-4 text-emerald-600 dark:text-emerald-400 shrink-0" />
+                                  <span>Correct</span>
+                                </>
+                              ) : (
+                                <>
+                                  <XCircle className="w-4 h-4 text-rose-600 dark:text-rose-400 shrink-0" />
+                                  <span>
+                                    Incorrect · Correct Answer:{' '}
+                                    {String.fromCharCode(65 + (q.correctIndex ?? 0))}.{' '}
+                                    {q.options?.[q.correctIndex ?? 0]}
+                                  </span>
+                                </>
+                              )}
+                            </div>
+                            <span className="text-[11px] font-medium opacity-75">
+                              Answer locked
+                            </span>
                           </div>
                           <p className="text-slate-700 dark:text-slate-300 leading-relaxed">
                             {q.explanation}
@@ -871,6 +890,7 @@ export const PastExamSection: React.FC<PastExamSectionProps> = ({
                                   </span>
                                   <input
                                     type="text"
+                                    disabled={isChecked}
                                     value={val}
                                     onChange={(e) =>
                                       handleEnumSlotChange(
@@ -881,7 +901,9 @@ export const PastExamSection: React.FC<PastExamSectionProps> = ({
                                       )
                                     }
                                     placeholder={`Answer ${idx + 1}...`}
-                                    className={`min-h-[42px] w-full pl-8 pr-8 py-2 rounded-lg border text-sm text-slate-900 dark:text-slate-100 focus:outline-none focus:ring-2 focus:ring-indigo-500/40 ${borderClass}`}
+                                    className={`min-h-[42px] w-full pl-8 pr-8 py-2 rounded-lg border text-sm text-slate-900 dark:text-slate-100 focus:outline-none focus:ring-2 focus:ring-indigo-500/40 ${
+                                      isChecked ? 'cursor-not-allowed' : ''
+                                    } ${borderClass}`}
                                   />
                                   {isChecked && (
                                     <span className="absolute right-2.5">
@@ -909,10 +931,15 @@ export const PastExamSection: React.FC<PastExamSectionProps> = ({
                           <div className="flex flex-wrap items-center gap-2">
                             <button
                               type="button"
+                              disabled={isChecked}
                               onClick={() => handleCheckEnumGroup(group.id)}
-                              className="min-h-[40px] px-3.5 py-2 rounded-lg text-xs font-medium bg-indigo-600 hover:bg-indigo-700 text-white transition-colors whitespace-nowrap shrink-0"
+                              className={`min-h-[40px] px-3.5 py-2 rounded-lg text-xs font-medium transition-colors whitespace-nowrap shrink-0 ${
+                                isChecked
+                                  ? 'bg-slate-200 dark:bg-slate-800 text-slate-500 dark:text-slate-400 cursor-not-allowed'
+                                  : 'bg-indigo-600 hover:bg-indigo-700 text-white'
+                              }`}
                             >
-                              Check Answers
+                              {isChecked ? 'Checked' : 'Check Answers'}
                             </button>
                             <button
                               type="button"
@@ -927,14 +954,16 @@ export const PastExamSection: React.FC<PastExamSectionProps> = ({
                               <Eye className="w-3.5 h-3.5" />
                               <span>{isRevealed ? 'Hide Key' : 'Reveal Key'}</span>
                             </button>
-                            <button
-                              type="button"
-                              onClick={() => handleResetEnumGroup(group.id)}
-                              className="min-h-[40px] px-3 py-2 rounded-lg text-xs font-medium text-slate-500 dark:text-slate-400 hover:text-slate-800 dark:hover:text-slate-200 inline-flex items-center gap-1 whitespace-nowrap shrink-0"
-                            >
-                              <RotateCcw className="w-3.5 h-3.5" />
-                              <span>Clear</span>
-                            </button>
+                            {!isChecked && (
+                              <button
+                                type="button"
+                                onClick={() => handleResetEnumGroup(group.id)}
+                                className="min-h-[40px] px-3 py-2 rounded-lg text-xs font-medium text-slate-500 dark:text-slate-400 hover:text-slate-800 dark:hover:text-slate-200 inline-flex items-center gap-1 whitespace-nowrap shrink-0"
+                              >
+                                <RotateCcw className="w-3.5 h-3.5" />
+                                <span>Clear</span>
+                              </button>
+                            )}
                           </div>
 
                           {isChecked && (
@@ -1017,14 +1046,15 @@ export const PastExamSection: React.FC<PastExamSectionProps> = ({
                       <form
                         onSubmit={(e) => {
                           e.preventDefault();
-                          const raw =
-                            idInputs[item.questionId] ?? (saved ? saved.userAnswer : '');
+                          if (saved) return;
+                          const raw = idInputs[item.questionId] ?? '';
                           handleDirectCheck(item.questionId, item.acceptedAnswers, raw);
                         }}
                         className="flex flex-col sm:flex-row gap-2.5"
                       >
                         <input
                           type="text"
+                          disabled={Boolean(saved)}
                           value={idInputs[item.questionId] ?? (saved ? saved.userAnswer : '')}
                           onChange={(e) =>
                             setIdInputs((prev) => ({
@@ -1033,14 +1063,23 @@ export const PastExamSection: React.FC<PastExamSectionProps> = ({
                             }))
                           }
                           placeholder="Type exact answer..."
-                          className="min-h-[42px] flex-1 px-3.5 py-2 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-950 text-sm text-slate-900 dark:text-slate-100 focus:outline-none focus:ring-2 focus:ring-indigo-500/40"
+                          className={`min-h-[42px] flex-1 px-3.5 py-2 rounded-lg border text-sm text-slate-900 dark:text-slate-100 focus:outline-none focus:ring-2 focus:ring-indigo-500/40 ${
+                            saved
+                              ? 'border-slate-200 dark:border-slate-800 bg-slate-100 dark:bg-slate-900 text-slate-600 dark:text-slate-400 cursor-not-allowed'
+                              : 'border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-950'
+                          }`}
                         />
                         <div className="flex items-center gap-2 shrink-0">
                           <button
                             type="submit"
-                            className="min-h-[42px] px-4 py-2 rounded-lg text-xs font-medium bg-indigo-600 hover:bg-indigo-700 text-white transition-colors whitespace-nowrap shrink-0"
+                            disabled={Boolean(saved)}
+                            className={`min-h-[42px] px-4 py-2 rounded-lg text-xs font-medium transition-colors whitespace-nowrap shrink-0 ${
+                              saved
+                                ? 'bg-slate-200 dark:bg-slate-800 text-slate-500 dark:text-slate-400 cursor-not-allowed'
+                                : 'bg-indigo-600 hover:bg-indigo-700 text-white'
+                            }`}
                           >
-                            Check Answer
+                            {saved ? 'Answered' : 'Check Answer'}
                           </button>
                           {!showFeedback && (
                             <button
@@ -1080,17 +1119,9 @@ export const PastExamSection: React.FC<PastExamSectionProps> = ({
                                 </>
                               )}
                             </span>
-                            <button
-                              type="button"
-                              onClick={() => {
-                                setRevealedIds((prev) => ({ ...prev, [item.questionId]: false }));
-                                setIdInputs((prev) => ({ ...prev, [item.questionId]: '' }));
-                              }}
-                              className="text-xs font-medium opacity-80 hover:opacity-100 inline-flex items-center gap-1"
-                            >
-                              <RotateCcw className="w-3 h-3" />
-                              <span>Try Again</span>
-                            </button>
+                            <span className="text-[11px] font-medium opacity-75">
+                              Answer locked
+                            </span>
                           </div>
                           <p className="text-slate-700 dark:text-slate-300 leading-relaxed">
                             {item.explanation}
@@ -1119,12 +1150,17 @@ export const PastExamSection: React.FC<PastExamSectionProps> = ({
                 <div className="flex flex-wrap items-center gap-2">
                   <button
                     type="button"
+                    disabled={savedState.matchingChecked}
                     onClick={() =>
                       setSavedState((prev) => ({ ...prev, matchingChecked: true }))
                     }
-                    className="min-h-[38px] px-3.5 py-1.5 rounded-lg text-xs font-medium bg-indigo-600 hover:bg-indigo-700 text-white transition-colors whitespace-nowrap shrink-0"
+                    className={`min-h-[38px] px-3.5 py-1.5 rounded-lg text-xs font-medium transition-colors whitespace-nowrap shrink-0 ${
+                      savedState.matchingChecked
+                        ? 'bg-slate-200 dark:bg-slate-800 text-slate-500 dark:text-slate-400 cursor-not-allowed'
+                        : 'bg-indigo-600 hover:bg-indigo-700 text-white'
+                    }`}
                   >
-                    Check Matching (10)
+                    {savedState.matchingChecked ? 'Checked (10)' : 'Check Matching (10)'}
                   </button>
                   <button
                     type="button"
@@ -1134,21 +1170,22 @@ export const PastExamSection: React.FC<PastExamSectionProps> = ({
                     <Eye className="w-3.5 h-3.5" />
                     <span>{revealedMatching ? 'Hide Key' : 'Reveal Key'}</span>
                   </button>
-                  <button
-                    type="button"
-                    onClick={() => {
-                      setSavedState((prev) => ({
-                        ...prev,
-                        matchingSelections: {},
-                        matchingChecked: false,
-                      }));
-                      setRevealedMatching(false);
-                    }}
-                    className="min-h-[38px] px-3 py-1.5 rounded-lg text-xs font-medium text-slate-500 dark:text-slate-400 hover:text-slate-800 dark:hover:text-slate-200 inline-flex items-center gap-1 whitespace-nowrap shrink-0"
-                  >
-                    <RotateCcw className="w-3.5 h-3.5" />
-                    <span>Reset</span>
-                  </button>
+                  {!savedState.matchingChecked && (
+                    <button
+                      type="button"
+                      onClick={() => {
+                        setSavedState((prev) => ({
+                          ...prev,
+                          matchingSelections: {},
+                        }));
+                        setRevealedMatching(false);
+                      }}
+                      className="min-h-[38px] px-3 py-1.5 rounded-lg text-xs font-medium text-slate-500 dark:text-slate-400 hover:text-slate-800 dark:hover:text-slate-200 inline-flex items-center gap-1 whitespace-nowrap shrink-0"
+                    >
+                      <RotateCcw className="w-3.5 h-3.5" />
+                      <span>Reset</span>
+                    </button>
+                  )}
                 </div>
               </div>
 
@@ -1167,7 +1204,9 @@ export const PastExamSection: React.FC<PastExamSectionProps> = ({
                     return (
                       <div
                         key={item.number}
-                        onClick={() => setActiveMatchingRow(item.number)}
+                        onClick={() => {
+                          if (!isChecked) setActiveMatchingRow(item.number);
+                        }}
                         className={`rounded-xl border p-3.5 sm:p-4 transition-colors space-y-2 ${
                           isChecked
                             ? isCorrect
@@ -1191,9 +1230,14 @@ export const PastExamSection: React.FC<PastExamSectionProps> = ({
                           <div className="flex items-center gap-2 shrink-0 pl-7 sm:pl-0">
                             <select
                               aria-label={`Select term for item ${item.number}`}
+                              disabled={isChecked}
                               value={chosen}
                               onChange={(e) => handleSelectMatching(item.number, e.target.value)}
-                              className="min-h-[40px] px-3 py-1.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 text-xs sm:text-sm font-medium text-slate-900 dark:text-slate-100 focus:outline-none focus:ring-2 focus:ring-indigo-500/40"
+                              className={`min-h-[40px] px-3 py-1.5 rounded-lg border text-xs sm:text-sm font-medium focus:outline-none focus:ring-2 focus:ring-indigo-500/40 ${
+                                isChecked
+                                  ? 'border-slate-200 dark:border-slate-800 bg-slate-100 dark:bg-slate-900 text-slate-600 dark:text-slate-400 cursor-not-allowed'
+                                  : 'border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 text-slate-900 dark:text-slate-100'
+                              }`}
                             >
                               <option value="">Choose A–M...</option>
                               {MIDTERM_MATCHING_TERMS.map((term) => (
@@ -1248,7 +1292,9 @@ export const PastExamSection: React.FC<PastExamSectionProps> = ({
                         Terms Bank (A–M)
                       </div>
                       <div className="text-[11px] text-slate-500 dark:text-slate-400">
-                        {activeMatchingRow
+                        {savedState.matchingChecked
+                          ? 'Matching answers locked after checking'
+                          : activeMatchingRow
                           ? `Click a term to assign to Item #${activeMatchingRow}`
                           : 'Select an item on the left or pick from dropdowns'}
                       </div>
@@ -1268,15 +1314,23 @@ export const PastExamSection: React.FC<PastExamSectionProps> = ({
                         <button
                           key={term.letter}
                           type="button"
+                          disabled={savedState.matchingChecked}
                           onClick={() => {
+                            if (savedState.matchingChecked) return;
                             if (activeMatchingRow !== null) {
-                              handleSelectMatching(activeMatchingRow, term.letter);
-                              if (activeMatchingRow < MIDTERM_MATCHING_ITEMS.length) {
-                                setActiveMatchingRow(activeMatchingRow + 1);
+                              if (isAssignedToActive) {
+                                handleSelectMatching(activeMatchingRow, '');
+                              } else {
+                                handleSelectMatching(activeMatchingRow, term.letter);
+                                if (activeMatchingRow < MIDTERM_MATCHING_ITEMS.length) {
+                                  setActiveMatchingRow(activeMatchingRow + 1);
+                                }
                               }
                             }
                           }}
                           className={`min-h-[38px] px-3 py-1.5 rounded-lg border text-left text-xs sm:text-sm flex items-center justify-between gap-2 transition-colors ${
+                            savedState.matchingChecked ? 'cursor-default opacity-80' : ''
+                          } ${
                             isAssignedToActive
                               ? 'border-indigo-500 bg-indigo-50 dark:bg-indigo-950/40 text-indigo-900 dark:text-indigo-200 font-semibold'
                               : assignedCount > 0
@@ -1665,8 +1719,8 @@ export const PastExamSection: React.FC<PastExamSectionProps> = ({
                     <form
                       onSubmit={(e) => {
                         e.preventDefault();
-                        const raw =
-                          idInputs[bonusQuestion.id] ?? (saved ? saved.userAnswer : '');
+                        if (saved) return;
+                        const raw = idInputs[bonusQuestion.id] ?? '';
                         handleDirectCheck(
                           bonusQuestion.id,
                           bonusQuestion.acceptedAnswers || [],
@@ -1677,6 +1731,7 @@ export const PastExamSection: React.FC<PastExamSectionProps> = ({
                     >
                       <input
                         type="text"
+                        disabled={Boolean(saved)}
                         value={idInputs[bonusQuestion.id] ?? (saved ? saved.userAnswer : '')}
                         onChange={(e) =>
                           setIdInputs((prev) => ({
@@ -1685,14 +1740,23 @@ export const PastExamSection: React.FC<PastExamSectionProps> = ({
                           }))
                         }
                         placeholder="Type the historical name of the Buddha..."
-                        className="min-h-[42px] flex-1 px-3.5 py-2 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-950 text-sm text-slate-900 dark:text-slate-100 focus:outline-none focus:ring-2 focus:ring-indigo-500/40"
+                        className={`min-h-[42px] flex-1 px-3.5 py-2 rounded-lg border text-sm text-slate-900 dark:text-slate-100 focus:outline-none focus:ring-2 focus:ring-indigo-500/40 ${
+                          saved
+                            ? 'border-slate-200 dark:border-slate-800 bg-slate-100 dark:bg-slate-900 text-slate-600 dark:text-slate-400 cursor-not-allowed'
+                            : 'border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-950'
+                        }`}
                       />
                       <div className="flex items-center gap-2 shrink-0">
                         <button
                           type="submit"
-                          className="min-h-[42px] px-4 py-2 rounded-lg text-xs font-medium bg-indigo-600 hover:bg-indigo-700 text-white transition-colors whitespace-nowrap shrink-0"
+                          disabled={Boolean(saved)}
+                          className={`min-h-[42px] px-4 py-2 rounded-lg text-xs font-medium transition-colors whitespace-nowrap shrink-0 ${
+                            saved
+                              ? 'bg-slate-200 dark:bg-slate-800 text-slate-500 dark:text-slate-400 cursor-not-allowed'
+                              : 'bg-indigo-600 hover:bg-indigo-700 text-white'
+                          }`}
                         >
-                          Check Answer
+                          {saved ? 'Answered' : 'Check Answer'}
                         </button>
                         {!showFeedback && (
                           <button
@@ -1721,18 +1785,23 @@ export const PastExamSection: React.FC<PastExamSectionProps> = ({
                             : 'border-rose-300 dark:border-rose-800 bg-rose-50/70 dark:bg-rose-950/25 text-rose-950 dark:text-rose-100'
                         }`}
                       >
-                        <div className="font-semibold flex items-center gap-1.5">
-                          {saved.isCorrect ? (
-                            <>
-                              <CheckCircle2 className="w-4 h-4 text-emerald-600 dark:text-emerald-400" />
-                              <span>Correct · {bonusQuestion.canonicalAnswer}</span>
-                            </>
-                          ) : (
-                            <>
-                              <XCircle className="w-4 h-4 text-rose-600 dark:text-rose-400" />
-                              <span>Answer: {bonusQuestion.canonicalAnswer}</span>
-                            </>
-                          )}
+                        <div className="flex flex-wrap items-center justify-between gap-2">
+                          <div className="font-semibold flex items-center gap-1.5">
+                            {saved.isCorrect ? (
+                              <>
+                                <CheckCircle2 className="w-4 h-4 text-emerald-600 dark:text-emerald-400" />
+                                <span>Correct · {bonusQuestion.canonicalAnswer}</span>
+                              </>
+                            ) : (
+                              <>
+                                <XCircle className="w-4 h-4 text-rose-600 dark:text-rose-400" />
+                                <span>Answer: {bonusQuestion.canonicalAnswer}</span>
+                              </>
+                            )}
+                          </div>
+                          <span className="text-[11px] font-medium opacity-75">
+                            Answer locked
+                          </span>
                         </div>
                         <p className="text-slate-700 dark:text-slate-300 leading-relaxed">
                           {bonusQuestion.explanation}

@@ -62,9 +62,9 @@ export const QUICK_SHEET_GROUPS: QuickSheetGroup[] = [
       },
       {
         id: 'm1-scholars',
-        word: 'Eight Foundational Scholars & Institutions',
-        meaning: 'Core academic and UN definitions framing peace education across personal, relational, and structural scales.',
-        shortMeaning: 'Eight core scholar and UN perspectives on peace education.',
+        word: 'Foundational Scholars & Institutions (8 Core Definitions)',
+        meaning: 'Academic and UN definitions framing peace education across personal, relational, and structural scales.',
+        shortMeaning: 'Core scholar and UN perspectives on peace education.',
         subItems: [
           {
             word: 'R.D. Laing (1978)',
@@ -73,7 +73,7 @@ export const QUICK_SHEET_GROUPS: QuickSheetGroup[] = [
           },
           {
             word: 'Fran Schmidt & Alice Friedman (1988)',
-            meaning: 'Empowers skills, attitudes, and knowledge to build/restore relationships and eliminate exploitation nonviolently.',
+            meaning: 'Empowers skills, attitudes, and knowledge to build/restore relationships, eliminate exploitation, and transform conflict nonviolently.',
             shortMeaning: 'Empowers skills to restore ties and end exploitation.',
           },
           {
@@ -87,9 +87,14 @@ export const QUICK_SHEET_GROUPS: QuickSheetGroup[] = [
             shortMeaning: 'Critical awareness ("conscientisation") + liberating praxis.',
           },
           {
-            word: 'Cora Weiss & UNICEF',
-            meaning: 'Participatory learning teaching nonviolence, compassion, trust, fairness, and reverence for life to prevent overt and structural conflict.',
-            shortMeaning: 'Nonviolence, compassion, and prevention of overt/structural conflict.',
+            word: 'Cora Weiss (Hague Appeal for Peace)',
+            meaning: 'Participatory learning teaching nonviolence, compassion, trust, fairness, cooperation, and reverence for life across formal and informal spaces.',
+            shortMeaning: 'Participatory nonviolence, compassion, and reverence for life.',
+          },
+          {
+            word: 'UNICEF',
+            meaning: 'Promotes knowledge, skills, attitudes, and values to spark behavior changes preventing overt and structural conflict.',
+            shortMeaning: 'Behavior-change skills preventing overt and structural conflict.',
           },
           {
             word: 'Castro & Galace (2010)',
@@ -197,7 +202,7 @@ export const QUICK_SHEET_GROUPS: QuickSheetGroup[] = [
         shortMeaning: 'Halting Direct Violence vs. removing Structural, Socio-Cultural & Ecological Violence.',
         subItems: [
           {
-            word: 'Negative Peace (Direct Violence)',
+            word: 'Negative Peace',
             meaning:
               'Absence of war, physical assault, torture, or organized collective violence; includes ceasefire, deterrence, and border stability—yet can coexist with severe oppression.',
             shortMeaning: 'Absence of war/direct violence; can still hide injustice.',
@@ -208,11 +213,33 @@ export const QUICK_SHEET_GROUPS: QuickSheetGroup[] = [
               'Synonym for cooperation, human integration, equality, freedom, justice, health, fair economic opportunity, and just non-exploitative relationships.',
             shortMeaning: 'Cooperation, equality, justice, and human/ecological health.',
           },
+        ],
+      },
+      {
+        id: 'm1-four-violence-roots',
+        word: 'Four Violence Roots in the Peace Chart (Textbook p. 48)',
+        meaning: 'How Direct Violence pairs with Negative Peace while three deeper non-physical harms sit under Positive Peace.',
+        shortMeaning: 'Direct (Negative Peace) vs. Structural, Socio-Cultural & Ecological (Positive Peace).',
+        subItems: [
           {
-            word: 'Three Roots Under Positive Peace (p. 48 Chart)',
-            meaning:
-              'Positive Peace actively dismantles: (1) Structural Violence (poverty, unequal access), (2) Socio-Cultural Violence (prejudice, discrimination), and (3) Ecological Violence (pollution, resource ruin).',
-            shortMeaning: 'Eliminates Structural, Socio-Cultural, and Ecological Violence.',
+            word: '1. Direct Violence (Under Negative Peace)',
+            meaning: 'Overt physical harm—war, physical assault, armed combat, and torture.',
+            shortMeaning: 'Overt physical violence such as war, assault, and torture.',
+          },
+          {
+            word: '2. Structural Violence (Under Positive Peace)',
+            meaning: 'Institutional and systemic deprivation—poverty, hunger, unequal access to healthcare, clean water, or justice.',
+            shortMeaning: 'Systemic poverty and unequal access to basic rights/services.',
+          },
+          {
+            word: '3. Socio-Cultural Violence (Under Positive Peace)',
+            meaning: 'Ideological exclusion rooted in prejudice, stereotyping, racism, sexism, and cultural discrimination.',
+            shortMeaning: 'Prejudice, bias, and social or cultural discrimination.',
+          },
+          {
+            word: '4. Ecological Violence (Under Positive Peace)',
+            meaning: 'Environmental degradation—pollution, deforestation, destructive mining, and reckless resource ruin.',
+            shortMeaning: 'Pollution, habitat destruction, and ecological abuse.',
           },
         ],
       },
@@ -319,28 +346,60 @@ export const QUICK_SHEET_GROUPS: QuickSheetGroup[] = [
         ],
       },
       {
-        id: 'm1-culture-models',
-        word: 'Three Culture of Peace Models (pp. 54–55)',
-        meaning: 'Three prominent frameworks guiding international policy, holistic education, and personal moral agency.',
-        shortMeaning: 'UNESCO (8 areas) vs. Flower-Petal (6 petals) vs. UPEACE Integral.',
+        id: 'm1-unesco-integral-models',
+        word: 'UNESCO Model (1999) & UPEACE Integral Model',
+        meaning: 'Global policy action areas contrasted with a mandala centering individual human agency.',
+        shortMeaning: 'UNESCO 8 Action Areas (omits inner peace) vs. UPEACE personal mandala.',
         subItems: [
           {
-            word: '1. UNESCO Model (1999 UNGA Declaration)',
+            word: 'UNESCO Model (1999 UNGA Declaration)',
             meaning:
-              'Eight Action Areas (peace education, sustainable development, human rights, gender equality, democracy, tolerance, free information, security)—critiqued for omitting personal/inner peace.',
-            shortMeaning: '8 global Action Areas; omits personal/inner peace.',
+              'Eight Action Areas: peace education, sustainable development, human rights, gender equality, democratic participation, tolerance/solidarity, free flow of information, and international peace/security—critiqued for overlooking personal/inner peace.',
+            shortMeaning: '8 global Action Areas; critiqued for omitting inner peace.',
           },
           {
-            word: '2. Flower-Petal Model (Cawagas & Toh, 2002 — Fig. 2)',
+            word: 'Integral Model (UPEACE & Central America)',
             meaning:
-              'Center: "Educating for a culture of peace"; 6 equal petals: (1) Dismantling culture of war, (2) Human rights & responsibilities, (3) Justice & compassion, (4) Cultural solidarity, (5) Living with Earth, and (6) Cultivating inner peace.',
-            shortMeaning: '6 equal petals balancing structural justice and inner peace.',
-          },
-          {
-            word: '3. Integral Model (UPEACE)',
-            meaning:
-              'Visualized as a mandala placing the individual human person at the center across interrelated ethical, mental, emotional, and action dimensions.',
+              'Visualized as a mandala placing the individual human person at the center across interrelated ethical, mental, emotional, and action dimensions radiating to states and ecology.',
             shortMeaning: 'Mandala centering personal agency across 4 life dimensions.',
+          },
+        ],
+      },
+      {
+        id: 'm1-flower-petal-model',
+        word: 'Flower-Petal Model (Cawagas & Toh, 2002 — Fig. 2, p. 55)',
+        meaning: 'Center: "Educating for a culture of peace," surrounded by six equal petals balancing structural justice and inner harmony.',
+        shortMeaning: '6 equal petals around "Educating for a culture of peace."',
+        subItems: [
+          {
+            word: 'Petal 1: Dismantling the Culture of War',
+            meaning: 'Rejecting militarism, arms build-ups, and violent conflict habits in favor of nonviolent resolution.',
+            shortMeaning: 'Curbing militarism and violent conflict habits.',
+          },
+          {
+            word: 'Petal 2: Living with Justice & Compassion',
+            meaning: 'Confronting poverty and structural inequality through fair, compassionate social action.',
+            shortMeaning: 'Fair structures and active compassion for the marginalized.',
+          },
+          {
+            word: 'Petal 3: Promoting Human Rights & Responsibilities',
+            meaning: 'Defending universal human dignity alongside shared civic duties toward others.',
+            shortMeaning: 'Upholding dignity paired with mutual civic duties.',
+          },
+          {
+            word: 'Petal 4: Cultural Respect, Reconciliation & Solidarity',
+            meaning: 'Building intercultural and interfaith trust without erasing distinct identities.',
+            shortMeaning: 'Intercultural respect, healing, and solidarity.',
+          },
+          {
+            word: 'Petal 5: Living in Harmony with the Earth',
+            meaning: 'Practicing sustainable stewardship and ecological care for future generations.',
+            shortMeaning: 'Sustainable care and reverence for the Earth.',
+          },
+          {
+            word: 'Petal 6: Cultivating Inner Peace',
+            meaning: 'Nurturing personal stillness, mindfulness, and emotional balance—filling UNESCO’s missing link.',
+            shortMeaning: 'Personal stillness and inner peace (UNESCO’s gap).',
           },
         ],
       },
@@ -759,15 +818,33 @@ export const QUICK_SHEET_GROUPS: QuickSheetGroup[] = [
       },
       {
         id: 'm2-christian-pillars',
-        word: 'Peace Pillars, Beatitudes & Nine Peacemaker Traits (pp. 91–92)',
-        meaning: 'Christian peace rests on Justice, selfless Love, and Human Worth expressed in daily peacemaker character.',
-        shortMeaning: 'Justice, Love, Human Worth, Beatitudes, and 9 peacemaker traits.',
+        word: 'Three Moral Pillars of Christian Peace (p. 91)',
+        meaning: 'Biblical foundations anchoring Christian peacemaking in righteousness, selfless charity, and sacred human dignity.',
+        shortMeaning: 'Justice (Ps 85:10), Love (1 Cor 13), and Human Worth (Gen 1:27).',
         subItems: [
           {
-            word: 'Three Moral Pillars (p. 91)',
-            meaning: '(1) Justice (Ps 85:10 "kiss/embrace"; Isa 32:17), (2) Love (Rick Warren/Mendoza 2009; 1 Cor 13:4-5), and (3) Human Worth (Gen 1:27-28 God’s image).',
-            shortMeaning: 'Justice (Ps 85:10), Love (1 Cor 13), Human Worth (Gen 1:27).',
+            word: '1. Justice (Psalm 85:10 & Isaiah 32:17)',
+            meaning: 'Righteousness and peace "kiss/embrace" (Ps 85:10); true peace and quiet confidence are the direct fruit of justice (Isa 32:17).',
+            shortMeaning: 'Righteousness and justice as the inseparable twin of peace.',
           },
+          {
+            word: '2. Love (Rick Warren / Mendoza, 2009; 1 Cor 13:4-5)',
+            meaning: 'Selfless, patient, kind love that refuses envy, pride, or record-keeping of wrongs (1 Cor 13:4-5).',
+            shortMeaning: 'Patient, forgiving agape love keeping no record of wrongs.',
+          },
+          {
+            word: '3. Human Worth (Genesis 1:27-28)',
+            meaning: 'Every person bears the sacred image of God (imago Dei), banning dehumanization and affirming equal dignity.',
+            shortMeaning: 'Every human bears God’s image (imago Dei).',
+          },
+        ],
+      },
+      {
+        id: 'm2-christian-peacemakers',
+        word: 'Beatitudes & Nine Traits of Peacemakers (p. 92)',
+        meaning: 'Christian peacemaker identity rooted in Matthew 5:9, Colossians 3:8, 15, and nine daily character qualities.',
+        shortMeaning: 'Matthew 5:9, Colossians 3:8/15, and 9 peacemaker virtues.',
+        subItems: [
           {
             word: 'Matthew 5:9 & Colossians 3:8, 15',
             meaning: '"Blessed are the peacemakers for they shall be called children of God"; put off anger, wrath, and malice (Col 3:8) and let God’s peace rule hearts (3:15).',
@@ -788,56 +865,199 @@ export const QUICK_SHEET_GROUPS: QuickSheetGroup[] = [
     lessonId: 'm2-l7',
     lessonNumber: 7,
     lessonTitle: 'Peace in Other Major Religions of the World',
-    subtitle: 'Universals, Confucianism (jen/chung-yung), Taoism (wu-wei/Yin-Yang), Buddhism, Hinduism & Jainism (pp. 93–103).',
+    subtitle: 'Shared Universals, Western vs. Eastern Peace, and religion-specific terms for Confucianism, Taoism, Buddhism, Hinduism & Jainism (pp. 93–103).',
     entries: [
       {
         id: 'm2-universals',
-        word: 'Shared "Universals" Across World Traditions',
-        meaning: 'Two overarching moral foundations recognized across humanity’s diverse religions alongside respect for rights, justice, and charity.',
-        shortMeaning: 'Golden Rule reciprocity and non-maleficence ("Do no harm").',
+        word: 'Shared "Universals" & Western vs. Eastern Concepts of Peace',
+        meaning: 'Overarching global moral commitments alongside how classical Western legal-treaty peace compares with Eastern inner harmony.',
+        shortMeaning: 'Golden Rule, Do No Harm, and Western treaty peace vs. Eastern inner harmony.',
         subItems: [
           {
             word: 'Golden Rule & Non-Maleficence',
-            meaning: '(1) Golden Rule ("Do not do unto others what you do not want others to do unto you") and (2) non-maleficence ("Do no harm").',
+            meaning: '(1) Golden Rule ("Do not do unto others what you do not want others to do unto you") and (2) non-maleficence ("Do no harm"), backed by rights, justice, and charity.',
             shortMeaning: 'Ethical reciprocity and universal "Do no harm."',
+          },
+          {
+            word: 'Classical Western vs. Eastern Concepts of Peace',
+            meaning:
+              'Classical Western peace (Roman pax; Hugo Grotius, 1625) stresses external treaties, law, and absence of war (Negative Peace, evolving into structural justice); Eastern traditions root social peace first in inner stillness, virtue, and cosmic balance.',
+            shortMeaning: 'Western external treaties/law vs. Eastern inner harmony & virtue.',
           },
         ],
       },
       {
-        id: 'm2-world-religions',
-        word: 'Five Asian Religious & Philosophical Peace Traditions (pp. 93–103)',
-        meaning: 'Comparative peace concepts from East and South Asian spiritual traditions cultivating inner stillness and non-harm.',
-        shortMeaning: 'Confucian, Taoist, Buddhist, Hindu, and Jain pathways to peace.',
+        id: 'm2-confucianism',
+        word: 'Confucianism (Confucius, 551–479 B.C. & Tzu-hsu — Chinese Tradition)',
+        meaning: 'Cultivates harmonious social order through relational empathy, ritual propriety, and moral leadership rather than harsh coercive punishments.',
+        shortMeaning: 'Relational virtue, ritual propriety, and moral example (jen, li, chung-yung).',
         subItems: [
           {
-            word: 'Confucianism (Confucius & Tzu-hsu)',
-            meaning:
-              'Centers on jen (love/human-heartedness: "I am because you are"), Chun-tzu (virtuous leaders), li (propriety), and Doctrine of the Mean (chung-yung); contrasted with Mo Tzu’s universal agape.',
-            shortMeaning: 'Jen, Chun-tzu, li, chung-yung vs. Mo Tzu’s universal agape.',
+            word: 'Jen (Benevolence / Human-Heartedness)',
+            meaning: 'Confucianism’s signature core virtue: inner love, empathy, and shared humanity ("I am because you are"), uniting self-cultivation with gentle care for others.',
+            shortMeaning: 'Confucian love, benevolence, and human-heartedness.',
           },
           {
-            word: 'Taoism (Lao Tzu — Warring States)',
-            meaning:
-              'Spontaneous alignment with Tao and Te (humility/water/infant); Book of Changes Yin–Yang balance; wu-wei ("non-action"—"governs best who governs least").',
-            shortMeaning: 'Tao, water metaphor, Yin–Yang balance, and wu-wei.',
+            word: 'Chun-tzu (Virtuous / Superior Person)',
+            meaning: 'Confucian moral exemplar and ethical leader who brings social peace through personal integrity and moral suasion rather than fear or force.',
+            shortMeaning: 'Ideal virtuous leader governing by moral example.',
           },
           {
-            word: 'Buddhism (Siddhartha Gautama)',
-            meaning:
-              'Three Marks (trilaksana: anitya, dukha, anatman); Four Noble Truths ending craving (trishna) to attain nirodha/nirvana via the Eightfold Path breaking pratityasamutpada.',
-            shortMeaning: 'Trilaksana, Four Noble Truths (trishna → nirodha), Eightfold Path.',
+            word: 'Li (Propriety, Courtesy & Sacred Ritual)',
+            meaning: 'Confucian norms of respectful conduct, social roles, and reverent ceremony nourished by poetry, arts, and music to prevent discord.',
+            shortMeaning: 'Ethical etiquette, social propriety, and harmonious ritual.',
           },
           {
-            word: 'Hinduism (Vedas & Upanishads)',
-            meaning:
-              'Four sacred Vedas (Rig, Sama, Yajur, Atharva — shruti ["heard"]) + Upanishads ("to sit near"); dharma (righteous order, Gandhi’s Rama-rajya) and karma ("love begets love").',
-            shortMeaning: 'Shruti Vedas, Upanishads, dharma (Rama-rajya), and karma.',
+            word: 'Chung-yung (Doctrine of the Mean — Tzu-hsu)',
+            meaning: 'Confucian classic attributed to Confucius’ grandson Tzu-hsu (492–431 B.C.): chung (inner centrality/equilibrium without excess) and yung (universal harmony).',
+            shortMeaning: 'Doctrine of the Mean balancing centrality (chung) and harmony (yung).',
           },
           {
-            word: 'Jainism (Mahavira — Nastika)',
-            meaning:
-              'Sacred jiva souls liberated via Three Jewels and 14 stages; Five Vows led by radical ahimsa (nonharming), satya, asteya, brahmacarya, and aparigraha (sallekhana; inspired Gandhi).',
-            shortMeaning: 'Three Jewels, 14 steps, Five Vows led by radical ahimsa.',
+            word: 'Mo Tzu’s Universal Love (Agape Contrast)',
+            meaning: 'Mohist rival counterpoint to Confucian gradated family love, teaching impartial universal love (agape) extended equally to all people without favoritism.',
+            shortMeaning: 'Impartial universal love (agape) vs. gradated affection.',
+          },
+        ],
+      },
+      {
+        id: 'm2-taoism',
+        word: 'Taoism (Lao Tzu / Laozi — Warring States Period)',
+        meaning: 'Born amid China’s Warring States turmoil (c. 770–221 B.C.), finding peace in unforced alignment with nature’s quiet rhythm.',
+        shortMeaning: 'Natural harmony, quiet water-like virtue, and non-coercive leadership.',
+        subItems: [
+          {
+            word: 'Tao (The Way or Path)',
+            meaning: 'Taoism’s ultimate cosmic reality—the spontaneous, nameless Way of Nature from which all beings flow and find unforced peace.',
+            shortMeaning: 'Ultimate spontaneous "Way or Path" of Nature.',
+          },
+          {
+            word: 'Te (Quiet Virtue / Moral Power)',
+            meaning: 'Taoist virtue expressed as humility, sympathy, and gentle softness—symbolized by water (benefiting all, competing with none), the infant, and the receptive female.',
+            shortMeaning: 'Water-like humility, softness, and non-competitive virtue.',
+          },
+          {
+            word: 'Yin (Negative / Receptive Cosmic Force)',
+            meaning: 'From the Book of Changes: the yielding, calm, dark, receptive, female cosmic pole that softens rigidity and balances active energy.',
+            shortMeaning: 'Negative, receptive, yielding, and calm cosmic force.',
+          },
+          {
+            word: 'Yang (Positive / Active Cosmic Force)',
+            meaning: 'From the Book of Changes: the firm, bright, active, assertive, male cosmic pole pairing dynamically with Yin in harmony with the Tao.',
+            shortMeaning: 'Positive, active, firm, and assertive cosmic force.',
+          },
+          {
+            word: 'Wu-wei ("Non-Action" / Effortless Action)',
+            meaning: 'Distinctively Taoist governance and conduct free from egoistic meddling or coercion—"The leader governs best who governs least."',
+            shortMeaning: 'Unforced, non-coercive action flowing naturally with Tao.',
+          },
+        ],
+      },
+      {
+        id: 'm2-buddhism',
+        word: 'Buddhism (Siddhartha Gautama — Historical Name of Buddha)',
+        meaning: 'Diagnoses suffering and ends violence by extinguishing selfish craving through insight, ethical conduct, and mindful wisdom.',
+        shortMeaning: 'Awakening beyond craving and rebirth via the Four Truths & Eightfold Path.',
+        subItems: [
+          {
+            word: 'Siddhartha Gautama (Buddha — "Awakened One")',
+            meaning: 'Historical Shakya warrior-clan prince (560–480 B.C.) who attained enlightenment under the Bo tree and taught liberation from inner and outer turmoil.',
+            shortMeaning: 'Historical name of the Buddha (Shakya prince, 560–480 B.C.).',
+          },
+          {
+            word: 'Samsara (Cycle of Rebirth & Suffering)',
+            meaning: 'Endless wheel of birth, death, and rebirth perpetuated by ignorance and attachment until craving is uprooted.',
+            shortMeaning: 'Endless cycle of life, rebirth, and suffering.',
+          },
+          {
+            word: 'Trilaksana (Three Marks: Anitya, Dukha, Anatman)',
+            meaning: 'Uniquely Buddhist view of all conditioned reality: anitya (impermanence), dukha (unsatisfactoriness/suffering), and anatman (no permanent self/soul).',
+            shortMeaning: 'Impermanence (anitya), suffering (dukha), and no-soul (anatman).',
+          },
+          {
+            word: 'Four Noble Truths (Arya-satya)',
+            meaning: 'Buddha’s fourfold diagnosis: (1) life involves dukha, (2) selfish craving (trishna) causes it, (3) cessation (nirodha) ends it, and (4) the Eightfold Path achieves liberation.',
+            shortMeaning: 'Dukha → Trishna (craving) → Nirodha (cessation) → Eightfold Path.',
+          },
+          {
+            word: 'Trishna & Nirvana (Nirodha)',
+            meaning: 'Uprooting greedy thirst/craving (trishna) brings nirodha (cessation) and nirvana—unconditioned peace beyond rebirth in samsara.',
+            shortMeaning: 'Extinguishing craving (trishna) to reach nirvana liberation.',
+          },
+          {
+            word: 'Noble Eightfold Path (Ashtangika-marga) & Pratityasamutpada',
+            meaning: 'Right Views, Resolve, Speech, Conduct, Livelihood, Effort, Mindfulness, and Concentration breaking the chain of interdependent arising (pratityasamutpada).',
+            shortMeaning: 'Eightfold disciplines breaking interdependent arising (pratityasamutpada).',
+          },
+        ],
+      },
+      {
+        id: 'm2-hinduism',
+        word: 'Hinduism (Astika Tradition — Vedas, Dharma & Karma)',
+        meaning: 'Orthodox Indian spiritual stream upholding sacred Vedic scripture, cosmic duty, and ethical cause-and-effect.',
+        shortMeaning: 'Astika tradition anchored in shruti Vedas, Ramayana, dharma, and karma.',
+        subItems: [
+          {
+            word: 'Astika & Four Vedas (Shruti Scripture)',
+            meaning: 'Hinduism’s astika (orthodox) acceptance of India’s earliest religious literature—Rig, Sama, Yajur, and Atharva Vedas—honored as shruti ("that which was heard").',
+            shortMeaning: 'Orthodox (astika) reverence for the four shruti Vedas.',
+          },
+          {
+            word: 'Upanishads ("To Sit Near")',
+            meaning: 'Philosophical Hindu dialogues attached to the Vedas exploring inner stillness, ultimate reality, and liberation.',
+            shortMeaning: 'Philosophical Vedic dialogues on inner spiritual truth.',
+          },
+          {
+            word: 'Ramayana & Rama-rajya',
+            meaning: 'India’s most famous epic chronicling Rama’s triumph over adharma—inspiring Mahatma Gandhi’s ideal of just, peaceful governance (Rama-rajya).',
+            shortMeaning: 'India’s most famous epic modeling just rule (Rama-rajya).',
+          },
+          {
+            word: 'Dharma (Moral, Social & Cosmic Duty)',
+            meaning: 'Righteous duty upholding harmony across cosmos and society (paired in Hindu aims with artha/wealth, kama/desire, and samsara/liberation).',
+            shortMeaning: 'Sacred moral and social duty sustaining cosmic order.',
+          },
+          {
+            word: 'Karma (Ethical Law of Cause & Effect)',
+            meaning: 'Moral law across lifetimes returning every intention and deed in kind ("violence begets violence; love begets love").',
+            shortMeaning: 'Moral law of cause and effect ("love begets love").',
+          },
+        ],
+      },
+      {
+        id: 'm2-jainism',
+        word: 'Jainism (Mahavira, 6th Century B.C. — Nastika School)',
+        meaning: 'Non-Vedic Indian path practicing radical non-violence toward every microscopic and visible living soul.',
+        shortMeaning: 'Nastika tradition centered on sacred jiva, Three Jewels, and radical ahimsa.',
+        subItems: [
+          {
+            word: 'Nastika (Non-Vedic School)',
+            meaning: 'Distinguishes Jainism directly from astika Hinduism by rejecting the Vedas’ scriptural authority, caste hierarchy, and a supreme creator deity.',
+            shortMeaning: 'Rejects Vedic authority, caste hierarchy, and creator deity.',
+          },
+          {
+            word: 'Jiva (Sacred Individual Soul)',
+            meaning: 'Distinctively Jain belief that every living being—down to microscopic organisms, insects, and plants—possesses an eternal sacred soul bound by karmic matter.',
+            shortMeaning: 'Sacred individual soul present in every living creature.',
+          },
+          {
+            word: 'Three Jewels (Ratnatraya) & 14 Stages',
+            meaning: 'Jain path freeing the jiva from karmic bondage through Right Knowledge, Right Faith, and Right Pure Conduct across 14 progressive spiritual stages.',
+            shortMeaning: 'Right Knowledge, Faith, and Conduct across 14 purification stages.',
+          },
+          {
+            word: 'Ahimsa (Radical Nonharming — Mouth Cloth & Sweeping)',
+            meaning: 'Supreme Jain vow prohibiting physical or intentional harm to any life: strict vegetarianism (no meat/eggs), wearing a mouth cloth against inhaling tiny organisms, and gently sweeping paths before walking.',
+            shortMeaning: 'Total nonharming (vegetarianism, mouth cloth, sweeping paths).',
+          },
+          {
+            word: 'Four Companion Vows (Satya, Asteya, Brahmacarya, Aparigraha)',
+            meaning: 'Daily vows supporting ahimsa: satya (truthful, non-hurtful speech), asteya (non-stealing), brahmacarya (sexual purity), and aparigraha (non-grasping/detachment).',
+            shortMeaning: 'Truth (satya), non-stealing (asteya), chastity (brahmacarya), detachment (aparigraha).',
+          },
+          {
+            word: 'Sallekhana',
+            meaning: 'Uniquely Jain peaceful ritual fast of complete detachment undertaken only at the end of life after fulfilling worldly obligations.',
+            shortMeaning: 'Peaceful ritual fast of detachment at life’s end.',
           },
         ],
       },
@@ -870,26 +1090,66 @@ export const QUICK_SHEET_GROUPS: QuickSheetGroup[] = [
         ],
       },
       {
-        id: 'm2-interfaith-matrix',
-        word: 'Three-Way Peace Matrix: Islam, Christianity & Lumads (pp. 105–106)',
-        meaning: 'Converging peace ethics across Mindanao’s tri-people spiritual traditions.',
-        shortMeaning: 'Islamic nested peace, 5 Gospel verses, and Lumad restorative repair.',
+        id: 'm2-islam-nested',
+        word: 'Islam — Nested Peace Chain & Non-Discrimination (pp. 105–106)',
+        meaning: 'Peace equals justice and security for all without discrimination, radiating outward across five progressive spheres.',
+        shortMeaning: 'Justice without discrimination across 5 nested spheres.',
         subItems: [
           {
-            word: 'Islam’s Five-Tier Nested Chain',
-            meaning: 'Justice and security radiate outward sequentially: (1) Conscience → (2) Home → (3) Community → (4) Government → (5) World peace.',
+            word: 'Five-Tier Nested Peace Chain',
+            meaning: 'Harmony expands sequentially from (1) Conscience → (2) Home/Family → (3) Community → (4) Government → (5) World/International peace.',
             shortMeaning: 'Conscience → Home → Community → Government → World.',
           },
           {
-            word: 'Christianity’s Five Core Verses',
-            meaning: '(a) Luke 2:14, (b) Matt 5:9 (Kingdom Constitution), (c) John 14:27 (peace gift), (d) John 20:21, and (e) Rom 14:17 (righteousness, peace, joy).',
-            shortMeaning: 'Luke 2:14, Matt 5:9, John 14:27, John 20:21, Rom 14:17.',
+            word: 'Three Relational Harmonies in Islam',
+            meaning: 'Grounded in simultaneous harmony with the Creator (Allah), one’s inner soul, and wider society.',
+            shortMeaning: 'Harmony with Creator, inner soul, and society.',
+          },
+        ],
+      },
+      {
+        id: 'm2-christianity-verses',
+        word: 'Christianity — Five Core Gospel & Pauline Peace Texts (p. 105)',
+        meaning: 'Five foundational New Testament texts spanning Jesus’ birth, ministry, resurrection, and St. Paul’s teaching.',
+        shortMeaning: 'Luke 2:14, Matt 5:9, John 14:27, John 20:21, and Rom 14:17.',
+        subItems: [
+          {
+            word: 'Luke 2:14 & Matthew 5:9',
+            meaning: 'Luke 2:14 heralds peace on earth at Christ’s birth; Matthew 5:9 (Beatitudes) serves as the "Constitution of God’s Kingdom."',
+            shortMeaning: 'Nativity peace (Luke 2:14) & Kingdom Constitution (Matt 5:9).',
           },
           {
-            word: 'Indigenous Peoples (IPs / Lumads)',
-            meaning:
-              'Revere ancestral land as God’s sacred gift; practice restorative forgiveness ("If you break something, you repair it... Merely asking forgiveness is not enough"; never sentence before knowing the cause).',
-            shortMeaning: 'Sacred land stewardship and material/relational restorative repair.',
+            word: 'John 14:27 & John 20:21',
+            meaning: 'Last Supper farewell gift ("Peace I leave with you; my peace I give you") and Resurrection greeting ("Peace be with you").',
+            shortMeaning: 'Christ’s peace gift (John 14:27) and risen greeting (John 20:21).',
+          },
+          {
+            word: 'Romans 14:17 (St. Paul)',
+            meaning: 'Defines the Kingdom of God not as outward food or drink, but "righteousness, peace, and joy in the Holy Spirit."',
+            shortMeaning: 'Kingdom = righteousness, peace, and joy in the Spirit.',
+          },
+        ],
+      },
+      {
+        id: 'm2-lumad-peace',
+        word: 'Indigenous Peoples (IPs / Lumads) — Sacred Land & Restorative Repair (p. 106)',
+        meaning: 'Mindanao Indigenous peace ethics linking ancestral land stewardship to concrete relational repair rather than purely punitive verdicts.',
+        shortMeaning: 'Sacred land stewardship and material/relational restorative forgiveness.',
+        subItems: [
+          {
+            word: 'Ancestral Land as God’s Sacred Gift',
+            meaning: 'Nature and land are revered as God’s sacred gift shared communally with spirits, deities, ancestors, and future generations.',
+            shortMeaning: 'Land held as sacred trust shared with spirits and posterity.',
+          },
+          {
+            word: 'Restorative Repair ("If You Break Something...")',
+            meaning: 'Lumad maxim: "If you break something, you repair it... Merely asking forgiveness is not enough"—requiring tangible material and relational healing.',
+            shortMeaning: 'Requires concrete material/relational repair, not empty apology.',
+          },
+          {
+            word: 'Cause-First Fairness ("Lumads Forgive Easily...")',
+            meaning: 'Traditional elder justice principle: "Lumads forgive easily. A Lumad does not sentence unless he knows the cause."',
+            shortMeaning: 'Never passes sentence until the root cause is understood.',
           },
         ],
       },
@@ -943,24 +1203,49 @@ export const QUICK_SHEET_GROUPS: QuickSheetGroup[] = [
         shortMeaning: 'Nine shared peace values uniting diverse faiths.',
         subItems: [
           {
-            word: '1. Love & 2. Compassion',
-            meaning: 'Deep selfless care across the 5 Greek forms, paired with active tenderness toward those suffering, excluded, or marginalized.',
-            shortMeaning: 'Selfless care + active tenderness for the suffering.',
+            word: '1. Love',
+            meaning: 'Deep care, affection, and selfless attachment expressed across the five Greek forms (Storge, Philia, Eros, Xenia, Agape).',
+            shortMeaning: 'Selfless care across the five Greek forms of love.',
           },
           {
-            word: '3. Openness / Tolerance & 4. Harmony',
-            meaning: 'Respecting rich diversity with a welcoming critical mind, paired with right relationships across God, Self, Others, and Earth.',
-            shortMeaning: 'Appreciating diversity + 4-realm right relationships.',
+            word: '2. Compassion',
+            meaning: 'Gentle tenderness and active kindness toward those suffering, marginalized, neglected, or excluded.',
+            shortMeaning: 'Active tenderness toward the suffering and excluded.',
           },
           {
-            word: '5. Gratitude & 6. Interdependence',
-            meaning: 'Thankfulness coupled with readiness to return kindness, alongside working cooperatively across shared human bonds.',
-            shortMeaning: 'Returning kindness + cooperative shared bonds.',
+            word: '3. Openness / Tolerance',
+            meaning: 'Respecting and appreciating rich diversity while maintaining a curious, critical, yet welcoming mind.',
+            shortMeaning: 'Appreciating diversity with an open, welcoming mind.',
           },
           {
-            word: '7. Empathy, 8. Caring & Sharing & 9. Spirituality',
-            meaning: 'Stepping into another’s shoes, sharing time/food/shelter with those in need, and faithful devotion to sacred conscience and traditions.',
-            shortMeaning: 'Walking in others’ shoes, generous sharing, faithful conscience.',
+            word: '4. Harmony',
+            meaning: 'Integrated right relationships across all four realms covered in Module 1 Lesson 3 (God, Self, Others, Earth).',
+            shortMeaning: 'Right relationships across God, Self, Others, and Earth.',
+          },
+          {
+            word: '5. Gratitude',
+            meaning: 'Appreciative thankfulness coupled explicitly with readiness to show appreciation and return kindness.',
+            shortMeaning: 'Thankfulness paired with readiness to return kindness.',
+          },
+          {
+            word: '6. Interdependence',
+            meaning: 'Recognizing our shared human bond and working cooperatively toward common goals.',
+            shortMeaning: 'Shared human bond and cooperative action.',
+          },
+          {
+            word: '7. Empathy',
+            meaning: 'Stepping into another person’s shoes to genuinely feel and understand their lived perspective.',
+            shortMeaning: 'Stepping into another’s shoes to understand their view.',
+          },
+          {
+            word: '8. Caring and Sharing',
+            meaning: 'Generous willingness to share time, wealth, food, and shelter with people in real need.',
+            shortMeaning: 'Generously sharing time, food, and shelter with those in need.',
+          },
+          {
+            word: '9. Spirituality',
+            meaning: 'Faithfulness and devoted adherence to one’s sacred beliefs, customs, conscience, and traditions.',
+            shortMeaning: 'Faithfulness to sacred conscience, beliefs, and traditions.',
           },
         ],
       },
@@ -1094,9 +1379,9 @@ export const QUICK_SHEET_GROUPS: QuickSheetGroup[] = [
             shortMeaning: 'Shows how others think and operate.',
           },
           {
-            word: '6. Leads to solutions',
-            meaning: 'Turns discomfort into innovation and reinvention rather than clinging to outdated habits.',
-            shortMeaning: 'Drives innovation and reinvention.',
+            word: '6. Leads to solutions & recognition for a compromise',
+            meaning: 'Turns discomfort into innovation, reinvention, and mutual compromise rather than clinging to outdated habits.',
+            shortMeaning: 'Drives innovation, solutions, and compromise.',
           },
           {
             word: '7. Practices communication skills',
@@ -1114,9 +1399,9 @@ export const QUICK_SHEET_GROUPS: QuickSheetGroup[] = [
             shortMeaning: 'Calmness builds trust.',
           },
           {
-            word: '10. Allows differentiation',
-            meaning: 'Keeps personal identity intact while remaining relationally connected.',
-            shortMeaning: 'Stays self-defined without disconnecting.',
+            word: '10. Allows differentiation & recognition of moral values',
+            meaning: 'Keeps personal identity and core moral values intact while remaining relationally connected.',
+            shortMeaning: 'Stays self-defined and clarifies moral values.',
           },
         ],
       },
@@ -1259,10 +1544,10 @@ export const QUICK_SHEET_GROUPS: QuickSheetGroup[] = [
       },
       {
         id: 'm3-stereotype',
-        word: 'Stereotype (Blum, 2004)',
+        word: 'Stereotype → Prejudice → Discrimination Escalation Chain (Blum, 2004)',
         meaning:
-          'A negative opinion about a person or group based on incomplete knowledge—a false or misleading generalization held largely immune to counter-evidence.',
-        shortMeaning: 'False group generalization based on incomplete knowledge.',
+          'Harm escalates from Stereotype (false belief/opinion from incomplete knowledge, Blum) → Prejudice (negative attitude/feeling, Allport) → Discrimination (overt action/exclusion) → Oppression.',
+        shortMeaning: 'Belief (Stereotype) → Attitude (Prejudice) → Action (Discrimination).',
         subItems: [
           {
             word: 'Three Harms of Stereotyping',

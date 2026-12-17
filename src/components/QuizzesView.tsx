@@ -5,7 +5,6 @@ import {
   CheckCircle2,
   Eye,
   Lightbulb,
-  RotateCcw,
   Shuffle,
   Target,
   XCircle,
@@ -147,6 +146,7 @@ export const QuizzesView: React.FC<QuizzesViewProps> = ({
   ]);
 
   const handleMcqSelect = (q: QuizQuestion, idx: number) => {
+    if (quizAnswers[q.id]) return;
     const isCorrect = idx === q.correctIndex;
     const label = q.options ? q.options[idx] : String(idx);
     onRecordAnswer(q.id, isCorrect, label);
@@ -155,6 +155,7 @@ export const QuizzesView: React.FC<QuizzesViewProps> = ({
 
   const handleIdentificationSubmit = (q: QuizQuestion, e: React.FormEvent) => {
     e.preventDefault();
+    if (quizAnswers[q.id]) return;
     const raw = identificationInputs[q.id] || '';
     if (!raw.trim()) return;
     const norm = normalizeText(raw);
@@ -168,6 +169,7 @@ export const QuizzesView: React.FC<QuizzesViewProps> = ({
 
   const handleSheetSubmit = (sq: SheetQuizQuestion, e: React.FormEvent) => {
     e.preventDefault();
+    if (quizAnswers[sq.id]) return;
     const raw = identificationInputs[sq.id] || '';
     if (!raw.trim()) return;
     const isCorrect = gradeSheetQuizAnswer(raw, sq);
@@ -176,14 +178,10 @@ export const QuizzesView: React.FC<QuizzesViewProps> = ({
   };
 
   const handleSheetReveal = (sq: SheetQuizQuestion) => {
+    if (quizAnswers[sq.id]) return;
     const typed = (identificationInputs[sq.id] || '').trim();
     onRecordAnswer(sq.id, false, typed || '(Revealed)');
     setRevealedIds((prev) => ({ ...prev, [sq.id]: true }));
-  };
-
-  const handleRetryQuestion = (questionId: string) => {
-    setRevealedIds((prev) => ({ ...prev, [questionId]: false }));
-    setIdentificationInputs((prev) => ({ ...prev, [questionId]: '' }));
   };
 
   const handleToggleShuffleSheet = () => {
@@ -465,19 +463,32 @@ export const QuizzesView: React.FC<QuizzesViewProps> = ({
                 >
                   <input
                     type="text"
-                    value={identificationInputs[sq.id] ?? (saved ? saved.userAnswer : '')}
+                    disabled={Boolean(saved)}
+                    value={
+                      identificationInputs[sq.id] ??
+                      (saved ? saved.userAnswer : '')
+                    }
                     onChange={(e) =>
                       setIdentificationInputs((prev) => ({ ...prev, [sq.id]: e.target.value }))
                     }
                     placeholder="Identify the term, scholar, date, or concept..."
-                    className="min-h-[44px] flex-1 px-3.5 py-2.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-950 text-sm text-slate-900 dark:text-slate-100 focus:outline-none focus:ring-2 focus:ring-teal-500"
+                    className={`min-h-[44px] flex-1 px-3.5 py-2.5 rounded-lg border text-sm text-slate-900 dark:text-slate-100 focus:outline-none focus:ring-2 focus:ring-teal-500 ${
+                      saved
+                        ? 'border-slate-200 dark:border-slate-800 bg-slate-100 dark:bg-slate-900 text-slate-600 dark:text-slate-400 cursor-not-allowed'
+                        : 'border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-950'
+                    }`}
                   />
                   <div className="flex flex-wrap items-center gap-2 shrink-0">
                     <button
                       type="submit"
-                      className="min-h-[44px] px-4 py-2.5 rounded-lg text-sm font-medium bg-teal-700 hover:bg-teal-800 dark:bg-teal-600 dark:hover:bg-teal-500 text-white transition-colors whitespace-nowrap shrink-0"
+                      disabled={Boolean(saved)}
+                      className={`min-h-[44px] px-4 py-2.5 rounded-lg text-sm font-medium transition-colors whitespace-nowrap shrink-0 ${
+                        saved
+                          ? 'bg-slate-200 dark:bg-slate-800 text-slate-500 dark:text-slate-400 cursor-not-allowed'
+                          : 'bg-teal-700 hover:bg-teal-800 dark:bg-teal-600 dark:hover:bg-teal-500 text-white'
+                      }`}
                     >
-                      Check Answer
+                      {saved ? 'Answered' : 'Check Answer'}
                     </button>
                     {!showFeedback && (
                       <>
@@ -540,14 +551,6 @@ export const QuizzesView: React.FC<QuizzesViewProps> = ({
                             <span>Mark Correct</span>
                           </button>
                         )}
-                        <button
-                          type="button"
-                          onClick={() => handleRetryQuestion(sq.id)}
-                          className="text-xs font-medium flex items-center gap-1 opacity-80 hover:opacity-100 whitespace-nowrap shrink-0"
-                        >
-                          <RotateCcw className="w-3 h-3" />
-                          <span>Try Again</span>
-                        </button>
                       </div>
                     </div>
 
@@ -627,13 +630,23 @@ export const QuizzesView: React.FC<QuizzesViewProps> = ({
                         <button
                           key={optIdx}
                           type="button"
+                          disabled={Boolean(saved)}
                           onClick={() => handleMcqSelect(q, optIdx)}
-                          className={`min-h-[44px] w-full text-left px-3.5 sm:px-4 py-3 rounded-lg border text-sm transition-colors flex items-start gap-3 ${btnStyle}`}
+                          className={`min-h-[44px] w-full text-left px-3.5 sm:px-4 py-3 rounded-lg border text-sm transition-colors flex items-start justify-between gap-3 ${
+                            saved ? 'cursor-default' : ''
+                          } ${btnStyle}`}
                         >
-                          <span className="font-mono-tabular text-xs font-semibold mt-0.5 shrink-0">
-                            {String.fromCharCode(65 + optIdx)}.
+                          <span className="flex items-start gap-3">
+                            <span className="font-mono-tabular text-xs font-semibold mt-0.5 shrink-0">
+                              {String.fromCharCode(65 + optIdx)}.
+                            </span>
+                            <span className="leading-relaxed">{opt}</span>
                           </span>
-                          <span className="leading-relaxed">{opt}</span>
+                          {isSelected && (
+                            <span className="text-[11px] font-medium px-2 py-0.5 rounded bg-slate-900/10 dark:bg-white/10 shrink-0 mt-0.5">
+                              Your pick
+                            </span>
+                          )}
                         </button>
                       );
                     })}
@@ -648,18 +661,28 @@ export const QuizzesView: React.FC<QuizzesViewProps> = ({
                   >
                     <input
                       type="text"
+                      disabled={Boolean(saved)}
                       value={identificationInputs[q.id] ?? (saved ? saved.userAnswer : '')}
                       onChange={(e) =>
                         setIdentificationInputs((prev) => ({ ...prev, [q.id]: e.target.value }))
                       }
                       placeholder="Type the exact term, theorist, law, or concept..."
-                      className="min-h-[44px] flex-1 px-3.5 py-2.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-950 text-sm text-slate-900 dark:text-slate-100 focus:outline-none focus:ring-2 focus:ring-teal-500"
+                      className={`min-h-[44px] flex-1 px-3.5 py-2.5 rounded-lg border text-sm text-slate-900 dark:text-slate-100 focus:outline-none focus:ring-2 focus:ring-teal-500 ${
+                        saved
+                          ? 'border-slate-200 dark:border-slate-800 bg-slate-100 dark:bg-slate-900 text-slate-600 dark:text-slate-400 cursor-not-allowed'
+                          : 'border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-950'
+                      }`}
                     />
                     <button
                       type="submit"
-                      className="min-h-[44px] px-4 py-2.5 rounded-lg text-sm font-medium bg-teal-700 hover:bg-teal-800 dark:bg-teal-600 dark:hover:bg-teal-500 text-white transition-colors whitespace-nowrap shrink-0"
+                      disabled={Boolean(saved)}
+                      className={`min-h-[44px] px-4 py-2.5 rounded-lg text-sm font-medium transition-colors whitespace-nowrap shrink-0 ${
+                        saved
+                          ? 'bg-slate-200 dark:bg-slate-800 text-slate-500 dark:text-slate-400 cursor-not-allowed'
+                          : 'bg-teal-700 hover:bg-teal-800 dark:bg-teal-600 dark:hover:bg-teal-500 text-white'
+                      }`}
                     >
-                      Check Answer
+                      {saved ? 'Answered' : 'Check Answer'}
                     </button>
                   </form>
                 )}
@@ -693,16 +716,9 @@ export const QuizzesView: React.FC<QuizzesViewProps> = ({
                         )}
                       </div>
 
-                      {q.type === 'direct' && (
-                        <button
-                          type="button"
-                          onClick={() => handleRetryQuestion(q.id)}
-                          className="text-xs font-medium flex items-center gap-1 opacity-80 hover:opacity-100 whitespace-nowrap shrink-0"
-                        >
-                          <RotateCcw className="w-3 h-3" />
-                          <span>Try Again</span>
-                        </button>
-                      )}
+                      <span className="text-[11px] font-medium opacity-75">
+                        Answer locked
+                      </span>
                     </div>
                     <p className="text-slate-700 dark:text-slate-300 leading-relaxed">
                       {q.explanation}
